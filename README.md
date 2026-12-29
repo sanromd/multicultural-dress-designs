@@ -37,7 +37,7 @@ python -m pytest -q tests           # seam-matching tests
 Or `make all`.
 
 ## Skills and agents
-`.claude/skills/` (new-dress-design, pattern-drafting, folk-embroidery-charting, dress-rendering, seamstress-booklet) and `.claude/agents/` (costume-researcher, pattern-drafter, embroidery-designer, render-artist, design-critic) let Claude Code repeat this pipeline for new dresses.
+`.claude/skills/` (new-dress-design, pattern-drafting, folk-embroidery-charting, dress-rendering, seamstress-booklet, seamstress-consultant) and `.claude/agents/` (costume-researcher, pattern-drafter, embroidery-designer, render-artist, design-critic) let Claude Code repeat this pipeline for new dresses.
 
 ## Status
 First draft. Open questions and judgement calls: `docs/decisions.md`. Sources: `docs/research/references.md`. Handoff state: `NOTES.md`.
