@@ -1,0 +1,422 @@
+[
+ {
+  "key": "d3_huipil_field",
+  "kind": "motif",
+  "name": "D3 huipil field — Tehuana roses with poppies and cornflowers",
+  "source": "Isthmus of Tehuantepec gala huipil; Polish poppy and cornflower motifs",
+  "size_mm": [
+   172,
+   190
+  ],
+  "threads": [
+   [
+    "699",
+    "green",
+    "#2f7a3a",
+    "chain stitch"
+   ],
+   [
+    "704",
+    "green_lt",
+    "#8cc152",
+    "chain stitch"
+   ],
+   [
+    "702",
+    "green_md",
+    "#4f9a3e",
+    "chain stitch"
+   ],
+   [
+    "917",
+    "rosa_mx",
+    "#c8186f",
+    "chain stitch"
+   ],
+   [
+    "3607",
+    "rosa_lt",
+    "#e05a9c",
+    "chain stitch"
+   ],
+   [
+    "3706",
+    "pink_lt",
+    "#f5a8ae",
+    "chain stitch"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "chain stitch"
+   ],
+   [
+    "740",
+    "marigold",
+    "#f2961e",
+    "chain stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "chain stitch"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "chain stitch"
+   ],
+   [
+    "900",
+    "orange_dk",
+    "#c4471b",
+    "chain stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "satin stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "stem stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "French knot"
+   ],
+   [
+    "580",
+    "olive",
+    "#6b7a2a",
+    "satin stitch"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "chain stitch"
+   ],
+   [
+    "3801",
+    "coral",
+    "#e6534a",
+    "chain stitch"
+   ],
+   [
+    "550",
+    "violet",
+    "#5b2a86",
+    "chain stitch"
+   ],
+   [
+    "553",
+    "violet_lt",
+    "#8a5bb5",
+    "chain stitch"
+   ],
+   [
+    "797",
+    "blue",
+    "#2f4fa3",
+    "satin stitch"
+   ],
+   [
+    "798",
+    "blue_md",
+    "#4a6fc2",
+    "satin stitch"
+   ],
+   [
+    "550",
+    "violet",
+    "#5b2a86",
+    "satin stitch"
+   ],
+   [
+    "820",
+    "blue_dk",
+    "#1d2f6f",
+    "French knot"
+   ]
+  ]
+ },
+ {
+  "key": "d3_skirt_band",
+  "kind": "motif",
+  "name": "D3 skirt band — Tehuana roses and poppies",
+  "source": "Tehuana enagua floral band",
+  "size_mm": [
+   343,
+   45
+  ],
+  "threads": [
+   [
+    "917",
+    "rosa_mx",
+    "#c8186f",
+    "chain stitch"
+   ],
+   [
+    "3607",
+    "rosa_lt",
+    "#e05a9c",
+    "chain stitch"
+   ],
+   [
+    "3706",
+    "pink_lt",
+    "#f5a8ae",
+    "chain stitch"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "chain stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "satin stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "stem stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "French knot"
+   ],
+   [
+    "580",
+    "olive",
+    "#6b7a2a",
+    "satin stitch"
+   ],
+   [
+    "797",
+    "blue",
+    "#2f4fa3",
+    "satin stitch"
+   ],
+   [
+    "798",
+    "blue_md",
+    "#4a6fc2",
+    "satin stitch"
+   ],
+   [
+    "550",
+    "violet",
+    "#5b2a86",
+    "satin stitch"
+   ],
+   [
+    "820",
+    "blue_dk",
+    "#1d2f6f",
+    "French knot"
+   ],
+   [
+    "702",
+    "green_md",
+    "#4f9a3e",
+    "chain stitch"
+   ],
+   [
+    "704",
+    "green_lt",
+    "#8cc152",
+    "chain stitch"
+   ],
+   [
+    "740",
+    "marigold",
+    "#f2961e",
+    "chain stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "chain stitch"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "chain stitch"
+   ],
+   [
+    "900",
+    "orange_dk",
+    "#c4471b",
+    "chain stitch"
+   ]
+  ]
+ },
+ {
+  "key": "d3_holan_edge",
+  "kind": "motif",
+  "name": "D3 holán edge — Kraków eyelet scallops",
+  "source": "Kraków white openwork embroidery (haft dziurkowy), recalled",
+  "size_mm": [
+   244,
+   21
+  ],
+  "threads": [
+   [
+    "B5200",
+    "white",
+    "#fafaf7",
+    "stem stitch"
+   ],
+   [
+    "B5200",
+    "white",
+    "#fafaf7",
+    "satin stitch"
+   ],
+   [
+    "B5200",
+    "white",
+    "#fafaf7",
+    "French knot"
+   ]
+  ]
+ },
+ {
+  "key": "wianek_d3",
+  "kind": "motif",
+  "name": "Wianek flower set (embroidered felt-wool or fabric flowers)",
+  "source": "",
+  "size_mm": [
+   111,
+   39
+  ],
+  "threads": [
+   [
+    "917",
+    "rosa_mx",
+    "#c8186f",
+    "chain stitch"
+   ],
+   [
+    "3607",
+    "rosa_lt",
+    "#e05a9c",
+    "chain stitch"
+   ],
+   [
+    "3706",
+    "pink_lt",
+    "#f5a8ae",
+    "chain stitch"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "chain stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "satin stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "stem stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "French knot"
+   ],
+   [
+    "580",
+    "olive",
+    "#6b7a2a",
+    "satin stitch"
+   ],
+   [
+    "797",
+    "blue",
+    "#2f4fa3",
+    "satin stitch"
+   ],
+   [
+    "798",
+    "blue_md",
+    "#4a6fc2",
+    "satin stitch"
+   ],
+   [
+    "550",
+    "violet",
+    "#5b2a86",
+    "satin stitch"
+   ],
+   [
+    "820",
+    "blue_dk",
+    "#1d2f6f",
+    "French knot"
+   ]
+  ]
+ }
+]

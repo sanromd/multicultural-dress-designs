@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1522.2mm" height="1425.7mm" viewBox="0 0 1522.2 1425.7"><style>
+.cut{fill:none;stroke:#111;stroke-width:0.6}
+.sew{fill:none;stroke:#444;stroke-width:0.3;stroke-dasharray:3,2}
+.fold{fill:none;stroke:#1a5fb4;stroke-width:0.5;stroke-dasharray:8,2,1.5,2}
+.place{fill:none;stroke:#a51d2d;stroke-width:0.35;stroke-dasharray:1,1.5}
+.gather{fill:none;stroke:#26a269;stroke-width:0.35;stroke-dasharray:4,1,1,1}
+.grain{fill:none;stroke:#111;stroke-width:0.4}
+.notch{stroke:#111;stroke-width:0.5}
+.lbl{font-family:'DejaVu Sans',sans-serif;fill:#111}
+.small{font-family:'DejaVu Sans',sans-serif;fill:#333}
+.fill{fill:#f6f2e8}
+</style><rect width="100%" height="100%" fill="white"/><text class="lbl" x="20" y="40" font-size="14" font-weight="bold">D2 Pampa i Łowicz — sewing patterns — size 110 cm (5T (4T-5T))</text><g transform="translate(1222.2,20.0)">
+<path class="cut" d="M0,0 L18,0"/><text class="small" x="22" y="2" font-size="5">Cutting line (seam allowance included)</text>
+<path class="sew" d="M0,8 L18,8"/><text class="small" x="22" y="10" font-size="5">Sewing line</text>
+<path class="fold" d="M0,16 L18,16"/><text class="small" x="22" y="18" font-size="5">Fold line / place on fold</text>
+<path class="place" d="M0,24 L18,24"/><text class="small" x="22" y="26" font-size="5">Placement line (embroidery, lace)</text>
+<path class="gather" d="M0,32 L18,32"/><text class="small" x="22" y="34" font-size="5">Gather between marks</text>
+<path class="grain" d="M0,40 L18,40"/><text class="small" x="22" y="42" font-size="5">Straight grain arrow</text>
+</g><path class="cut fill" d="M 688.00,160.00 L 688.00,659.00 L 20.00,659.00 L 20.00,160.00 Z"/>
+<path class="sew" d="M 20.00,160.00 L 688.00,160.00"/>
+<path class="sew" d="M 688.00,160.00 L 688.00,659.00"/>
+<path class="sew" d="M 688.00,659.00 L 20.00,659.00"/>
+<path class="sew" d="M 20.00,659.00 L 20.00,160.00"/>
+<path class="gather" d="M 35.00,176.00 L 673.00,176.00"/>
+<path class="place" d="M 20.00,529.00 L 688.00,529.00"/>
+<path class="grain" d="M 354.00,259.80 L 354.00,559.20"/>
+<path class="grain" d="M 350.88,551.83 L 354.00,559.20 L 357.12,551.83"/>
+<path class="grain" d="M 357.12,267.17 L 354.00,259.80 L 350.88,267.17"/>
+<text class="lbl" x="354.0" y="399.5" font-size="8.0" font-weight="bold" text-anchor="middle">D2-B-1  Wełniak skirt panel</text>
+<text class="lbl" x="354.0" y="409.5" font-size="8.0" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="354.0" y="419.5" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 2</text>
+<text class="lbl" x="354.0" y="429.5" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: wool, striped (pasiak)</text>
+<text class="lbl" x="354.0" y="439.5" font-size="8.0" font-weight="normal" text-anchor="middle">gather ratio 2.2:1; hem 4 cm included</text>
+<path class="cut fill" d="M 713.67,229.04 L 719.04,228.13 L 724.12,226.66 L 728.91,224.69 L 733.42,222.24 L 737.64,219.37 L 741.56,216.09 L 745.17,212.47 L 748.45,208.53 L 751.39,204.34 L 753.98,199.93 L 756.19,195.37 L 758.02,190.69 L 759.46,185.97 L 760.50,181.25 L 761.12,176.58 L 761.88,160.00 L 867.98,191.26 L 863.47,206.68 L 861.88,212.25 L 860.38,217.58 L 859.00,222.69 L 857.73,227.59 L 856.57,232.28 L 855.53,236.78 L 854.61,241.10 L 853.81,245.26 L 853.13,249.25 L 852.58,253.10 L 852.14,256.82 L 851.83,260.42 L 851.65,263.92 L 851.59,267.29 L 851.71,271.65 L 852.06,275.86 L 852.62,279.94 L 853.40,283.87 L 854.37,287.64 L 855.51,291.21 L 856.82,294.58 L 858.28,297.72 L 859.86,300.61 L 861.55,303.25 L 863.33,305.60 L 865.16,307.66 L 867.03,309.42 L 868.91,310.88 L 870.77,312.04 L 872.60,312.92 L 874.41,313.53 L 876.20,313.89 L 892.40,314.97 L 909.43,559.03 L 708.00,559.03 L 708.00,229.36 Z"/>
+<path class="sew" d="M 708.00,235.37 L 714.34,235.01 L 720.38,233.99 L 726.10,232.34 L 731.49,230.12 L 736.55,227.37 L 741.26,224.16 L 745.62,220.52 L 749.61,216.51 L 753.22,212.19 L 756.44,207.59 L 759.27,202.77 L 761.69,197.78 L 763.70,192.67 L 765.27,187.49 L 766.41,182.29 L 767.10,177.12 L 767.33,172.03"/>
+<path class="sew" d="M 767.33,172.03 L 855.58,198.03"/>
+<path class="sew" d="M 855.58,198.03 L 853.87,203.89 L 852.25,209.52 L 850.74,214.93 L 849.34,220.13 L 848.04,225.14 L 846.85,229.96 L 845.77,234.62 L 844.81,239.11 L 843.97,243.47 L 843.25,247.70 L 842.66,251.81 L 842.19,255.81 L 841.86,259.73 L 841.65,263.56 L 841.58,267.33 L 841.72,272.21 L 842.11,276.97 L 842.76,281.60 L 843.64,286.09 L 844.76,290.41 L 846.08,294.56 L 847.62,298.50 L 849.35,302.23 L 851.26,305.72 L 853.34,308.97 L 855.59,311.94 L 857.98,314.64 L 860.52,317.02 L 863.18,319.09 L 865.95,320.83 L 868.83,322.20 L 871.81,323.21 L 874.87,323.82 L 878.00,324.03"/>
+<path class="notch" d="M 832.07,276.90 L 852.00,275.24"/>
+<path class="sew" d="M 878.00,324.03 L 893.00,539.03"/>
+<path class="sew" d="M 893.00,539.03 L 708.00,539.03"/>
+<path class="fold" d="M 708.00,539.03 L 708.00,235.37"/>
+<text class="small" font-size="5" transform="translate(708.0,387.2) rotate(-90.0) translate(0,-3)" text-anchor="middle">PLACE ON FOLD</text>
+<path class="place" d="M 708.00,459.03 L 878.00,453.03"/>
+<path class="grain" d="M 757.67,252.03 L 757.67,479.03"/>
+<path class="grain" d="M 754.55,471.66 L 757.67,479.03 L 760.78,471.66"/>
+<path class="grain" d="M 760.78,259.40 L 757.67,252.03 L 754.55,259.40"/>
+<text class="lbl" x="796.8" y="422.7" font-size="7.1" font-weight="bold" text-anchor="middle">D2-A-1  Blouse front</text>
+<text class="lbl" x="796.8" y="431.5" font-size="7.1" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="796.8" y="440.4" font-size="7.1" font-weight="normal" text-anchor="middle">Cut 1 on fold</text>
+<text class="lbl" x="796.8" y="449.2" font-size="7.1" font-weight="normal" text-anchor="middle">Fabric: linen, ivory</text>
+<text class="small" x="793.0" y="456.0" font-size="3.5" text-anchor="middle">waist</text>
+<path class="cut fill" d="M 948.42,261.34 L 958.26,258.54 L 967.77,254.88 L 977.01,250.43 L 986.04,245.29 L 994.90,239.55 L 1003.64,233.32 L 1012.29,226.70 L 1020.91,219.81 L 1029.53,212.75 L 1038.21,205.65 L 1047.01,198.62 L 1055.98,191.78 L 1065.19,185.26 L 1074.70,179.18 L 1084.58,173.68 L 1094.88,168.89 L 1105.67,164.98 L 1116.97,162.09 L 1128.81,160.38 L 1140.93,160.00 L 1153.05,160.38 L 1164.89,162.09 L 1176.19,164.98 L 1186.98,168.89 L 1197.28,173.68 L 1207.16,179.18 L 1216.67,185.26 L 1225.88,191.78 L 1234.85,198.62 L 1243.65,205.65 L 1252.33,212.75 L 1260.95,219.81 L 1269.57,226.70 L 1278.22,233.32 L 1286.96,239.55 L 1295.82,245.29 L 1304.85,250.43 L 1314.09,254.88 L 1323.60,258.54 L 1333.44,261.34 L 1352.43,264.77 L 1352.43,544.14 L 1318.56,547.21 L 1292.79,549.14 L 1266.24,550.75 L 1239.05,552.04 L 1211.37,553.00 L 1183.34,553.65 L 1155.09,553.97 L 1126.77,553.97 L 1098.52,553.65 L 1070.49,553.00 L 1042.81,552.04 L 1015.62,550.75 L 989.07,549.14 L 963.30,547.21 L 929.43,544.14 L 929.43,264.77 Z"/>
+<path class="sew" d="M 939.43,273.12 L 950.68,271.10 L 961.43,268.04 L 971.74,264.06 L 981.66,259.29 L 991.24,253.84 L 1000.53,247.82 L 1009.58,241.36 L 1018.46,234.58 L 1027.20,227.58 L 1035.86,220.49 L 1044.50,213.43 L 1053.16,206.50 L 1061.91,199.84 L 1070.78,193.56 L 1079.83,187.77 L 1089.13,182.59 L 1098.70,178.15 L 1108.62,174.55 L 1118.93,171.91 L 1129.68,170.36 L 1140.93,170.00"/>
+<path class="notch" d="M 1045.26,225.72 L 1032.60,210.24"/>
+<path class="notch" d="M 1052.93,219.49 L 1040.45,203.86"/>
+<path class="sew" d="M 1140.93,170.00 L 1152.18,170.36 L 1162.93,171.91 L 1173.24,174.55 L 1183.16,178.15 L 1192.74,182.59 L 1202.03,187.77 L 1211.08,193.56 L 1219.95,199.84 L 1228.70,206.50 L 1237.36,213.43 L 1246.00,220.49 L 1254.66,227.58 L 1263.41,234.58 L 1272.28,241.36 L 1281.33,247.82 L 1290.62,253.84 L 1300.20,259.29 L 1310.12,264.06 L 1320.43,268.04 L 1331.18,271.10 L 1342.43,273.12"/>
+<path class="notch" d="M 1227.73,218.53 L 1240.21,202.90"/>
+<path class="sew" d="M 1342.43,273.12 L 1342.43,535.01"/>
+<path class="sew" d="M 1342.43,535.01 L 1317.74,537.25 L 1292.11,539.17 L 1265.70,540.77 L 1238.64,542.05 L 1211.08,543.01 L 1183.16,543.65 L 1155.03,543.97 L 1126.83,543.97 L 1098.70,543.65 L 1070.78,543.01 L 1043.22,542.05 L 1016.16,540.77 L 989.75,539.17 L 964.13,537.25 L 939.43,535.01"/>
+<path class="sew" d="M 939.43,535.01 L 939.43,273.12"/>
+<path class="gather" d="M 995.85,233.94 L 1009.50,224.08 L 1023.70,215.31 L 1038.37,207.64 L 1053.45,201.06 L 1068.88,195.58 L 1084.59,191.20 L 1100.53,187.91 L 1116.63,185.72 L 1132.82,184.63 L 1149.04,184.63 L 1165.23,185.72 L 1181.33,187.91 L 1197.27,191.20 L 1212.98,195.58 L 1228.41,201.06 L 1243.49,207.64 L 1258.16,215.31 L 1272.36,224.08 L 1286.01,233.94"/>
+<path class="gather" d="M 969.66,540.01 L 1312.20,540.01"/>
+<path class="grain" d="M 1140.93,211.25 L 1140.93,515.01"/>
+<path class="grain" d="M 1137.82,507.64 L 1140.93,515.01 L 1144.05,507.64"/>
+<path class="grain" d="M 1144.05,218.62 L 1140.93,211.25 L 1137.82,218.62"/>
+<text class="lbl" x="1140.9" y="394.1" font-size="8.0" font-weight="bold" text-anchor="middle">D2-A-3  Puff sleeve</text>
+<text class="lbl" x="1140.9" y="404.1" font-size="8.0" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="1140.9" y="414.1" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
+<text class="lbl" x="1140.9" y="424.1" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: linen, ivory</text>
+<text class="lbl" x="1140.9" y="434.1" font-size="8.0" font-weight="normal" text-anchor="middle">Gather cap between green marks; gather hem into band</text>
+<path class="cut fill" d="M 74.94,699.40 L 82.14,699.27 L 88.93,698.88 L 95.33,698.26 L 101.30,697.44 L 106.81,696.43 L 111.82,695.27 L 116.28,693.98 L 120.15,692.60 L 123.36,691.18 L 125.86,689.78 L 127.57,688.53 L 128.44,687.62 L 133.35,679.00 L 240.18,700.57 L 237.00,716.61 L 235.87,722.56 L 234.85,728.24 L 233.92,733.66 L 233.09,738.84 L 232.35,743.81 L 231.71,748.57 L 231.15,753.14 L 230.68,757.55 L 230.29,761.82 L 229.97,765.95 L 229.73,769.97 L 229.57,773.89 L 229.47,777.75 L 229.44,781.47 L 229.56,786.18 L 229.90,790.70 L 230.47,795.08 L 231.24,799.29 L 232.20,803.33 L 233.34,807.17 L 234.64,810.78 L 236.08,814.15 L 237.65,817.26 L 239.33,820.08 L 241.09,822.59 L 242.89,824.79 L 244.73,826.66 L 246.55,828.19 L 248.34,829.40 L 250.07,830.29 L 251.75,830.90 L 253.37,831.26 L 269.39,832.41 L 286.47,1070.40 L 20.00,1070.40 L 20.00,699.40 Z"/>
+<path class="sew" d="M 20.00,705.40 L 75.00,705.40 L 82.37,705.26 L 89.39,704.86 L 96.02,704.22 L 102.25,703.36 L 108.03,702.31 L 113.33,701.08 L 118.12,699.69 L 122.37,698.18 L 126.04,696.55 L 129.11,694.84 L 131.53,693.06 L 133.29,691.24 L 134.33,689.40"/>
+<path class="sew" d="M 134.33,689.40 L 228.43,708.40"/>
+<path class="sew" d="M 228.43,708.40 L 227.18,714.71 L 226.04,720.74 L 225.00,726.50 L 224.05,732.02 L 223.21,737.32 L 222.45,742.40 L 221.79,747.29 L 221.21,752.01 L 220.73,756.56 L 220.32,760.98 L 219.99,765.27 L 219.74,769.46 L 219.57,773.55 L 219.47,777.58 L 219.43,781.55 L 219.57,786.70 L 219.95,791.72 L 220.58,796.61 L 221.45,801.35 L 222.53,805.91 L 223.83,810.29 L 225.33,814.45 L 227.02,818.38 L 228.88,822.07 L 230.92,825.50 L 233.11,828.64 L 235.45,831.48 L 237.92,834.00 L 240.52,836.19 L 243.23,838.02 L 246.05,839.47 L 248.96,840.53 L 251.94,841.18 L 255.00,841.40"/>
+<path class="notch" d="M 209.47,782.94 L 229.46,782.43"/>
+<path class="notch" d="M 210.16,793.94 L 229.99,791.39"/>
+<path class="sew" d="M 255.00,841.40 L 270.00,1050.40"/>
+<path class="sew" d="M 270.00,1050.40 L 20.00,1050.40"/>
+<path class="sew" d="M 20.00,1050.40 L 20.00,705.40"/>
+<path class="fold" d="M 60.00,705.40 L 60.00,1050.40"/>
+<path class="place" d="M 75.00,705.40 L 75.00,1050.40"/>
+<path class="grain" d="M 174.00,769.40 L 174.00,990.40"/>
+<path class="grain" d="M 170.88,983.03 L 174.00,990.40 L 177.12,983.03"/>
+<path class="grain" d="M 177.12,776.77 L 174.00,769.40 L 170.88,776.77"/>
+<path class="cut" d="M63.5,720.4 L75.5,720.4"/>
+<path class="cut" d="M63.5,805.4 L75.5,805.4"/>
+<path class="cut" d="M63.5,890.4 L75.5,890.4"/>
+<path class="cut" d="M63.5,975.4 L75.5,975.4"/>
+<text class="lbl" x="141.2" y="939.2" font-size="5.4" font-weight="bold" text-anchor="middle">D2-A-2  Blouse back</text>
+<text class="lbl" x="141.2" y="945.9" font-size="5.4" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="141.2" y="952.6" font-size="5.4" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
+<text class="lbl" x="141.2" y="959.4" font-size="5.4" font-weight="normal" text-anchor="middle">Fabric: linen, ivory</text>
+<text class="lbl" x="141.2" y="966.1" font-size="5.4" font-weight="normal" text-anchor="middle">Fold facing on blue line. Buttons 10 mm, sewn flat (no shank loops).</text>
+<text class="small" x="81.0" y="1030.4" font-size="4.0" text-anchor="middle">CB</text>
+<path class="cut fill" d="M 323.08,773.94 L 329.34,772.65 L 335.29,770.58 L 340.94,767.77 L 346.28,764.28 L 351.30,760.14 L 355.98,755.43 L 360.30,750.18 L 364.25,744.48 L 367.78,738.39 L 370.90,731.98 L 373.57,725.32 L 375.79,718.50 L 377.53,711.59 L 378.79,704.66 L 379.55,697.79 L 380.26,679.00 L 482.59,709.15 L 477.92,725.30 L 476.19,731.57 L 474.60,737.59 L 473.16,743.37 L 471.87,748.92 L 470.71,754.26 L 469.70,759.40 L 468.81,764.35 L 468.06,769.14 L 467.43,773.77 L 464.80,797.17 L 467.61,788.96 L 461.81,798.54 L 454.43,808.01 L 445.96,817.50 L 436.91,826.90 L 427.80,836.04 L 419.21,844.68 L 411.75,852.51 L 406.09,859.12 L 403.08,863.59 L 402.42,865.72 L 401.06,913.54 L 400.36,938.14 L 399.66,962.74 L 398.71,996.29 L 306.47,1003.92 L 306.47,775.05 Z"/>
+<path class="sew" d="M 316.47,780.39 L 323.89,779.89 L 330.94,778.45 L 337.62,776.12 L 343.93,772.99 L 349.84,769.12 L 355.34,764.58 L 360.43,759.46 L 365.09,753.80 L 369.32,747.70 L 373.08,741.21 L 376.39,734.41 L 379.22,727.37 L 381.56,720.16 L 383.40,712.86 L 384.73,705.52 L 385.54,698.23 L 385.81,691.06"/>
+<path class="sew" d="M 385.81,691.06 L 474.06,717.06"/>
+<path class="sew" d="M 474.06,717.06 L 472.15,723.67 L 470.39,730.01 L 468.79,736.10 L 467.33,741.96 L 466.01,747.60 L 464.84,753.04 L 463.80,758.29 L 462.90,763.36 L 462.12,768.27 L 461.48,773.03 L 460.99,777.39"/>
+<path class="sew" d="M 460.99,777.39 L 458.49,784.71 L 453.56,792.86 L 446.75,801.60 L 438.63,810.70 L 429.76,819.91 L 420.71,828.99 L 412.05,837.70 L 404.33,845.80 L 398.11,853.06 L 393.97,859.22 L 392.46,864.06 L 391.76,888.66 L 391.06,913.26 L 390.36,937.86 L 389.66,962.46 L 388.96,987.06"/>
+<path class="notch" d="M 382.31,869.47 L 402.30,870.04"/>
+<path class="sew" d="M 388.96,987.06 L 316.47,993.06"/>
+<path class="sew" d="M 316.47,993.06 L 316.47,780.39"/>
+<path class="place" d="M 325.47,790.39 L 325.47,972.06"/>
+<path class="grain" d="M 349.99,800.39 L 349.99,962.06"/>
+<path class="grain" d="M 346.88,954.69 L 349.99,962.06 L 353.11,954.69"/>
+<path class="grain" d="M 353.11,807.76 L 349.99,800.39 L 346.88,807.76"/>
+<circle cx="319.5" cy="790.4" r="1.6" class="cut"/><text class="small" x="322.0" y="791.9" font-size="3.5">hook</text>
+<circle cx="319.5" cy="849.3" r="1.6" class="cut"/><text class="small" x="322.0" y="850.8" font-size="3.5">hook</text>
+<circle cx="319.5" cy="908.2" r="1.6" class="cut"/><text class="small" x="322.0" y="909.7" font-size="3.5">hook</text>
+<circle cx="319.5" cy="967.1" r="1.6" class="cut"/><text class="small" x="322.0" y="968.6" font-size="3.5">hook</text>
+<text class="lbl" x="362.3" y="835.7" font-size="4.9" font-weight="bold" text-anchor="middle">D2-G-1  Gorset front</text>
+<text class="lbl" x="362.3" y="841.8" font-size="4.9" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="362.3" y="847.8" font-size="4.9" font-weight="normal" text-anchor="middle">Cut 2 self + 2 lining + 2 interfacing</text>
+<text class="lbl" x="362.3" y="853.9" font-size="4.9" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, black</text>
+<text class="small" x="338.5" y="820.4" font-size="3.0" text-anchor="middle">trim line (sawtooth ribbon)</text>
+<path class="cut fill" d="M 510.91,707.38 L 518.81,706.80 L 526.26,705.88 L 533.22,704.64 L 539.64,703.14 L 545.48,701.40 L 550.68,699.47 L 555.21,697.40 L 559.00,695.25 L 562.00,693.10 L 564.16,691.06 L 565.49,689.29 L 570.05,679.00 L 673.83,699.95 L 670.53,716.77 L 669.30,723.45 L 668.20,729.84 L 667.24,735.94 L 666.39,741.79 L 665.66,747.40 L 665.03,752.80 L 664.50,757.99 L 664.07,763.01 L 663.72,767.87 L 662.61,787.39 L 663.83,784.01 L 657.50,793.85 L 649.41,803.65 L 640.09,813.57 L 630.08,823.46 L 619.99,833.11 L 610.45,842.24 L 602.12,850.54 L 595.77,857.55 L 592.36,862.28 L 591.65,864.37 L 590.29,912.06 L 589.59,936.66 L 588.89,961.26 L 587.92,995.58 L 502.59,995.58 L 502.59,707.58 Z"/>
+<path class="sew" d="M 502.59,713.58 L 511.20,713.37 L 519.40,712.77 L 527.16,711.81 L 534.43,710.52 L 541.18,708.94 L 547.38,707.09 L 552.98,705.02 L 557.94,702.74 L 562.23,700.31 L 565.82,697.74 L 568.65,695.08 L 570.70,692.34 L 571.92,689.58"/>
+<path class="sew" d="M 571.92,689.58 L 666.02,708.58"/>
+<path class="sew" d="M 666.02,708.58 L 664.64,715.65 L 663.39,722.40 L 662.28,728.86 L 661.30,735.05 L 660.45,740.98 L 659.70,746.67 L 659.07,752.15 L 658.53,757.43 L 658.09,762.54 L 657.73,767.48 L 657.47,772.15"/>
+<path class="sew" d="M 657.47,772.15 L 654.80,779.55 L 649.40,787.94 L 641.90,797.04 L 632.93,806.58 L 623.11,816.29 L 613.08,825.88 L 603.46,835.09 L 594.88,843.64 L 587.98,851.25 L 583.37,857.66 L 581.70,862.58 L 581.00,887.18 L 580.30,911.78 L 579.60,936.38 L 578.90,960.98 L 578.20,985.58"/>
+<path class="notch" d="M 571.65,864.21 L 591.64,864.78"/>
+<path class="sew" d="M 578.20,985.58 L 502.59,985.58"/>
+<path class="fold" d="M 502.59,985.58 L 502.59,713.58"/>
+<text class="small" font-size="5" transform="translate(502.6,849.6) rotate(-90.0) translate(0,-3)" text-anchor="middle">PLACE ON FOLD</text>
+<path class="grain" d="M 537.51,733.58 L 537.51,960.58"/>
+<path class="grain" d="M 534.40,953.21 L 537.51,960.58 L 540.63,953.21"/>
+<path class="grain" d="M 540.63,740.95 L 537.51,733.58 L 534.40,740.95"/>
+<text class="lbl" x="550.9" y="832.7" font-size="5.3" font-weight="bold" text-anchor="middle">D2-G-3  Gorset back</text>
+<text class="lbl" x="550.9" y="839.4" font-size="5.3" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="550.9" y="846.0" font-size="5.3" font-weight="normal" text-anchor="middle">Cut 1 on fold self + 1 lining</text>
+<text class="lbl" x="550.9" y="852.6" font-size="5.3" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, black</text>
+<path class="cut fill" d="M 1257.83,679.00 L 1257.83,922.70 L 693.83,922.70 L 693.83,679.00 Z"/>
+<path class="sew" d="M 693.83,679.00 L 1257.83,679.00"/>
+<path class="sew" d="M 1257.83,679.00 L 1257.83,922.70"/>
+<path class="sew" d="M 1257.83,922.70 L 693.83,922.70"/>
+<path class="sew" d="M 693.83,922.70 L 693.83,679.00"/>
+<path class="grain" d="M 975.83,727.74 L 975.83,873.96"/>
+<path class="grain" d="M 972.71,866.59 L 975.83,873.96 L 978.94,866.59"/>
+<path class="grain" d="M 978.94,735.11 L 975.83,727.74 L 972.71,735.11"/>
+<text class="lbl" x="975.8" y="790.9" font-size="8.0" font-weight="bold" text-anchor="middle">D2-P-2  Petticoat tier 2</text>
+<text class="lbl" x="975.8" y="800.9" font-size="8.0" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="975.8" y="810.9" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 4</text>
+<text class="lbl" x="975.8" y="820.9" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton voile (white)</text>
+<text class="lbl" x="975.8" y="830.9" font-size="8.0" font-weight="normal" text-anchor="middle">lace 3 cm deep sewn to hem, 218 cm long</text>
+<path class="cut fill" d="M 594.00,1090.40 L 594.00,1325.70 L 20.00,1325.70 L 20.00,1090.40 Z"/>
+<path class="sew" d="M 20.00,1090.40 L 594.00,1090.40"/>
+<path class="sew" d="M 594.00,1090.40 L 594.00,1325.70"/>
+<path class="sew" d="M 594.00,1325.70 L 20.00,1325.70"/>
+<path class="sew" d="M 20.00,1325.70 L 20.00,1090.40"/>
+<path class="grain" d="M 307.00,1137.46 L 307.00,1278.64"/>
+<path class="grain" d="M 303.88,1271.27 L 307.00,1278.64 L 310.12,1271.27"/>
+<path class="grain" d="M 310.12,1144.83 L 307.00,1137.46 L 303.88,1144.83"/>
+<text class="lbl" x="307.0" y="1198.1" font-size="8.0" font-weight="bold" text-anchor="middle">D2-P-1  Petticoat tier 1</text>
+<text class="lbl" x="307.0" y="1208.1" font-size="8.0" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="307.0" y="1218.1" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 2</text>
+<text class="lbl" x="307.0" y="1228.1" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton voile (white)</text>
+<text class="lbl" x="307.0" y="1238.1" font-size="8.0" font-weight="normal" text-anchor="middle">top 3 cm = elastic casing (20 mm elastic)</text>
+<path class="cut fill" d="M 614.41,1282.66 L 614.31,1258.06 L 614.21,1233.46 L 614.00,1182.59 L 616.69,1174.67 L 622.50,1166.60 L 629.95,1158.37 L 638.78,1149.58 L 648.48,1140.29 L 658.45,1130.76 L 668.08,1121.24 L 676.70,1112.07 L 683.62,1103.68 L 688.09,1096.74 L 690.37,1090.40 L 705.77,1094.13 L 705.76,1094.23 L 705.56,1098.84 L 705.43,1103.35 L 705.35,1107.79 L 705.33,1112.16 L 705.38,1117.84 L 705.52,1123.37 L 705.75,1128.74 L 706.06,1133.94 L 706.45,1138.94 L 706.91,1143.72 L 707.45,1148.26 L 708.05,1152.53 L 708.71,1156.50 L 709.42,1160.16 L 710.18,1163.48 L 710.97,1166.41 L 711.78,1168.92 L 712.58,1170.98 L 713.32,1172.50 L 713.91,1173.42 L 726.39,1187.32 L 707.87,1317.22 L 614.55,1317.22 Z"/>
+<path class="sew" d="M 624.51,1307.22 L 624.41,1282.62 L 624.31,1258.02 L 624.21,1233.42 L 624.11,1208.82 L 624.01,1184.22 L 625.68,1179.30 L 630.29,1172.89 L 637.19,1165.28 L 645.77,1156.73 L 655.39,1147.52 L 665.42,1137.93 L 675.24,1128.22 L 684.21,1118.68 L 691.71,1109.58 L 697.11,1101.19 L 699.78,1093.79"/>
+<path class="notch" d="M 634.01,1186.07 L 614.01,1186.16"/>
+<path class="sew" d="M 699.78,1093.79 L 699.77,1093.93 L 699.57,1098.62 L 699.43,1103.21 L 699.35,1107.72 L 699.33,1112.17 L 699.38,1117.94 L 699.52,1123.57 L 699.75,1129.05 L 700.07,1134.35 L 700.47,1139.47 L 700.95,1144.36 L 701.50,1149.03 L 702.12,1153.44 L 702.80,1157.57 L 703.55,1161.41 L 704.36,1164.93 L 705.21,1168.11 L 706.12,1170.94 L 707.08,1173.38 L 708.07,1175.43 L 709.11,1177.06 L 710.18,1178.25 L 711.27,1178.98 L 712.40,1179.22"/>
+<path class="sew" d="M 712.40,1179.22 L 694.15,1307.22"/>
+<path class="sew" d="M 694.15,1307.22 L 624.51,1307.22"/>
+<path class="grain" d="M 659.33,1189.22 L 659.33,1287.22"/>
+<path class="grain" d="M 656.21,1279.85 L 659.33,1287.22 L 662.44,1279.85"/>
+<path class="grain" d="M 662.44,1196.59 L 659.33,1189.22 L 656.21,1196.59"/>
+<text class="lbl" x="667.0" y="1192.2" font-size="3.4" font-weight="bold" text-anchor="middle">D2-G-4  Gorset side back</text>
+<text class="lbl" x="667.0" y="1196.5" font-size="3.4" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="667.0" y="1200.8" font-size="3.4" font-weight="normal" text-anchor="middle">Cut 2 self + 2 lining</text>
+<text class="lbl" x="667.0" y="1205.1" font-size="3.4" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, black</text>
+<path class="cut fill" d="M 746.80,1278.74 L 746.70,1254.14 L 746.60,1229.54 L 746.39,1178.80 L 748.79,1171.10 L 754.07,1163.23 L 760.84,1155.33 L 768.82,1146.96 L 777.57,1138.17 L 786.55,1129.15 L 795.23,1120.14 L 803.00,1111.43 L 809.24,1103.41 L 813.31,1096.69 L 815.46,1090.40 L 830.89,1094.30 L 830.86,1094.50 L 830.48,1098.87 L 830.21,1103.13 L 830.05,1107.30 L 829.99,1111.41 L 830.04,1116.78 L 830.19,1122.03 L 830.43,1127.14 L 830.76,1132.07 L 831.18,1136.82 L 831.67,1141.36 L 832.24,1145.66 L 832.87,1149.71 L 833.57,1153.48 L 834.33,1156.94 L 835.13,1160.06 L 835.96,1162.82 L 836.81,1165.18 L 837.64,1167.09 L 838.41,1168.50 L 839.00,1169.34 L 852.20,1182.49 L 837.64,1313.30 L 746.94,1313.30 Z"/>
+<path class="sew" d="M 756.90,1303.30 L 756.80,1278.70 L 756.70,1254.10 L 756.60,1229.50 L 756.50,1204.90 L 756.40,1180.30 L 757.91,1175.46 L 762.05,1169.30 L 768.26,1162.04 L 775.98,1153.94 L 784.65,1145.22 L 793.70,1136.14 L 802.56,1126.93 L 810.68,1117.84 L 817.49,1109.10 L 822.43,1100.95 L 824.92,1093.63"/>
+<path class="notch" d="M 766.42,1185.93 L 746.42,1186.01"/>
+<path class="sew" d="M 824.92,1093.63 L 824.89,1093.90 L 824.50,1098.41 L 824.21,1102.82 L 824.05,1107.15 L 823.99,1111.40 L 824.04,1116.89 L 824.20,1122.26 L 824.44,1127.48 L 824.78,1132.54 L 825.20,1137.41 L 825.71,1142.08 L 826.30,1146.52 L 826.96,1150.72 L 827.69,1154.66 L 828.49,1158.32 L 829.34,1161.67 L 830.26,1164.71 L 831.23,1167.40 L 832.24,1169.73 L 833.31,1171.68 L 834.41,1173.23 L 835.54,1174.37 L 836.71,1175.06 L 837.91,1175.30"/>
+<path class="sew" d="M 837.91,1175.30 L 823.66,1303.30"/>
+<path class="sew" d="M 823.66,1303.30 L 756.90,1303.30"/>
+<path class="grain" d="M 790.28,1185.30 L 790.28,1283.30"/>
+<path class="grain" d="M 787.16,1275.93 L 790.28,1283.30 L 793.39,1275.93"/>
+<path class="grain" d="M 793.39,1192.67 L 790.28,1185.30 L 787.16,1192.67"/>
+<text class="lbl" x="796.2" y="1188.5" font-size="3.3" font-weight="bold" text-anchor="middle">D2-G-2  Gorset side front</text>
+<text class="lbl" x="796.2" y="1192.6" font-size="3.3" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="796.2" y="1196.7" font-size="3.3" font-weight="normal" text-anchor="middle">Cut 2 self + 2 lining</text>
+<text class="lbl" x="796.2" y="1200.9" font-size="3.3" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, black</text>
+<path class="cut fill" d="M 1502.20,1090.40 L 1502.20,1170.40 L 872.20,1170.40 L 872.20,1090.40 Z"/>
+<path class="sew" d="M 872.20,1090.40 L 1502.20,1090.40"/>
+<path class="sew" d="M 1502.20,1090.40 L 1502.20,1170.40"/>
+<path class="sew" d="M 1502.20,1170.40 L 872.20,1170.40"/>
+<path class="sew" d="M 872.20,1170.40 L 872.20,1090.40"/>
+<path class="fold" d="M 872.20,1130.40 L 1502.20,1130.40"/>
+<path class="grain" d="M 998.20,1130.40 L 1376.20,1130.40"/>
+<path class="grain" d="M 1368.83,1133.52 L 1376.20,1130.40 L 1368.83,1127.29"/>
+<path class="grain" d="M 1005.57,1127.29 L 998.20,1130.40 L 1005.57,1133.52"/>
+<path class="cut" d="M891.2,1115.4 L903.2,1115.4"/>
+<text class="lbl" x="1187.2" y="1122.0" font-size="6.7" font-weight="bold" text-anchor="middle">D2-C  Waistband</text>
+<text class="lbl" x="1187.2" y="1130.4" font-size="6.7" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="1187.2" y="1138.8" font-size="6.7" font-weight="normal" text-anchor="middle">Cut 1 (interface half)</text>
+<text class="lbl" x="1187.2" y="1147.2" font-size="6.7" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, black</text>
+<text class="lbl" x="1187.2" y="1155.7" font-size="6.7" font-weight="normal" text-anchor="middle">finished 61.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm</text>
+<path class="cut fill" d="M 256.00,1345.70 L 256.00,1405.70 L 20.00,1405.70 L 20.00,1345.70 Z"/>
+<path class="sew" d="M 20.00,1345.70 L 256.00,1345.70"/>
+<path class="sew" d="M 256.00,1345.70 L 256.00,1405.70"/>
+<path class="sew" d="M 256.00,1405.70 L 20.00,1405.70"/>
+<path class="sew" d="M 20.00,1405.70 L 20.00,1345.70"/>
+<path class="fold" d="M 20.00,1375.70 L 256.00,1375.70"/>
+<path class="grain" d="M 67.20,1375.70 L 208.80,1375.70"/>
+<path class="grain" d="M 201.43,1378.82 L 208.80,1375.70 L 201.43,1372.59"/>
+<path class="grain" d="M 74.57,1372.59 L 67.20,1375.70 L 74.57,1378.82"/>
+<text class="lbl" x="138.0" y="1371.2" font-size="3.6" font-weight="bold" text-anchor="middle">D2-A-4  Sleeve band</text>
+<text class="lbl" x="138.0" y="1375.7" font-size="3.6" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="138.0" y="1380.2" font-size="3.6" font-weight="normal" text-anchor="middle">Cut 2</text>
+<text class="lbl" x="138.0" y="1384.6" font-size="3.6" font-weight="normal" text-anchor="middle">Fabric: linen, ivory</text>
+<text class="lbl" x="138.0" y="1389.1" font-size="3.6" font-weight="normal" text-anchor="middle">finished 21.6 x 2.0 cm</text>
+<path class="cut fill" d="M 744.63,1345.70 L 744.63,1379.70 L 276.00,1379.70 L 276.00,1345.70 Z"/>
+<path class="sew" d="M 276.00,1345.70 L 744.63,1345.70"/>
+<path class="sew" d="M 744.63,1345.70 L 744.63,1379.70"/>
+<path class="sew" d="M 744.63,1379.70 L 276.00,1379.70"/>
+<path class="sew" d="M 276.00,1379.70 L 276.00,1345.70"/>
+<path class="grain" d="M 369.73,1362.70 L 650.91,1362.70"/>
+<path class="grain" d="M 643.54,1365.82 L 650.91,1362.70 L 643.54,1359.59"/>
+<path class="grain" d="M 377.09,1359.59 L 369.73,1362.70 L 377.09,1365.82"/>
+<text class="lbl" x="510.3" y="1358.0" font-size="3.8" font-weight="bold" text-anchor="middle">D2-A-5  Neck binding (bias)</text>
+<text class="lbl" x="510.3" y="1362.7" font-size="3.8" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="510.3" y="1367.4" font-size="3.8" font-weight="normal" text-anchor="middle">Cut 1 on the bias</text>
+<text class="lbl" x="510.3" y="1372.2" font-size="3.8" font-weight="normal" text-anchor="middle">Fabric: linen, ivory</text>
+<text class="lbl" x="510.3" y="1376.9" font-size="3.8" font-weight="normal" text-anchor="middle">45° bias strip, finished 0.8 cm</text></svg>
