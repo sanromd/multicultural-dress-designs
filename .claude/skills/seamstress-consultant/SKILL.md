@@ -70,6 +70,7 @@ Each piece must show: name and code, size, cut quantity (and mirrored pairs), fa
 - Counted charts state the fabric count or waste canvas count. Machine files state the format, hoop size and stitch count.
 - The embroidery is practical: density suits the fabric (heavy satin on lawn puckers; fine stitches vanish in velvet pile), stabiliser is named, and the motif clears seam allowances, darts and closures.
 - If a motif is scaled per size, a transfer exists for each size. A single 100 % drawing used for every size is a defect.
+- Thread numbers recalled from memory must be marked as recalled until checked against a colour card.
 
 ## 3. Solutions
 
