@@ -11,3 +11,5 @@
 
 ## Journal
 - 2026-12-29: research (museum pages via Google Arts & Culture), pattern engine, embroidery library, four designs, renders, STL, booklets, skills, agents. Environment: Python 3.13 system for dressgen; bpy 5.0.1 on Python 3.11 venv for Blender.
+
+- 2026-12-29 14:10: User found renders and booklets below expectation; sent four style references (watercolour/gouache fashion plates, front/back, top-down twirl). Saved them in docs/references/style/. Wrote designs/<dress>/render_prompts.md (front, back, twirl; full and short versions) from the booklet specs, and docs/render_prompt_template.md. No image generated; no credits spent. Booklet rework waits for the user's notes.
