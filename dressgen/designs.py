@@ -158,18 +158,21 @@ def pieces(design_id: str, sz: Size):
     d = design_id
     out = []
     if d == "D1":
-        out += g.blouse(sz, "D1-A", sleeve_style="puff_short", fabric="cotton lawn, ivory")
+        # sleeve band 3.2 cm finished: the counted bead band is 2.5 cm high (draft 1 band was 2.0 cm)
+        out += g.blouse(sz, "D1-A", sleeve_style="puff_short", fabric="cotton lawn, ivory", band_w=3.2)
         out += g.circle_skirt_quarters(sz, "D1-B", L, "cotton-linen", bands=[(round(L * 0.55, 1), "cotton-linen, cochineal"), (round(L * 0.45, 1), "cotton-linen, emerald")], hem=1.0)
         out.append(g.waistband(sz, "D1-C", "cotton-linen, cochineal"))
-        out += g.petticoat(sz, "D1-P", L - 1.5)
+        out += g.petticoat(sz, "D1-P", L + 2.0)   # lace shows 2 cm below the skirt
         out.append(g.sash("D1-S", "Rebozo sash", round(sz.waist * 2.9, 0), 25.0 + (sz.height - 110) * 0.15, "cotton stripe celeste/ivory", note="fringe 6 cm knotted, not in the size"))
-        out.append(g.sash("D1-E", "Embroidered band (ivory linen)", 25.0, 5.0 + 2.0, "linen tape, ivory", note="length = hem circumference of the join; see booklet table"))
+        import math as _m
+        r_join = (sz.waist + 0.5) / (2 * _m.pi) + round(L * 0.55, 1)
+        out.append(g.ring_band(sz, "D1-E", r_join, 5.0, "linen, ivory", name="Embroidered band (curved, over the join)"))
     elif d == "D2":
         out += g.blouse(sz, "D2-A", sleeve_style="puff_34", fabric="linen, ivory")
         out += g.gorset(sz, "D2-G", fabric="cotton velvet, black", tabs=False)
         out += g.gathered_skirt(sz, "D2-B", L, 2.2, "wool, striped (pasiak)", hem=4.0, panels=2, name="Wełniak skirt")
         out.append(g.waistband(sz, "D2-C", "cotton velvet, black"))
-        out += g.petticoat(sz, "D2-P", L - 1.5)
+        out += g.petticoat(sz, "D2-P", L + 2.0)
     elif d == "D3":
         out += g.huipil(sz, "D3-H", fabric="cotton velvet, garnet")
         hol = round(L * 0.30, 1)
@@ -177,14 +180,31 @@ def pieces(design_id: str, sz: Size):
         hem_circ = (sz.waist + 2.0) * 2.4
         out.append(g.ruffle("D3-R", "Holán (white ruffle)", hem_circ * 2.5, hol, "cotton batiste, white", hem=0.0, panels=3 if hem_circ * 2.5 > 280 else 2))
         out.append(g.waistband(sz, "D3-C", "cotton velvet, garnet"))
-        out += g.petticoat(sz, "D3-P", L - 3.0)
+        out += g.petticoat(sz, "D3-P", L - 3.0)   # hidden under the holán
     elif d == "D4":
         out += g.blouse(sz, "D4-A", sleeve_style="puff_short", collar=True, fabric="cotton batiste, ivory")
         out += g.gorset(sz, "D4-G", fabric="cotton velvet, cobalt", tabs=True)
         out += g.circle_skirt_quarters(sz, "D4-B", L, "linen, saffron")
         out.append(g.waistband(sz, "D4-C", "linen, saffron"))
-        out += g.petticoat(sz, "D4-P", L - 1.5)
+        out += g.petticoat(sz, "D4-P", L + 2.0)
+    _mark_placements(design_id, sz, out)
     return out
+
+
+def _mark_placements(design_id, sz, out):
+    """Draw each embroidery placement on its pattern piece (outline + label)."""
+    from .placement import placements
+    P = {p.code: p for p in out}
+    for pl in placements(design_id, sz.code, out):
+        pc = P[pl.piece]
+        for g in getattr(pl.geom, "geoms", [pl.geom]):
+            if g.geom_type != "Polygon" or g.is_empty:
+                continue
+            g = g.simplify(0.08)
+            pc.lines.append(("place", [tuple(map(float, c)) for c in g.exterior.coords]))
+        c = pl.geom.representative_point()
+        pc.labels.append((f"embroidery {pl.key} {'(x' + format(pl.scale, '.2f') + ')' if pl.scale != 1.0 else ''}".strip(),
+                          (float(c.x), float(pl.geom.bounds[3]) + 0.8), 0.3))
 
 
 def embroidery_assets(design_id: str):

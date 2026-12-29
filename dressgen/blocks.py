@@ -53,13 +53,18 @@ def _armhole(sp: Pt, shoulder_dir, ua: Pt, across_x: float, across_y: float) -> 
 
 
 def bodice(sz: Size, front: bool, ease_chest=8.0, ease_waist=None, scye_extra=0.0,
-           neck_widen=0.0, neck_lower=0.0, waist_drop=0.0) -> BodiceDraft:
+           neck_widen=0.0, neck_lower=0.0, waist_drop=0.0, shoulder_len=None, across_in=None) -> BodiceDraft:
     """Half bodice block.
 
     ease_chest: total ease added to the chest girth (cm).
     ease_waist: total ease at the waist; None = straight side seam (no waist shaping).
     scye_extra: lower the underarm by this much (sleeveless garments).
     neck_widen / neck_lower: open the neckline (front or back draft).
+    shoulder_len: finished shoulder length from the (widened) neck point; None = body
+        shoulder. A shorter value cuts the armhole in (narrow straps on a vest worn over
+        puff sleeves).
+    across_in: how far the across-chest/back point sits inside the shoulder point (cm);
+        None = block default (1.4 front, 0.9 back).
     """
     C, N = sz.chest, sz.neck
     quarter = (C + ease_chest) / 4.0
@@ -67,13 +72,13 @@ def bodice(sz: Size, front: bool, ease_chest=8.0, ease_waist=None, scye_extra=0.
     nw = N / 6.0 + 0.6 + neck_widen                       # neck width from centre line
     nd = (N / 6.0 + 1.2 + neck_lower) if front else (1.6 + neck_lower)  # neck depth below NP level
     drop = 2.6 if front else 1.9                         # shoulder slope
-    sl = sz.shoulder + (0.0 if front else 0.4)            # back shoulder slightly longer (ease)
+    sl = (sz.shoulder if shoulder_len is None else shoulder_len) + (0.0 if front else 0.4)  # back shoulder slightly longer (ease)
     sx = math.sqrt(max(sl ** 2 - drop ** 2, 1.0))
     npnt = (nw, 0.0)
     sp = (nw + sx, drop)
     scye = C / 5.0 + 3.2 + scye_extra                    # NP level -> underarm
     ua = (width, scye)
-    across = sp[0] - (1.4 if front else 0.9)
+    across = sp[0] - ((1.4 if front else 0.9) if across_in is None else across_in)
     across_y = drop + 0.55 * (scye - drop)
     arm = _armhole(sp, ((sp[0] - npnt[0]) / sl, (sp[1] - npnt[1]) / sl), ua, across, across_y)
     # waist level (back measured from nape; front taken equal at the side)

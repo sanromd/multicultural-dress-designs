@@ -138,12 +138,24 @@ def build_layouts(did, s="110"):
 
 
 # ------------------------------------------------------------------ embroidery
+STITCH_FABRIC = {
+    "d1_skirt_band": "ivory_linen", "d2_sleeve_spray": "ivory_linen", "d2_gorset_spray": "black_velvet",
+    "d3_huipil_field": "garnet_velvet", "d3_skirt_band": "garnet_velvet", "d3_holan_edge": "white_batiste",
+    "d4_gorset_spray": "cobalt_velvet", "poblana_band": "ivory_lawn", "guarda_pampa": "wool_brown",
+    "randa_collar_chart": "white_batiste",
+}
+
+
 def build_embroidery(did):
+    from . import stitchart as ST
+    from . import compositions as KK
+    from . import placement as PL
     d = out_dir(did, "embroidery")
     bg = {"D1": "#f2ead8", "D2": "#161616", "D3": "#5a1022", "D4": "#22408f"}[did]
     manifest = []
     for key, kind, obj in DZ.embroidery_assets(did):
         base = os.path.join(d, key)
+        fab = STITCH_FABRIC.get(key, "ivory_linen")
         if kind == "motif":
             back = bg
             if key in ("d1_skirt_band", "d2_sleeve_spray") or key.startswith("wianek"):
@@ -151,30 +163,32 @@ def build_embroidery(did):
             if key == "d3_holan_edge":
                 back = "#bfc7d5"
             pv = E.preview_svg(obj, background=back)
-            open(base + "_colour.svg", "w").write(pv)
-            cairosvg.svg2png(bytestring=pv.encode(), write_to=base + "_colour.png", scale=8)
+            open(base + "_colour_key.svg", "w").write(pv)
+            ST.render_motif(obj, fab, ppmm=14.0, out_png=base + "_stitched.png")
             tr = E.transfer_svg(obj, obj.name)
             open(base + "_transfer_1to1.svg", "w").write(tr)
             cairosvg.svg2pdf(bytestring=tr.encode(), write_to=base + "_transfer_1to1.pdf")
             x0, y0, x1, y1 = obj.bounds()
-            manifest.append(dict(key=key, kind=kind, name=obj.name, source=obj.source,
+            manifest.append(dict(key=key, kind=kind, name=obj.name, source=obj.source, fabric=fab,
                                  size_mm=[round(x1 - x0), round(y1 - y0)], threads=E.thread_table(obj)))
         elif kind == "chart":
             sv = C.chart_svg(obj)
             open(base + "_chart.svg", "w").write(sv)
             cairosvg.svg2pdf(bytestring=sv.encode(), write_to=base + "_chart.pdf")
             cairosvg.svg2png(bytestring=sv.encode(), write_to=base + "_chart.png", output_width=1800)
+            ST.render_chart(obj, fab, ppmm=14.0, out_png=base + "_stitched.png",
+                            stitch="darn" if key == "randa_collar_chart" else "cross")
             if key in DZ.DESIGNS[did]["machine"]:
                 C.chart_to_machine(obj, base + "_machine_2mm")
-            manifest.append(dict(key=key, kind=kind, name=obj["name"], source=obj["source"], note=obj["note"],
+            manifest.append(dict(key=key, kind=kind, name=obj["name"], source=obj["source"], note=obj["note"], fabric=fab,
                                  size_stitches=[len(obj["grid"][0]), len(obj["grid"])],
-                                 threads=[(E.THREADS[t][1], t, E.T(t), "cross stitch") for t, _ in obj["key"].values()]))
+                                 threads=[(E.THREADS[t][1], t, E.T(t), "cross stitch" if key != "randa_collar_chart" else "darning (zurcido)")
+                                          for t, _ in obj["key"].values()]))
         elif kind == "cutwork":
             sv = C.cutwork_svg(colors=("emerald", "#c8186f", "#22408f", "#e3701f"), n=4)
             open(base + "_appliqué_1to1.svg", "w").write(sv)
             cairosvg.svg2pdf(bytestring=sv.encode(), write_to=base + "_appliqué_1to1.pdf")
             cairosvg.svg2png(bytestring=sv.encode(), write_to=base + "_colour.png", scale=6)
-            # single-flag template for cutting
             g, outer = C.cutwork_flag()
             tsv = (f'<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="85mm" viewBox="-5 -5 70 85"><rect x="-5" y="-5" width="70" height="85" fill="white"/>'
                    f'<path d="{C._poly_d(outer,0,0)}" fill="none" stroke="#111" stroke-width="0.3"/>'
@@ -185,6 +199,40 @@ def build_embroidery(did):
             manifest.append(dict(key=key, kind=kind, name="Papel picado x wycinanki appliqué flags",
                                  source="Mexican papel picado and Polish wycinanki paper-cutting; original design",
                                  size_mm=[60, 70], threads=[]))
+    # curved transfers for the D1 skirt band: one quarter per size, drawn on the arc
+    if did == "D1":
+        for s in ORDER:
+            ps = DZ.pieces(did, SIZES[s])
+            band = [p for p in ps if p.code == "D1-E"][0]
+            r0 = math.hypot(*band.edge("inner").pts[0]); r1 = math.hypot(*band.edge("outer").pts[0])
+            rm = (r0 + r1) / 2 * 10.0
+            Lq = math.pi * rm / 2 - 20.0                      # leave 10 mm free at each seam
+            n = max(1, round(Lq / 120.0))
+            m = KK.d1_skirt_band(Lq, period=Lq / n)
+            cm = KK.warp_to_arc(m.transformed(dx=10.0), rm)
+            cm.name = f"D1 skirt band, curved quarter, size {s} (radius {rm / 10:.1f} cm, {n} repeats)"
+            tr = E.transfer_svg(cm, cm.name)
+            path = os.path.join(d, f"d1_skirt_band_quarter_{s}_transfer_1to1")
+            open(path + ".svg", "w").write(tr)
+            cairosvg.svg2pdf(bytestring=tr.encode(), write_to=path + ".pdf")
+            if s == "110":
+                ST.render_motif(cm, "ivory_linen", ppmm=5.0, out_png=os.path.join(d, "d1_skirt_band_quarter_110_stitched.png"))
+    # placement diagrams and table for all sizes
+    pdir = out_dir(did, "embroidery", "placement")
+    table = []
+    for s in ORDER:
+        ps = DZ.pieces(did, SIZES[s])
+        P = {p.code: p for p in ps}
+        pls = PL.placements(did, s, ps)
+        for pl in pls:
+            table.append(dict(size=s, piece=pl.piece, piece_name=P[pl.piece].name, key=pl.key, scale=pl.scale,
+                              fits=pl.fits, mirror=pl.mirror, anchor=pl.anchor, repeat=pl.repeat, note=pl.note,
+                              bbox_cm=[round(v, 1) for v in pl.geom.bounds]))
+        if s == "110":
+            for code in sorted({pl.piece for pl in pls}):
+                sv = PL.placement_svg([pl for pl in pls if pl.piece == code], P[code], f"{code} {P[code].name} — size 110", scale_px=14)
+                cairosvg.svg2png(bytestring=sv.encode(), write_to=os.path.join(pdir, f"{did}_110_{code}_placement.png"))
+    json.dump(table, open(os.path.join(pdir, "placements.json"), "w"), indent=1, ensure_ascii=False)
     json.dump(manifest, open(os.path.join(d, "manifest.json"), "w"), indent=1, ensure_ascii=False)
     return manifest
 
