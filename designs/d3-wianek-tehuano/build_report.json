@@ -3,7 +3,7 @@
   "110": {
    "sheet_cm": [
     122.0,
-    133.4
+    129.4
    ],
    "a4_tiles": [
     6,
@@ -15,12 +15,12 @@
      "name": "Huipil (front + back in one, fold at shoulders)",
      "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
      "fabric": "cotton velvet, garnet",
-     "note": "finished width 38.0 cm, length 29.5 cm front and back",
+     "note": "finished width 35.0 cm, length 27.5 cm front and back",
      "bbox_cm": [
       0.0,
-      -32.0,
-      20.5,
-      32.0
+      -30.0,
+      19.0,
+      30.0
      ]
     },
     {
@@ -93,7 +93,7 @@
   "122": {
    "sheet_cm": [
     126.0,
-    143.4
+    139.4
    ],
    "a4_tiles": [
     6,
@@ -105,12 +105,12 @@
      "name": "Huipil (front + back in one, fold at shoulders)",
      "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
      "fabric": "cotton velvet, garnet",
-     "note": "finished width 40.0 cm, length 32.5 cm front and back",
+     "note": "finished width 37.0 cm, length 30.5 cm front and back",
      "bbox_cm": [
       0.0,
-      -35.0,
-      21.5,
-      35.0
+      -33.0,
+      20.0,
+      33.0
      ]
     },
     {
@@ -183,7 +183,7 @@
   "152": {
    "sheet_cm": [
     142.0,
-    168.4
+    164.4
    ],
    "a4_tiles": [
     7,
@@ -195,12 +195,12 @@
      "name": "Huipil (front + back in one, fold at shoulders)",
      "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
      "fabric": "cotton velvet, garnet",
-     "note": "finished width 46.0 cm, length 40.0 cm front and back",
+     "note": "finished width 43.0 cm, length 38.0 cm front and back",
      "bbox_cm": [
       0.0,
-      -42.5,
-      24.5,
-      42.5
+      -40.5,
+      23.0,
+      40.5
      ]
     },
     {
@@ -275,8 +275,8 @@
   "110": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
-    "length_cm": 110.0,
-    "buy_m": 1.3,
+    "length_cm": 106.0,
+    "buy_m": 1.2,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton batiste, white": {
@@ -295,8 +295,8 @@
   "122": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
-    "length_cm": 120.0,
-    "buy_m": 1.4,
+    "length_cm": 116.0,
+    "buy_m": 1.3,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton batiste, white": {
@@ -315,7 +315,7 @@
   "152": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
-    "length_cm": 144.0,
+    "length_cm": 140.0,
     "buy_m": 1.6,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },

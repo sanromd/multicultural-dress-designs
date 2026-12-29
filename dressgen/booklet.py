@@ -249,6 +249,17 @@ def build(did):
                 tt.setStyle(TableStyle([("BACKGROUND", (1, i), (1, i), colors.HexColor(t[2])),
                                         ("TEXTCOLOR", (1, i), (1, i), colors.white if _dark(t[2]) else colors.black)]))
             S.append(tt)
+    # ---------------- 3D print
+    pr = os.path.join(base, "print", "print_report.json")
+    if os.path.exists(pr):
+        r = json.load(open(pr))
+        S += [PageBreak(), P("3D-printable figurine", H1),
+              P(f"File: print/{r['clean']} — {r['size_mm'][0]} x {r['size_mm'][1]} x {r['size_mm'][2]} mm, {r['volume_cm3']} cm³, "
+                f"{'watertight' if r['watertight'] else 'NOT watertight'}, {r['bodies_after']} solid body, {r['faces']} triangles (checked with trimesh). {r['note']}", SMALL)]
+        pp = os.path.join(base, "print", f"{did}_print_preview.png")
+        if os.path.exists(pp):
+            S.append(img(pp, 120, 150))
+        S.append(P("The wianek (flowers, ribbons and band) is left off the print because its parts are thinner than a printer can make at this scale. Scale the STL in the slicer for other heights.", SMALL))
     # ---------------- safety, care, flags, references
     S += [PageBreak(), P("10. Safety, care, open questions and sources", H1), P("Safety", H2)]
     S += [P("• " + s, SMALL) for s in TX.SAFETY]
