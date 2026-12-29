@@ -76,3 +76,17 @@ D3 Wianek Tehuano:
 - Holán: shows two white layers (holán plus petticoat); the spec hides the petticoat.
 - Twirl: about ten long ribbons fly out to arm's length, more than the five ribbons of 35 cm or less in the spec. Front and back show five ribbons ending near the shoulder blades, which matches.
 - Fixes for round 2 (inferred): "no sleeves, the shoulders are part of one rectangle that drops over the upper arm"; "long green leaves radiate from the centre rose like a sunburst"; "six flat gores, no gathers"; "exactly five short ribbons ending at the shoulder blades, no other ribbons".
+
+### Round 2 — 2026-12-29 17:40 UTC (Higgsfield, round-2 prompts from PR #2)
+
+Images: renders/D3_front.png and D3_back.png (1536 x 2720 px), D3_twirl.png (2048 x 2048 px); they replace round 1. Checked by eye against the second-pass flats and the outfit list above (verified by viewing, 2026-12-29 17:50 UTC). Not regenerated.
+
+Common to all four dresses:
+
+- Twirl: still not top-down. All four show a front view of the spinning girl from a slight high angle. The camera line at the start of the prompt did not work with this model (verified by viewing). Next fix (inferred): attach ref_twirl_top_view.jpeg as an image reference, or use a model that takes a composition reference.
+- Skin: warmer than round 1 and closer to olive (verified by viewing). Brown eyes, brown hair, brown Mary Janes, child proportions of about 4-5 years: match.
+
+- Huipil: drawn with cap sleeves and a shoulder seam. The spec is a sleeveless rectangle folded at the shoulder, with slit arm openings.
+- Embroidery: front and back fields now both present, as the spec says. The skirt flower band and the white holán match.
+- Ribbons: many long ribbons hang at both sides of the face and down the back; the spec has five short ribbons down the back only.
+- Back: the head faces mostly away (a small part of the cheek shows).

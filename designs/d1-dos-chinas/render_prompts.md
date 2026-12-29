@@ -77,3 +77,17 @@ D1 Dos Chinas:
 - Back: a bead band runs across the back yoke; the spec has no embroidery on the blouse back. Back buttons and the centre-back rebozo knot match.
 - All views: the petticoat shows about 8-10 cm below the skirt; the spec is 2 cm. The skirt reads as gathered, not as a circle skirt (no bias drape at the hem).
 - Fixes for round 2 (inferred): "round neckline with no slit"; "no embroidery on the blouse back" inside the outfit list; "rebozo knot at centre back, nothing tied at the front"; "petticoat lace shows only a thin 2 cm edge"; "circle skirt, smooth at the waist, flaring in soft bias folds".
+
+### Round 2 — 2026-12-29 17:40 UTC (Higgsfield, round-2 prompts from PR #2)
+
+Images: renders/D1_front.png and D1_back.png (1536 x 2720 px), D1_twirl.png (2048 x 2048 px); they replace round 1. Checked by eye against the second-pass flats and the outfit list above (verified by viewing, 2026-12-29 17:50 UTC). Not regenerated.
+
+Common to all four dresses:
+
+- Twirl: still not top-down. All four show a front view of the spinning girl from a slight high angle. The camera line at the start of the prompt did not work with this model (verified by viewing). Next fix (inferred): attach ref_twirl_top_view.jpeg as an image reference, or use a model that takes a composition reference.
+- Skin: warmer than round 1 and closer to olive (verified by viewing). Brown eyes, brown hair, brown Mary Janes, child proportions of about 4-5 years: match.
+
+- Front: matches the spec. Round neck with no slit, bead band straight across the yoke, 3 cm sleeve bands with lace, red over green skirt with the ivory flower band at the join, thin petticoat lace edge.
+- Rebozo: knotted at the front in the front and twirl views, and at centre back in the back view. The spec ties it at centre back only.
+- Back: the head turns to a profile. A bead band still runs across the back yoke; the spec has no embroidery on the blouse back. Back buttons match.
+- Skirt: reads as gathered at the waist; the spec is a circle skirt, smooth at the waist with bias folds at the hem.

@@ -77,3 +77,16 @@ D2 Pampa i Łowicz:
 - Guarda pampa: diamonds and linking bars read well, but the small stepped cross inside each diamond is missing. Orange stripes read wider than the 4 + 2 mm marigold in the sequence.
 - All views: the petticoat shows about 5-6 cm; the spec is 2 cm.
 - Fixes for round 2 (inferred): move "brown leather Mary Jane shoes" into the outfit list; "ribbons hang only down the back"; "gorset back plain black velvet, no embroidery"; "each diamond holds a small stepped cross"; "orange only as thin pinstripes".
+
+### Round 2 — 2026-12-29 17:40 UTC (Higgsfield, round-2 prompts from PR #2)
+
+Images: renders/D2_front.png and D2_back.png (1536 x 2720 px), D2_twirl.png (2048 x 2048 px); they replace round 1. Checked by eye against the second-pass flats and the outfit list above (verified by viewing, 2026-12-29 17:50 UTC). Not regenerated.
+
+Common to all four dresses:
+
+- Twirl: still not top-down. All four show a front view of the spinning girl from a slight high angle. The camera line at the start of the prompt did not work with this model (verified by viewing). Next fix (inferred): attach ref_twirl_top_view.jpeg as an image reference, or use a model that takes a composition reference.
+- Skin: warmer than round 1 and closer to olive (verified by viewing). Brown eyes, brown hair, brown Mary Janes, child proportions of about 4-5 years: match.
+
+- Front: matches the spec. Narrow gorset straps show the puff sleeves; sleeve sprays, gorset sprays, striped wełniak, guarda band and petticoat lace match. Shoes are now brown.
+- Back: the head faces away, as asked. The gorset back still carries two flower sprays; the spec has a plain velvet back.
+- Ribbons: they hang from the wreath at both sides of the face; the spec has them down the back only.

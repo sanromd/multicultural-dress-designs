@@ -76,3 +76,16 @@ D4 Tres Patrias:
 - Front: ribbons reach about the waist, which is probably longer than 35 cm at size 110 (inferred from proportions).
 - All views: the skirt reads as gathered, not a circle skirt; the petticoat shows about 5 cm, not 2 cm.
 - Fixes for round 2 (inferred): "the back of the gorset is plain cobalt velvet with two princess seams only, no buttons, no cord, no ribbon, no embroidery"; "flags hang in one row just above the hem, small, 12 or more around the skirt"; "ribbons end at the shoulder blades".
+
+### Round 2 — 2026-12-29 17:40 UTC (Higgsfield, round-2 prompts from PR #2)
+
+Images: renders/D4_front.png and D4_back.png (1536 x 2720 px), D4_twirl.png (2048 x 2048 px); they replace round 1. Checked by eye against the second-pass flats and the outfit list above (verified by viewing, 2026-12-29 17:50 UTC). Not regenerated.
+
+Common to all four dresses:
+
+- Twirl: still not top-down. All four show a front view of the spinning girl from a slight high angle. The camera line at the start of the prompt did not work with this model (verified by viewing). Next fix (inferred): attach ref_twirl_top_view.jpeg as an image reference, or use a model that takes a composition reference.
+- Skin: warmer than round 1 and closer to olive (verified by viewing). Brown eyes, brown hair, brown Mary Janes, child proportions of about 4-5 years: match.
+
+- Front: the decorative lacing, the buttons, the tab peplum, the filet collar and the yellow skirt match. The three-nation sprays sit on the front panels beside the lacing; the second pass moved them to the side-front panels.
+- Back: the head turns to a profile. The gorset back shows lacing, buttons and flower sprays; the spec has a plain velvet back with the tabs only.
+- Flags: about 15 visible across the front, which fits the 32 in the spec. They hang about 10-15 cm above the hem; the spec puts them 6 cm above the hem.
