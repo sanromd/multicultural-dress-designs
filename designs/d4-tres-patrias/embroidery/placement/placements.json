@@ -1,0 +1,110 @@
+[
+ {
+  "size": "110",
+  "piece": "D4-G-2",
+  "piece_name": "Gorset side front",
+  "key": "d4_gorset_spray",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": true,
+  "anchor": "side-front panel: centred between the princess and side seams, top 1.0 cm above the underarm point",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   10.1,
+   15.8,
+   12.9,
+   26.8
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D4-B-1",
+  "piece_name": "Circle skirt quarter",
+  "key": "cutwork_flags",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower point of each flag 6.0 cm above the finished hem; flags hang square to the hem; cord line 0.5 cm above the flag tops",
+  "repeat": "8 flags per quarter, 32 in all; colours in order emerald, rosa, cobalt, orange",
+  "note": "",
+  "bbox_cm": [
+   1.0,
+   1.0,
+   48.0,
+   48.0
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D4-G-2",
+  "piece_name": "Gorset side front",
+  "key": "d4_gorset_spray",
+  "scale": 1.07,
+  "fits": true,
+  "mirror": true,
+  "anchor": "side-front panel: centred between the princess and side seams, top 1.0 cm above the underarm point",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   10.6,
+   16.6,
+   13.5,
+   28.4
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D4-B-1",
+  "piece_name": "Circle skirt quarter",
+  "key": "cutwork_flags",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower point of each flag 6.0 cm above the finished hem; flags hang square to the hem; cord line 0.5 cm above the flag tops",
+  "repeat": "9 flags per quarter, 36 in all; colours in order emerald, rosa, cobalt, orange",
+  "note": "",
+  "bbox_cm": [
+   1.1,
+   1.1,
+   53.7,
+   53.7
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D4-G-2",
+  "piece_name": "Gorset side front",
+  "key": "d4_gorset_spray",
+  "scale": 1.27,
+  "fits": true,
+  "mirror": true,
+  "anchor": "side-front panel: centred between the princess and side seams, top 1.0 cm above the underarm point",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   12.0,
+   19.0,
+   15.5,
+   33.0
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D4-B-1",
+  "piece_name": "Circle skirt quarter",
+  "key": "cutwork_flags",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower point of each flag 6.0 cm above the finished hem; flags hang square to the hem; cord line 0.5 cm above the flag tops",
+  "repeat": "11 flags per quarter, 44 in all; colours in order emerald, rosa, cobalt, orange",
+  "note": "",
+  "bbox_cm": [
+   1.4,
+   1.4,
+   68.2,
+   68.2
+  ]
+ }
+]

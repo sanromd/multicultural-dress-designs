@@ -28,3 +28,10 @@ description: Draft, grade, check and export children's sewing patterns with the 
 
 ## Grading note
 Sizes are drafted from each size's measurements (not by scaling), so proportions follow the chart. 152 cm uses a pre-pubertal chart; add bust shaping only if the wearer needs it.
+
+## Second-pass checks (29 Dec 2026)
+- A pull-over neck must be at least head girth + 5 cm (test `test_huipil_goes_over_the_head`).
+- An overlayer strap ends inside the shoulder point of the garment under it.
+- Draft a circle-skirt waist at waist + 0.5 cm (bias stretch). Put the grain on the CF/CB edge.
+- Measure petticoat length to the lace edge.
+- Layouts rotate each piece to its grain, keep one nap direction, and reserve 5 cm round embroidered pieces.

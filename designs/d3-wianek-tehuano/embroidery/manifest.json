@@ -4,6 +4,7 @@
   "kind": "motif",
   "name": "D3 huipil field — Tehuana roses with poppies and cornflowers",
   "source": "Isthmus of Tehuantepec gala huipil; Polish poppy and cornflower motifs",
+  "fabric": "garnet_velvet",
   "size_mm": [
    172,
    190
@@ -166,6 +167,7 @@
   "kind": "motif",
   "name": "D3 skirt band — Tehuana roses and poppies",
   "source": "Tehuana enagua floral band",
+  "fabric": "garnet_velvet",
   "size_mm": [
    343,
    45
@@ -298,6 +300,7 @@
   "kind": "motif",
   "name": "D3 holán edge — Kraków eyelet scallops",
   "source": "Kraków white openwork embroidery (haft dziurkowy), recalled",
+  "fabric": "white_batiste",
   "size_mm": [
    244,
    21
@@ -328,6 +331,7 @@
   "kind": "motif",
   "name": "Wianek flower set (embroidered felt-wool or fabric flowers)",
   "source": "",
+  "fabric": "ivory_linen",
   "size_mm": [
    111,
    39

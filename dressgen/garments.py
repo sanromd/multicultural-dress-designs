@@ -330,8 +330,10 @@ def circle_skirt_quarters(sz: Size, code: str, length: float, fabric, bands=None
             Edge("hem" if last else "join_out", outer, hem if last else SA),
             Edge("seam_b", [(r1, 0), (r0, 0)], 1.5),
         ], cut="Cut 4 (one per quarter)", fabric=fab,
-            grain=(((r0 + 2) * 0.7071, (r0 + 2) * 0.7071), ((r1 - 3) * 0.7071, (r1 - 3) * 0.7071)))
-        pc.note = f"inner radius {r0:.2f} cm, outer {r1:.2f} cm; grain on the 45° line"
+            grain=((2.0, r0 + 1.0), (2.0, r1 - 2.0)))
+        # Straight grain along the CF/CB edge: the quarters nest two across 140-150 cm
+        # fabric. Draft 1 put the grain on the 45° line, which needs about twice the fabric.
+        pc.note = f"inner radius {r0:.2f} cm, outer {r1:.2f} cm; grain parallel to the CF/CB edge"
         if last:
             pc.labels.append(("Hang 24 h before levelling the hem (bias drop)", ((r1 - 6) * 0.6, (r1 - 6) * 0.78), 0.35))
         pieces.append(pc)
@@ -417,6 +419,6 @@ def ring_band(sz: Size, code: str, r_mid: float, width: float, fabric, name="Emb
         Edge("outer", outer, turn),
         Edge("seam_b", [(r1, 0), (r0, 0)], 1.0),
     ], cut="Cut 4 (one per quarter)", fabric=fabric,
-        grain=(((r0 + 0.5) * 0.7071 - 2, (r0 + 0.5) * 0.7071 + 2), ((r1 - 0.5) * 0.7071 + 2, (r1 - 0.5) * 0.7071 - 2)))
+        grain=((1.0, r0 + 0.5), (1.0, r1 - 0.5)))
     pc.note = f"finished width {width:.1f} cm on radius {r_mid:.1f} cm; embroider before cutting out"
     return pc

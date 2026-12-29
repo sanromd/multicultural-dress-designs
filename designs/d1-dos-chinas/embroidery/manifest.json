@@ -4,6 +4,7 @@
   "kind": "motif",
   "name": "D1 skirt band — ceibo, dahlia, cempasúchil",
   "source": "Ceibo (AR national flower), dahlia (MX national flower), cempasúchil (MX)",
+  "fabric": "ivory_linen",
   "size_mm": [
    364,
    28
@@ -155,6 +156,7 @@
   "name": "Poblana bead band",
   "source": "China poblana blouse bead bands (geometric + floral), recreated as counted work",
   "note": "Repeat 12 stitches; on 14-count waste canvas 2.2 cm per repeat, band 2.5 cm high.",
+  "fabric": "ivory_lawn",
   "size_stitches": [
    96,
    14
@@ -216,6 +218,7 @@
   "name": "Randa-style filet collar edge",
   "source": "Randa of El Cercado, Monteros, Tucumán (needle lace on knotted mesh)",
   "note": "Mesh square ~2 mm. F = darned (zurcido) square, S = spider/rosette square, . = open mesh.",
+  "fabric": "white_batiste",
   "size_stitches": [
    64,
    13
@@ -225,13 +228,13 @@
     "B5200",
     "white",
     "#fafaf7",
-    "cross stitch"
+    "darning (zurcido)"
    ],
    [
     "Ecru",
     "ecru",
     "#e8dcc4",
-    "cross stitch"
+    "darning (zurcido)"
    ]
   ]
  },
@@ -240,6 +243,7 @@
   "kind": "motif",
   "name": "Wianek flower set (embroidered felt-wool or fabric flowers)",
   "source": "",
+  "fabric": "ivory_linen",
   "size_mm": [
    69,
    48

@@ -9,7 +9,7 @@ patterns:
 textures:
 	$(PY) -m dressgen.textures $(DESIGNS)
 sketches:
-	$(PY) -m dressgen.sketches $(DESIGNS)
+	$(PY) -m dressgen.flats $(DESIGNS)
 renders:
 	for d in $(DESIGNS); do RES_PCT=80 $(BPY) blender/scene.py $$d --samples 48; done
 print:

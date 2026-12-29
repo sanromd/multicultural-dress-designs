@@ -26,3 +26,9 @@ description: Design and chart folk embroidery (Polish Łowicz/Kraków, Mexican T
 2. Render the preview on the real ground colour; zoom in (scale 8). Compare with the reference photo side by side. Fix shapes, density, colour order.
 3. Export transfer (numbered areas + key) and thread table. DMC codes in `THREADS` are recalled: confirm on a DMC card.
 4. Only counted charts get machine files automatically. Satin/chain flowers need a human digitiser for machine work.
+
+## Second-pass tools (29 Dec 2026)
+- Render stitch-level previews with `dressgen/stitchart.py` (satin, radial Łowicz bands, long-and-short, chain rows, stem, knots, cross, darn). A flat colour fill is not an embroidery preview.
+- Place every motif with `dressgen/placement.py`. Check the 1.2 cm margin inside the seam line for every size. Record the scale per size.
+- Mark satin direction on transfers. Split satin areas longer than 8 mm (recalled practice).
+- A band over a circle-skirt seam must be cut and drawn on the curve (`compositions.warp_to_arc`, `garments.ring_band`).

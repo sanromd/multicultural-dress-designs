@@ -52,8 +52,8 @@ DESIGNS = {
                "a nod to the blue-and-white rebozos of Santa María del Río and to the Argentine flag at the same time."),
         palette=["cochineal", "emerald", "ivory", "celeste", "marigold", "rosa"],
         garments=[
-            ("Blouse", "Ivory cotton lawn, short puff sleeves, round neck, back buttons. Poblana bead band (counted cross stitch, 2.5 cm) around the front neckline and on the sleeve bands. Narrow cotton or randa lace under the sleeve bands."),
-            ("Circle skirt", "Full circle in mid-weight cotton-linen: upper 55 % cochineal red, lower 45 % emerald. The join is covered by a 50 mm ivory linen band embroidered with ceibo, dahlia and cempasúchil."),
+            ("Blouse", "Ivory cotton lawn, short puff sleeves, round neck, back buttons. Poblana bead band (counted cross stitch, 2.5 cm high) straight across the front yoke 2 cm below the neck, and on the 3.2 cm sleeve bands. Narrow cotton or randa lace under the sleeve bands."),
+            ("Circle skirt", "Full circle in mid-weight cotton-linen: upper 55 % cochineal red, lower 45 % emerald. The join is covered by a curved 5 cm ivory linen band (four quarters cut on the curve) embroidered with ceibo, dahlia and cempasúchil."),
             ("Petticoat", "White cotton voile, two tiers, 3 cm cotton lace showing 2 cm below the skirt."),
             ("Rebozo sash", "Celeste-and-ivory striped cotton, 25 x 160 cm (110), knotted fringe (rapacejo) 6 cm, tied at the back."),
             ("Hair", "Ivory ribbon bow with one fabric ceibo flower and one dahlia on a clip."),
@@ -81,7 +81,7 @@ DESIGNS = {
         palette=["emerald", "grass", "celeste", "ivory", "marigold", "black", "pampa_brown", "cream"],
         garments=[
             ("Blouse", "Ivory linen, three-quarter puff sleeves gathered into a band with a cotton lace frill; Łowicz-style sprays on the upper sleeves."),
-            ("Gorset", "Black cotton velvet, princess seams, scooped neck, edge-to-edge front with hidden hooks; Łowicz rose, ceibo and cornflower sprays on both fronts."),
+            ("Gorset", "Black cotton velvet, princess seams, narrow straps so the puff sleeves show, scooped neck, edge-to-edge front with hidden hooks; Łowicz rose, ceibo and cornflower sprays on both fronts."),
             ("Wełniak skirt", "Striped wool challis or fine wool flannel (stripe sequence in the booklet), gathered 2.2:1 into a black velvet waistband; guarda pampa band 4.7 cm above the hem."),
             ("Petticoat", "White cotton voile, two tiers, lace hem (adds swing for parades)."),
             ("Wianek", "Headband with fabric poppy, cornflower, ceibo and Łowicz rose; ribbons in celeste, ivory, emerald and orange, 35 cm long."),
@@ -107,7 +107,7 @@ DESIGNS = {
                "Garnet velvet, magenta and marigold suit olive skin and brown hair."),
         palette=["garnet", "rosa", "marigold", "emerald", "celeste", "ivory"],
         garments=[
-            ("Huipil", "Garnet cotton velvet, short and boxy (rectangular construction, fold at the shoulders), square neck, lined in cotton voile; Tehuana roses with poppies and cornflowers in chain stitch; neck and hem edged with a green sawtooth ribbon (Kraków ząbki)."),
+            ("Huipil", "Garnet cotton velvet, short and boxy (rectangular construction, fold at the shoulders), square neck large enough to pass over the head, lined in cotton voile; front and back fields of Tehuana roses with poppies and cornflowers in chain stitch; neck and hem edged with a green sawtooth ribbon (Kraków ząbki)."),
             ("Enagua", "Six-gore A-line skirt in garnet cotton velvet or cotton sateen, floral band above the holán."),
             ("Holán", "White cotton batiste, depth 30 % of skirt length, gathered 2.5:1, lower edge in Kraków eyelet scallops (or ready-made cotton broderie anglaise)."),
             ("Petticoat", "White cotton voile, one tier is enough under the holán."),
@@ -134,8 +134,8 @@ DESIGNS = {
         palette=["cobalt", "saffron", "ivory", "teal", "rosa", "emerald", "cochineal", "celeste"],
         garments=[
             ("Blouse", "Ivory cotton batiste, short puff sleeves, flat collar in randa lace (commissioned) or batiste edged with lace."),
-            ("Gorset", "Cobalt cotton velvet, Kraków cut: princess seams, edge-to-edge front with hidden hooks and stitched-down decorative lacing, teal sawtooth ribbon beside the opening, covered buttons, peplum of folded tabs bound in rosa."),
-            ("Circle skirt", "Full circle in saffron linen or cotton-linen; appliqué border of 10-14 cut-work flags (papel picado x wycinanki) in emerald, rosa, cobalt and orange on a brown cord line."),
+            ("Gorset", "Cobalt cotton velvet, Kraków cut: princess seams, narrow straps, edge-to-edge front with hidden hooks and stitched-down decorative lacing, teal sawtooth ribbon beside the opening, covered buttons, peplum of folded tabs bound in rosa; three-nation flower spray on each side-front panel."),
+            ("Circle skirt", "Full circle in saffron linen or cotton-linen; appliqué border of cut-work flags (papel picado x wycinanki: 32 at size 110, 36 at 122, 44 at 152) in emerald, rosa, cobalt and orange hanging from a brown cord, 6 cm above the hem."),
             ("Petticoat", "White cotton voile, two tiers, lace hem."),
             ("Wianek", "Wreath with poppy, cornflower, dahlia, cempasúchil and ceibo; ribbons in three pairs of flag colours: white-red, green-white-red, celeste-white."),
         ],

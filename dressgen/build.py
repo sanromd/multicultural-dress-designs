@@ -95,18 +95,36 @@ def _unfold(p):
     return poly
 
 
+def _on_grain(p, poly):
+    """Rotate a piece so its grain line runs along the fabric length (selvedge = y axis).
+    Draft 1 laid the pieces as drafted, so the circle-skirt quarters (grain at 45°) and the
+    bias strip were cut off grain. All pieces keep one direction (velvet nap)."""
+    from shapely.affinity import rotate as srot
+    if p.grain:
+        (x0, y0), (x1, y1) = p.grain
+        ang = math.degrees(math.atan2(y1 - y0, x1 - x0))
+        poly = srot(poly, 90.0 - ang, origin="centroid")
+    if "bias" in p.cut.lower():
+        poly = srot(poly, 45.0, origin="centroid")
+    return poly
+
+
 def build_layouts(did, s="110"):
+    from .placement import placements
     sz = SIZES[s]
     ps = DZ.pieces(did, sz)
+    embroidered = {pl.piece for pl in placements(did, s, ps)}
     groups = defaultdict(list)
     for p in ps:
+        poly = _on_grain(p, _unfold(p))
+        if p.code in embroidered:
+            # embroider on uncut fabric: reserve a 5 cm frame margin round the piece
+            poly = poly.envelope.buffer(5.0, join_style=2)
         if p.code.endswith("-5") and "tab" in p.name.lower():
             n = int(round((sz.waist + 2.5) / (2.5 if sz.height < 140 else 3.0)))  # tabs overlap by half
-            groups[p.fabric] += [_unfold(p)] * n
+            groups[p.fabric] += [poly] * n
             continue
-        if "on the bias" in p.cut:
-            pass
-        groups[p.fabric] += [_unfold(p)] * _copies(p.cut)
+        groups[p.fabric] += [poly] * _copies(p.cut)
     res = {}
     d = out_dir(did, "patterns", s)
     for fab, polys in groups.items():
@@ -211,10 +229,16 @@ def build_embroidery(did):
             m = KK.d1_skirt_band(Lq, period=Lq / n)
             cm = KK.warp_to_arc(m.transformed(dx=10.0), rm)
             cm.name = f"D1 skirt band, curved quarter, size {s} (radius {rm / 10:.1f} cm, {n} repeats)"
-            tr = E.transfer_svg(cm, cm.name)
+            tr = E.transfer_svg(cm, cm.name, key_top=True)
             path = os.path.join(d, f"d1_skirt_band_quarter_{s}_transfer_1to1")
             open(path + ".svg", "w").write(tr)
             cairosvg.svg2pdf(bytestring=tr.encode(), write_to=path + ".pdf")
+            # A4 tiles of the curved transfer (it is about 40 x 40 cm)
+            vb = [float(v) for v in re.search(r'viewBox="([^"]+)"', tr).group(1).split()]
+            inner = tr.split(">", 1)[1].rsplit("</svg>", 1)[0]
+            wrapped = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{vb[2]:.1f}mm" height="{vb[3]:.1f}mm" viewBox="0 0 {vb[2]:.2f} {vb[3]:.2f}">'
+                       f'<g transform="translate({-vb[0]:.2f},{-vb[1]:.2f})">{inner}</g></svg>')
+            tile_pdf(wrapped, vb[2] / 10.0, vb[3] / 10.0, path.replace("_1to1", "_A4_tiled") + ".pdf", f"D1 curved band quarter, size {s}")
             if s == "110":
                 ST.render_motif(cm, "ivory_linen", ppmm=5.0, out_png=os.path.join(d, "d1_skirt_band_quarter_110_stitched.png"))
     # placement diagrams and table for all sizes

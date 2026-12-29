@@ -2,8 +2,8 @@
  "patterns": {
   "110": {
    "sheet_cm": [
-    152.2,
-    142.6
+    153.5,
+    142.8
    ],
    "a4_tiles": [
     6,
@@ -83,8 +83,8 @@
      "note": "",
      "bbox_cm": [
       -1.0,
-      -1.2,
-      16.6,
+      -1.5,
+      12.4,
       31.3
      ]
     },
@@ -95,9 +95,9 @@
      "fabric": "cotton velvet, black",
      "note": "",
      "bbox_cm": [
-      6.6,
-      8.3,
-      17.2,
+      6.7,
+      9.4,
+      17.8,
       30.6
      ]
     },
@@ -110,7 +110,7 @@
      "bbox_cm": [
       0.0,
       -1.1,
-      17.1,
+      13.1,
       30.6
      ]
     },
@@ -121,9 +121,9 @@
      "fabric": "cotton velvet, black",
      "note": "",
      "bbox_cm": [
-      6.9,
-      7.9,
-      18.1,
+      7.0,
+      9.1,
+      18.9,
       30.6
      ]
     },
@@ -163,7 +163,7 @@
       0.0,
       -0.0,
       57.4,
-      23.5
+      23.8
      ]
     },
     {
@@ -176,7 +176,7 @@
       0.0,
       -0.0,
       56.4,
-      24.4
+      26.1
      ]
     }
    ]
@@ -184,7 +184,7 @@
   "122": {
    "sheet_cm": [
     145.5,
-    155.4
+    155.6
    ],
    "a4_tiles": [
     7,
@@ -264,8 +264,8 @@
      "note": "",
      "bbox_cm": [
       -1.0,
-      -1.2,
-      17.7,
+      -1.4,
+      13.5,
       34.3
      ]
     },
@@ -277,8 +277,8 @@
      "note": "",
      "bbox_cm": [
       6.9,
-      8.6,
-      18.2,
+      9.7,
+      18.8,
       33.6
      ]
     },
@@ -291,7 +291,7 @@
      "bbox_cm": [
       0.0,
       -1.1,
-      18.2,
+      14.1,
       33.6
      ]
     },
@@ -303,8 +303,8 @@
      "note": "",
      "bbox_cm": [
       7.2,
-      8.2,
-      19.1,
+      9.4,
+      19.9,
       33.6
      ]
     },
@@ -344,7 +344,7 @@
       0.0,
       -0.0,
       60.6,
-      26.0
+      26.2
      ]
     },
     {
@@ -357,7 +357,7 @@
       0.0,
       -0.0,
       59.6,
-      27.3
+      29.1
      ]
     }
    ]
@@ -365,7 +365,7 @@
   "152": {
    "sheet_cm": [
     148.6,
-    214.9
+    215.5
    ],
    "a4_tiles": [
     9,
@@ -445,8 +445,8 @@
      "note": "",
      "bbox_cm": [
       -1.0,
-      -1.1,
-      20.4,
+      -1.2,
+      16.3,
       41.8
      ]
     },
@@ -457,9 +457,9 @@
      "fabric": "cotton velvet, black",
      "note": "",
      "bbox_cm": [
-      7.9,
-      9.6,
-      21.3,
+      8.0,
+      10.6,
+      21.9,
       41.1
      ]
     },
@@ -471,8 +471,8 @@
      "note": "",
      "bbox_cm": [
       0.0,
-      -1.0,
-      20.9,
+      -1.1,
+      16.9,
       41.1
      ]
     },
@@ -483,9 +483,9 @@
      "fabric": "cotton velvet, black",
      "note": "",
      "bbox_cm": [
-      8.2,
-      9.2,
-      22.1,
+      8.3,
+      10.3,
+      22.9,
       41.1
      ]
     },
@@ -525,7 +525,7 @@
       0.0,
       -0.0,
       71.8,
-      31.9
+      32.2
      ]
     },
     {
@@ -538,7 +538,7 @@
       0.0,
       -0.0,
       70.8,
-      34.7
+      36.4
      ]
     }
    ]
@@ -548,25 +548,25 @@
   "110": {
    "linen, ivory": {
     "width_cm": 150.0,
-    "length_cm": 85.0,
+    "length_cm": 91.0,
     "buy_m": 1.0,
     "layout_png": "layout_linen_ivory.png"
    },
    "cotton velvet, black": {
     "width_cm": 140.0,
-    "length_cm": 42.0,
-    "buy_m": 0.5,
+    "length_cm": 64.0,
+    "buy_m": 0.8,
     "layout_png": "layout_cotton_velvet_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
-    "length_cm": 51.0,
-    "buy_m": 0.6,
+    "length_cm": 122.0,
+    "buy_m": 1.4,
     "layout_png": "layout_wool_striped_pasiak.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 75.0,
+    "length_cm": 79.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_voile_white.png"
    }
@@ -574,25 +574,25 @@
   "122": {
    "linen, ivory": {
     "width_cm": 150.0,
-    "length_cm": 91.0,
-    "buy_m": 1.1,
+    "length_cm": 123.0,
+    "buy_m": 1.4,
     "layout_png": "layout_linen_ivory.png"
    },
    "cotton velvet, black": {
     "width_cm": 140.0,
-    "length_cm": 45.0,
-    "buy_m": 0.6,
+    "length_cm": 91.0,
+    "buy_m": 1.1,
     "layout_png": "layout_cotton_velvet_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
-    "length_cm": 56.0,
-    "buy_m": 0.7,
+    "length_cm": 133.0,
+    "buy_m": 1.5,
     "layout_png": "layout_wool_striped_pasiak.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 84.0,
+    "length_cm": 87.0,
     "buy_m": 1.0,
     "layout_png": "layout_cotton_voile_white.png"
    }
@@ -600,26 +600,26 @@
   "152": {
    "linen, ivory": {
     "width_cm": 150.0,
-    "length_cm": 111.0,
-    "buy_m": 1.3,
+    "length_cm": 154.0,
+    "buy_m": 1.7,
     "layout_png": "layout_linen_ivory.png"
    },
    "cotton velvet, black": {
     "width_cm": 140.0,
-    "length_cm": 76.0,
-    "buy_m": 0.9,
+    "length_cm": 105.0,
+    "buy_m": 1.2,
     "layout_png": "layout_cotton_velvet_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
-    "length_cm": 139.0,
-    "buy_m": 1.6,
+    "length_cm": 159.0,
+    "buy_m": 1.8,
     "layout_png": "layout_wool_striped_pasiak.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 209.0,
-    "buy_m": 2.3,
+    "length_cm": 216.0,
+    "buy_m": 2.4,
     "layout_png": "layout_cotton_voile_white.png"
    }
   }
