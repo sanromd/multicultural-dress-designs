@@ -14,7 +14,8 @@ Four festival dresses for a girl (base size 110 cm, graded to 122 and 152 cm) th
 - `patterns/<size>/` — `*_patterns.svg` (full scale, editable vector, mm), `*_A4_tiled.pdf` (home printer, 1 cm overlap, 10 cm test square), `*_fullsize_plotter.pdf`, preview PNG, cutting layouts. `patterns/*_nested_all_sizes.svg` overlays the three sizes.
 - `embroidery/` — colour previews, 1:1 transfer drawings (SVG/PDF) with thread keys, counted charts, DST/PES machine files for the counted bands, `manifest.json`.
 - `sketches/` — technical flats, front and back (SVG/PDF/PNG).
-- `renders/` — Cycles renders: front, side, back, top, three-quarter, twirl. `renders/tex/` holds the true-scale textures.
+- `renders/` — watercolour illustrations used in the booklet: front, back and twirl (image-generation model, prompts in `render_prompts.md`, known differences logged there). `renders/tex/` holds the true-scale textures. Blender renders, if you run them, go to `renders/blender/`.
+- `render_prompts.md` — image prompts per view, a short version for tools with length limits, and the generation log with mismatches.
 - `print/` — watertight STL figurine (150 mm tall) and `print_report.json`.
 
 ## Rebuild
@@ -27,7 +28,7 @@ python -m dressgen.sketches         # technical flats
 # renders and print mesh (bpy needs Python 3.11):
 micromamba create -n dressrender -c conda-forge python=3.11 -y && micromamba activate dressrender
 pip install bpy==5.0.1 numpy pillow scipy trimesh
-python blender/scene.py D1          # all views + STL; RES_PCT=40 for quick tests
+python blender/scene.py D1          # Blender views to renders/blender/ + STL; RES_PCT=40 for quick tests
 python -m dressgen.printclean       # remove debris/voids from the STL
 python -m dressgen.booklet          # booklets
 python -m pytest -q tests           # seam-matching tests

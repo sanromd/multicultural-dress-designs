@@ -960,7 +960,7 @@ def camera(view, sc):
 
 
 def render_views(did, views, samples):
-    out = os.path.join(ROOT, "designs", SLUG[did], "renders")
+    out = os.path.join(ROOT, "designs", SLUG[did], "renders", "blender")  # keeps the booklet illustrations in renders/
     os.makedirs(out, exist_ok=True)
     for v in views:
         sc = reset()

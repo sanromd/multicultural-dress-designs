@@ -57,7 +57,7 @@ To get one plate like ref_front_back_adult.jpeg, use the front prompt and replac
 
 ### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, full prompts)
 
-Images: renders/illustrated/D4_front.png and D4_back.png (1536 x 2720 px), D4_twirl.png (2048 x 2048 px). Checked by eye against the technical flats, the outfit list above and embroidery/*_colour.png (verified by viewing, 2026-12-29 16:20 UTC).
+Images: renders/D4_front.png and D4_back.png (1536 x 2720 px), D4_twirl.png (2048 x 2048 px). Checked by eye against the technical flats, the outfit list above and embroidery/*_colour.png (verified by viewing, 2026-12-29 16:20 UTC).
 
 Common to all four dresses:
 

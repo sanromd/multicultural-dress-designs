@@ -64,9 +64,27 @@ DESIGN_FLAGS = {
 }
 
 
+def _embed_copy(path, max_px=1400):
+    """Return a downsized JPEG copy of a large raster so the PDF stays small (about 300 dpi at booklet size)."""
+    from PIL import Image as PI
+    im = PI.open(path)
+    if max(im.size) <= max_px:
+        return path
+    import hashlib
+    import tempfile
+    key = hashlib.sha1(f"{os.path.abspath(path)}:{os.path.getmtime(path)}:{max_px}".encode()).hexdigest()[:16]
+    out = os.path.join(tempfile.gettempdir(), f"booklet_{key}.jpg")
+    if not os.path.exists(out):
+        im = im.convert("RGB")
+        im.thumbnail((max_px, max_px), PI.LANCZOS)
+        im.save(out, "JPEG", quality=90)
+    return out
+
+
 def img(path, width_mm, max_h_mm=None):
     from PIL import Image as PI
     w, h = PI.open(path).size
+    path = _embed_copy(path)
     W = width_mm * mm
     Hh = W * h / w
     if max_h_mm and Hh > max_h_mm * mm:
@@ -152,18 +170,19 @@ def build(did):
         if os.path.exists(p):
             S.append(img(p, 120, 30))
     # ---------------- views
-    S += [PageBreak(), P("3. Illustrations (path-traced renders, size 110)", H1)]
-    cells = []
-    for v in ("front", "side", "back", "top"):
+    S += [PageBreak(), P("3. Illustrations (size 110)", H1)]
+    fb = []
+    for v in ("front", "back"):
         if os.path.exists(R(v)):
-            cells.append(Table([[img(R(v), 84, 112)], [P(v, CAP)]], colWidths=[87 * mm]))
-    if cells:
-        grid = [[cells[0], cells[1] if len(cells) > 1 else ""], [cells[2] if len(cells) > 2 else "", cells[3] if len(cells) > 3 else ""]]
-        t = Table(grid, colWidths=[89 * mm, 89 * mm])
-        S.append(t)
-    S.append(P("Renders use a procedural mannequin (110 cm, olive skin, brown hair). Drape is modelled, not simulated: read them for colour, proportion and placement, not exact fold behaviour.", SMALL))
-    if os.path.exists(R("threequarter")):
-        S += [PageBreak(), img(R("threequarter"), 120, 160), P("Three-quarter view", CAP)]
+            fb.append(Table([[img(R(v), 84, 205)], [P(v, CAP)]], colWidths=[87 * mm]))
+    if fb:
+        S.append(Table([fb + [""] * (2 - len(fb))], colWidths=[89 * mm, 89 * mm]))
+    S.append(P("Watercolour illustrations made with an image-generation model from the prompts in render_prompts.md "
+               "(round 1, 2026-12-29). They show the look and the colours. The technical flats (section 4), the pattern pieces "
+               "and the embroidery files are the reference for construction and placement. Known differences from the spec are "
+               "listed in render_prompts.md under Generation log.", SMALL))
+    if os.path.exists(R("twirl")):
+        S += [PageBreak(), img(R("twirl"), 165, 165), P("twirl", CAP)]
     # ---------------- flats
     S += [PageBreak(), P("4. Technical flats (size 110, 5 cm grid)", H1)]
     for v in ("front", "back"):
