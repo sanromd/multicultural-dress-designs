@@ -82,67 +82,17 @@ def build_nested(did):
 
 
 # ------------------------------------------------------------------ cutting layouts
-def _copies(cut: str):
-    m = re.search(r"Cut (\d+)", cut)
-    return int(m.group(1)) if m else 1
-
-
-def _unfold(p):
-    poly = Polygon(p.cut_outline()).buffer(0)
-    fold = [e for e in p.edges if e.fold]
-    if fold and all(abs(x) < 1e-6 for x, _ in fold[0].pts):
-        poly = unary_union([poly, sscale(poly, -1, 1, origin=(0, 0))])
-    return poly
-
-
-def _on_grain(p, poly):
-    """Rotate a piece so its grain line runs along the fabric length (selvedge = y axis).
-    Draft 1 laid the pieces as drafted, so the circle-skirt quarters (grain at 45°) and the
-    bias strip were cut off grain. All pieces keep one direction (velvet nap)."""
-    from shapely.affinity import rotate as srot
-    if p.grain:
-        (x0, y0), (x1, y1) = p.grain
-        ang = math.degrees(math.atan2(y1 - y0, x1 - x0))
-        poly = srot(poly, 90.0 - ang, origin="centroid")
-    if "bias" in p.cut.lower():
-        poly = srot(poly, 45.0, origin="centroid")
-    return poly
-
-
 def build_layouts(did, s="110"):
     from .placement import placements
+    from . import layout as LY
     sz = SIZES[s]
     ps = DZ.pieces(did, sz)
     embroidered = {pl.piece for pl in placements(did, s, ps)}
-    groups = defaultdict(list)
-    for p in ps:
-        poly = _on_grain(p, _unfold(p))
-        if p.code in embroidered:
-            # embroider on uncut fabric: reserve a 5 cm frame margin round the piece
-            poly = poly.envelope.buffer(5.0, join_style=2)
-        if p.code.endswith("-5") and "tab" in p.name.lower():
-            n = int(round((sz.waist + 2.5) / (2.5 if sz.height < 140 else 3.0)))  # tabs overlap by half
-            groups[p.fabric] += [poly] * n
-            continue
-        groups[p.fabric] += [poly] * _copies(p.cut)
     res = {}
     d = out_dir(did, "patterns", s)
-    for fab, polys in groups.items():
-        width = 150.0 if any(k in fab for k in ("linen", "wool")) else 140.0
-        # shelf pack (rotate pieces wider than half the width so they lie across)
-        items = sorted(polys, key=lambda q: -(q.bounds[3] - q.bounds[1]))
-        x = y = sh = 0.0
-        placed = []
-        for q in items:
-            x0, y0, x1, y1 = q.bounds
-            w, h = x1 - x0, y1 - y0
-            if x + w > width - 1:
-                x, y, sh = 0.0, y + sh + 1.0, 0.0
-            placed.append(stranslate(q, x - x0 + 0.5, y - y0 + 0.5))
-            x += w + 1.0
-            sh = max(sh, h)
-        length = y + sh + 1.0
-        res[fab] = dict(width_cm=width, length_cm=round(length, 0), buy_m=round(math.ceil((length * 1.10) / 10) / 10, 1))
+    for fab, v in LY.yardage(ps, embroidered, sz.waist, sz.height, DZ.DESIGNS[did]["fabrics"]).items():
+        width, length, placed = v["width_cm"], v["length_cm"], v.pop("placed")
+        res[fab] = v
         svgw, svgh = width * 4, length * 4
         body = "".join('<path d="M ' + " L ".join(f"{a*4:.1f},{b*4:.1f}" for a, b in q.exterior.coords) + ' Z" fill="#e8e2d0" stroke="#333" stroke-width="0.6"/>' for q in placed if q.geom_type == "Polygon")
         body += "".join('<path d="M ' + " L ".join(f"{a*4:.1f},{b*4:.1f}" for a, b in g.exterior.coords) + ' Z" fill="#e8e2d0" stroke="#333" stroke-width="0.6"/>' for q in placed if q.geom_type == "MultiPolygon" for g in q.geoms)
@@ -222,13 +172,7 @@ def build_embroidery(did):
         for s in ORDER:
             ps = DZ.pieces(did, SIZES[s])
             band = [p for p in ps if p.code == "D1-E"][0]
-            r0 = math.hypot(*band.edge("inner").pts[0]); r1 = math.hypot(*band.edge("outer").pts[0])
-            rm = (r0 + r1) / 2 * 10.0
-            Lq = math.pi * rm / 2 - 20.0                      # leave 10 mm free at each seam
-            n = max(1, round(Lq / 120.0))
-            m = KK.d1_skirt_band(Lq, period=Lq / n)
-            cm = KK.warp_to_arc(m.transformed(dx=10.0), rm)
-            cm.name = f"D1 skirt band, curved quarter, size {s} (radius {rm / 10:.1f} cm, {n} repeats)"
+            cm = KK.d1_curved_band_for(band, f"size {s}")
             tr = E.transfer_svg(cm, cm.name, key_top=True)
             path = os.path.join(d, f"d1_skirt_band_quarter_{s}_transfer_1to1")
             open(path + ".svg", "w").write(tr)
@@ -241,6 +185,21 @@ def build_embroidery(did):
             tile_pdf(wrapped, vb[2] / 10.0, vb[3] / 10.0, path.replace("_1to1", "_A4_tiled") + ".pdf", f"D1 curved band quarter, size {s}")
             if s == "110":
                 ST.render_motif(cm, "ivory_linen", ppmm=5.0, out_png=os.path.join(d, "d1_skirt_band_quarter_110_stitched.png"))
+    # size-specific transfers for motifs that are enlarged or reduced to fit a size
+    for s in ORDER:
+        ps = DZ.pieces(did, SIZES[s])
+        for pl in PL.placements(did, s, ps):
+            if abs(pl.scale - 1.0) < 0.005 or pl.kind != "motif":
+                continue
+            fn = getattr(KK, pl.key, None)
+            if fn is None:
+                continue
+            m = fn().transformed(s=pl.scale)
+            m.name = f"{m.name} — size {s} (x{pl.scale:.2f} of the 110 drawing)"
+            tr = E.transfer_svg(m, m.name)
+            path = os.path.join(d, f"{pl.key}_transfer_{s}_1to1")
+            open(path + ".svg", "w").write(tr)
+            cairosvg.svg2pdf(bytestring=tr.encode(), write_to=path + ".pdf")
     # placement diagrams and table for all sizes
     pdir = out_dir(did, "embroidery", "placement")
     table = []

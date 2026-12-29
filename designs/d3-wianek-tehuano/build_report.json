@@ -2,12 +2,12 @@
  "patterns": {
   "110": {
    "sheet_cm": [
-    122.0,
-    128.0
+    132.0,
+    134.0
    ],
    "a4_tiles": [
-    5,
-    7
+    6,
+    8
    ],
    "pieces": [
     {
@@ -63,6 +63,32 @@
      ]
     },
     {
+     "code": "D3-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      63.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "cotton lawn, garnet (velvet is too thick for a placket)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D3-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -92,12 +118,12 @@
   },
   "122": {
    "sheet_cm": [
-    126.0,
-    138.0
+    136.0,
+    144.0
    ],
    "a4_tiles": [
     6,
-    7
+    8
    ],
    "pieces": [
     {
@@ -153,6 +179,32 @@
      ]
     },
     {
+     "code": "D3-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      65.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "cotton lawn, garnet (velvet is too thick for a placket)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D3-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -182,12 +234,12 @@
   },
   "152": {
    "sheet_cm": [
-    142.0,
-    163.0
+    152.0,
+    169.0
    ],
    "a4_tiles": [
     7,
-    8
+    9
    ],
    "pieces": [
     {
@@ -243,6 +295,32 @@
      ]
     },
     {
+     "code": "D3-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      73.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "cotton lawn, garnet (velvet is too thick for a placket)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D3-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -279,11 +357,29 @@
     "buy_m": 1.8,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
+   "cotton voile, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 61.0,
+    "buy_m": 0.7,
+    "layout_png": "layout_cotton_voile_ivory.png"
+   },
    "cotton batiste, white": {
     "width_cm": 140.0,
     "length_cm": 129.0,
     "buy_m": 1.5,
     "layout_png": "layout_cotton_batiste_white.png"
+   },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 64.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
+   "cotton lawn, garnet (velvet is too thick for a placket)": {
+    "width_cm": 140.0,
+    "length_cm": 27.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
@@ -299,11 +395,29 @@
     "buy_m": 2.0,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
+   "cotton voile, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 67.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_cotton_voile_ivory.png"
+   },
    "cotton batiste, white": {
     "width_cm": 140.0,
     "length_cm": 133.0,
     "buy_m": 1.5,
     "layout_png": "layout_cotton_batiste_white.png"
+   },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 66.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
+   "cotton lawn, garnet (velvet is too thick for a placket)": {
+    "width_cm": 140.0,
+    "length_cm": 27.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
@@ -319,11 +433,29 @@
     "buy_m": 2.4,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
+   "cotton voile, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 82.0,
+    "buy_m": 1.0,
+    "layout_png": "layout_cotton_voile_ivory.png"
+   },
    "cotton batiste, white": {
     "width_cm": 140.0,
     "length_cm": 149.0,
     "buy_m": 1.7,
     "layout_png": "layout_cotton_batiste_white.png"
+   },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 74.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
+   "cotton lawn, garnet (velvet is too thick for a placket)": {
+    "width_cm": 140.0,
+    "length_cm": 27.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,

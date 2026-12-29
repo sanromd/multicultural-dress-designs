@@ -14,11 +14,9 @@ import io
 import math
 from typing import List, Tuple
 
-import cairosvg
-from pypdf import PdfReader, PdfWriter
 from shapely.geometry import Polygon
 
-from .geom import Piece, point_at, polylen
+from .geom import Piece, point_at, polylen, sa_summary
 
 MM = 10.0  # cm -> mm
 
@@ -30,6 +28,7 @@ STYLE = """
 .gather{fill:none;stroke:#26a269;stroke-width:0.35;stroke-dasharray:4,1,1,1}
 .grain{fill:none;stroke:#111;stroke-width:0.4}
 .notch{stroke:#111;stroke-width:0.5}
+.adjust{fill:none;stroke:#7a4b00;stroke-width:0.35}
 .lbl{font-family:'DejaVu Sans',sans-serif;fill:#111}
 .small{font-family:'DejaVu Sans',sans-serif;fill:#333}
 .fill{fill:#f6f2e8}
@@ -91,7 +90,7 @@ def piece_svg(piece: Piece, ox: float, oy: float, size_label: str) -> str:
     poly = Polygon(piece.outline())
     c = poly.representative_point()
     cx, cy = _p((c.x, c.y), ox, oy)
-    lines = [f"{piece.code}  {piece.name}", f"Size {size_label}", piece.cut, f"Fabric: {piece.fabric}"]
+    lines = [f"{piece.code}  {piece.name}", f"Size {size_label}", piece.cut, f"Fabric: {piece.fabric}", sa_summary(piece)]
     if piece.note:
         lines.append(piece.note)
     bx0, by0, bx1, by1 = poly.bounds
@@ -134,7 +133,8 @@ def pack(pieces: List[Piece], max_w=110.0, gap=2.0):
 def legend_svg(x, y):
     items = [("cut", "Cutting line (seam allowance included)"), ("sew", "Sewing line"),
              ("fold", "Fold line / place on fold"), ("place", "Placement line (embroidery, lace)"),
-             ("gather", "Gather between marks"), ("grain", "Straight grain arrow")]
+             ("gather", "Gather between marks"), ("grain", "Straight grain arrow"),
+             ("adjust", "Lengthen / shorten line"), ("notch", "Notch: match point")]
     out = [f'<g transform="translate({x*MM:.1f},{y*MM:.1f})">']
     for i, (c, t) in enumerate(items):
         yy = i * 8
@@ -164,6 +164,8 @@ def sheet_svg(pieces: List[Piece], title: str, size_label: str, max_w=110.0) -> 
 
 def tile_pdf(svg: str, W: float, H: float, out_pdf: str, title: str):
     """Split a full-scale sheet into A4 portrait tiles with 1 cm overlap and assembly marks."""
+    import cairosvg
+    from pypdf import PdfReader, PdfWriter
     pw, ph = 21.0, 29.7
     m = 1.0          # printer margin cm
     ov = 1.0         # overlap cm
@@ -199,8 +201,10 @@ def tile_pdf(svg: str, W: float, H: float, out_pdf: str, title: str):
 
 
 def a0_pdf(svg: str, out_pdf: str):
+    import cairosvg
     cairosvg.svg2pdf(bytestring=svg.encode(), write_to=out_pdf)
 
 
 def preview_png(svg: str, out_png: str, width_px=1600):
+    import cairosvg
     cairosvg.svg2png(bytestring=svg.encode(), write_to=out_png, output_width=width_px)

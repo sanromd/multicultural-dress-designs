@@ -126,8 +126,8 @@ def _dark(h):
 ILLUSTRATION_DIFFS = {
     "D1": ["The skirt is a circle skirt: smooth at the waist, bias folds at the hem."],
     "D2": ["The wreath ribbons hang down the back only."],
-    "D3": ["The huipil has no sleeves: it is a rectangle folded at the shoulder with slit arm openings.", "The wreath ribbons hang down the back only."],
-    "D4": ["The flower sprays sit on the side-front panels.", "The flags hang 6 cm above the hem."],
+    "D3": ["The wreath ribbons hang down the back only."],
+    "D4": ["The flower sprays sit on the side-front panels.", "The flag tips hang 6 cm above the hem."],
 }
 
 
@@ -281,7 +281,8 @@ def build(did):
             right += [img(R(v), 66, 88), P(v, CAP), Spacer(1, 2 * mm)]
     t = Table([[left, right]], colWidths=[110 * mm, 70 * mm])
     t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0)]))
-    S += [t, Spacer(1, 3 * mm), P(f"<i>{D['tagline']}</i>", LEAD)]
+    S += [t, Spacer(1, 3 * mm), P(f"<i>{D['tagline']}</i>", LEAD),
+          P("Illustrations are indicative of the design; the finished dress may differ slightly. Build from the flats and the pattern.", TINY)]
     S += [NextPageTemplate("body"), PageBreak()]
 
     # ================================================================ contents / at a glance
@@ -350,8 +351,8 @@ def build(did):
         t = Table([[f[0] for f in fb], [f[1] for f in fb]], colWidths=[90 * mm] * len(fb))
         t.setStyle(TableStyle([("ALIGN", (0, 0), (-1, -1), "CENTER")]))
         S.append(t)
-    S.append(P("Watercolour illustrations from an image-generation model (round 3, 29 Dec 2026). They show the look and the colours; the flats, the "
-               "pattern and the embroidery files are the reference for construction. Where they differ, follow the flats:", TINY))
+    S.append(P("Watercolour illustrations from an image-generation model (rounds 3 and 4, 29 Dec 2026). They are indicative: they show the look and the colours, and the finished dress may differ slightly. "
+               "The flats, the pattern and the embroidery files are the reference for construction. Where they differ, follow the flats:", TINY))
     for line in ILLUSTRATION_DIFFS.get(did, []):
         S.append(P("• " + line, TINY))
     if os.path.exists(R("twirl")):

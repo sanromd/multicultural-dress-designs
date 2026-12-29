@@ -35,3 +35,10 @@ Sizes are drafted from each size's measurements (not by scaling), so proportions
 - Draft a circle-skirt waist at waist + 0.5 cm (bias stretch). Put the grain on the CF/CB edge.
 - Measure petticoat length to the lace edge.
 - Layouts rotate each piece to its grain, keep one nap direction, and reserve 5 cm round embroidered pieces.
+
+## Own measurements and the web app (29 Dec 2026)
+- Build a size from measurements with `sizes.custom_size(...)`; measured neck, upper arm, wrist and head replace the estimates. `sizes.check()` flags implausible values.
+- Run `checks.run(did, sz, pieces)` for every new size: huipil neck, gorset strap, hem clearance, band match.
+- Export one child's pattern with `python -m dressgen.custom`. Rebuild the web app data with `python -m dressgen.web` after any pattern change.
+- Every piece needs: grain, notches at match points, seam allowances (printed on the label), lengthen/shorten line where length can change, cutting quantity and fabric.
+- Keep `dressgen/web.py` ENGINE_FILES in step with the modules that the pattern needs; the browser loads only those (numpy and shapely, no cairo).

@@ -190,3 +190,16 @@ def wianek_flowers(kind="d4") -> Motif:
     for f in sets[kind]:
         m.merge(f)
     return m
+
+
+def d1_curved_band_for(band_piece, label=""):
+    """The D1 skirt garland laid on the arc of one curved band quarter (piece D1-E)."""
+    r0 = math.hypot(*band_piece.edge("inner").pts[0])
+    r1 = math.hypot(*band_piece.edge("outer").pts[0])
+    rm = (r0 + r1) / 2 * 10.0
+    Lq = math.pi * rm / 2 - 20.0                      # leave 10 mm free at each seam
+    n = max(1, round(Lq / 120.0))
+    m = d1_skirt_band(Lq, period=Lq / n)
+    cm = warp_to_arc(m.transformed(dx=10.0), rm)
+    cm.name = f"D1 skirt band, curved quarter, {label} (radius {rm / 10:.1f} cm, {n} repeats)"
+    return cm

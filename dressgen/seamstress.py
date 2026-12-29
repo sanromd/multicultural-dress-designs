@@ -24,6 +24,7 @@ SEWING = {
     ],
     "blouse": [
         "Stay-stitch the necklines of the front and the backs, 0.5 cm from the edge.",
+        "Baste the button-stand interfacing (piece -A-7) to the wrong side of each back. Put it between the CB line and the facing edge.",
         "Sew the shoulder seams with a French seam (0.4 cm, then 0.6 cm).",
         "Fold the back facings to the inside on the fold line. Press.",
         "Bind the neckline with the bias strip, finished 0.8 cm. Fold the strip ends over the facing edges. Do not add ties or cords.",
@@ -98,8 +99,16 @@ SEWING = {
         "Turn in the velvet and the lining at the arm openings and at the hem. Slip-stitch them together.",
         "Stitch the green sawtooth ribbon round the neck and along the hem.",
     ],
+    "placket": [
+        "Use the placket strip (piece -K): 2 x opening + 2 cm long, 4 cm wide. The opening is 12 cm, at the notches.",
+        "Stay-stitch round the opening 0.5 cm from the edges. Clip to the stitch at the bottom of the opening.",
+        "Spread the opening into a straight line. Sew the strip to it, right sides together, with a 1 cm seam. Match the strip centre notch to the bottom of the opening.",
+        "Fold the strip in half lengthwise. Turn in 1 cm. Slip-stitch it over the seam on the wrong side.",
+        "Fold the back side of the placket to the inside (the underlap). Bar-tack the fold at the bottom of the opening.",
+    ],
     "waistband": [
-        "Interface half of the waistband.",
+        "Baste the waistband interfacing (piece -C-i) to the half of the waistband that is sewn to the skirt.",
+        "Match the waistband notches: CB, side, CF, side, CB. The 3 cm underlap is at the left back.",
         "Sew the interfaced half to the skirt waist. Leave the 3 cm underlap at the left back.",
         "Fold the band on the fold line. Close the ends. Slip-stitch the inside edge on the seam line.",
         "Make one buttonhole 17 mm. Sew one flat 15 mm button through 4 times.",
@@ -143,13 +152,14 @@ STEP_TITLES = {"prep": "Before you cut", "blouse": "Blouse", "collar": "Collar (
                "circle_skirt": "Circle skirt", "circle_two_band": "Two-colour skirt and curved band (D1)",
                "gathered_skirt": "Wełniak (gathered striped skirt)", "gored_skirt": "Enagua and holán", "huipil": "Huipil",
                "waistband": "Waistband", "petticoat": "Petticoat", "wianek": "Wianek and hair flowers", "rebozo": "Rebozo sash",
-               "applique": "Appliqué flags", "embroidery_transfer": "Embroidery: transfer, threads, stitches"}
+               "applique": "Appliqué flags", "embroidery_transfer": "Embroidery: transfer, threads, stitches",
+               "placket": "Skirt placket (opening)"}
 
 GARMENT_STEPS = {
-    "D1": ["prep", "embroidery_transfer", "blouse", "circle_skirt", "circle_two_band", "waistband", "petticoat", "rebozo", "wianek"],
-    "D2": ["prep", "embroidery_transfer", "blouse", "gorset", "gathered_skirt", "waistband", "petticoat", "wianek"],
-    "D3": ["prep", "embroidery_transfer", "huipil", "gored_skirt", "waistband", "petticoat", "wianek"],
-    "D4": ["prep", "embroidery_transfer", "blouse", "collar", "gorset", "circle_skirt", "applique", "waistband", "petticoat", "wianek"],
+    "D1": ["prep", "embroidery_transfer", "blouse", "circle_skirt", "circle_two_band", "placket", "waistband", "petticoat", "rebozo", "wianek"],
+    "D2": ["prep", "embroidery_transfer", "blouse", "gorset", "gathered_skirt", "placket", "waistband", "petticoat", "wianek"],
+    "D3": ["prep", "embroidery_transfer", "huipil", "gored_skirt", "placket", "waistband", "petticoat", "wianek"],
+    "D4": ["prep", "embroidery_transfer", "blouse", "collar", "gorset", "circle_skirt", "applique", "placket", "waistband", "petticoat", "wianek"],
 }
 
 # --------------------------------------------------------------------------- fabric specs

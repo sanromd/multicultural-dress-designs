@@ -106,3 +106,7 @@ Common to all four dresses:
 
 - Fixed: the rebozo is knotted at centre back only; the back yoke is plain; the back buttons match.
 - Front and back: the skirt still reads as gathered at the waist; the spec is a circle skirt, smooth at the waist with bias folds at the hem. The overhead twirl does show a full circle with the ivory band as a ring.
+
+### Round 4 — 2026-12-29 20:51 UTC (Higgsfield, nano_banana_3, targeted fixes)
+
+No new images; round 3 stands.

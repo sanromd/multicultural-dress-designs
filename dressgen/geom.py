@@ -195,3 +195,38 @@ def rect_piece(name, code, w, h, cut, sa=1.0, hem=None, fold_left=False, fabric=
     # rectangle drawn clockwise in screen coords (y down) -> CCW in math coords. Normalise below.
     p = Piece(name, code, [top, right, bottom, left], cut=cut, fabric=fabric, grain=g, note=note)
     return p
+
+
+def adjust_line(piece: Piece, y: float, label="lengthen or shorten here"):
+    """Add a lengthen/shorten line (two parallel lines 0.6 cm apart) across the piece at height y.
+    The seamstress cuts between the lines and spreads (lengthen) or overlaps (shorten) them."""
+    poly = Polygon(piece.outline()).buffer(0)
+    xs = []
+    for yy in (y, y + 0.6):
+        hit = poly.intersection(LineString([(-500, yy), (500, yy)]))
+        if hit.is_empty:
+            return
+        segs = list(getattr(hit, "geoms", [hit]))
+        seg = max(segs, key=lambda g: g.length)
+        (a, _), (b, _) = seg.coords[0], seg.coords[-1]
+        piece.lines.append(("adjust", [(min(a, b) + 0.3, yy), (max(a, b) - 0.3, yy)]))
+        xs.append((a + b) / 2)
+    piece.labels.append((label, (xs[0], y - 0.25), 0.28))
+
+
+def sa_summary(piece: Piece) -> str:
+    """One line for the piece label: the seam allowances by edge."""
+    if all(e.sa <= 1e-9 for e in piece.edges if not e.fold):
+        return "Allowances included in the rectangle (1 cm unless the note says otherwise)"
+    by = {}
+    for e in piece.edges:
+        if e.fold:
+            continue
+        by.setdefault(round(e.sa, 1), []).append(e.name.replace("_", " "))
+    nonhem = {v: [n for n in ns if not n.startswith("hem")] for v, ns in by.items()}
+    main = max(nonhem.items(), key=lambda kv: len(kv[1]))[0]
+    parts = [f"SA {main:g} cm"]
+    for v, names in sorted(by.items()):
+        if v != main:
+            parts.append(f"{', '.join(dict.fromkeys(names))} {v:g}" if v > 0 else f"{', '.join(dict.fromkeys(names))} none")
+    return "; ".join(parts)

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dress pattern studio — multicultural dress designs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Dress pattern studio</h1>
+  <p class="sub">Four festival dresses (Argentina · Mexico · Poland). Pick a dress, enter the child's measurements, and get the pattern pieces again at true size. Project any piece 1:1 onto the cutting table.</p>
+</header>
+
+<main id="studio">
+  <section id="setup" class="panel">
+    <h2>1 Dress and size</h2>
+    <label>Dress <select id="design"></select></label>
+    <div class="row" id="sizeRow">
+      <span>Size</span>
+      <label><input type="radio" name="size" value="110" checked> 110</label>
+      <label><input type="radio" name="size" value="122"> 122</label>
+      <label><input type="radio" name="size" value="152"> 152</label>
+      <label><input type="radio" name="size" value="custom"> Own measurements</label>
+    </div>
+    <form id="measForm" hidden>
+      <p class="hint">All values in cm. Required fields have a star. Leave the optional ones blank to use the estimate (the result tells you which values are estimated).</p>
+      <div id="measFields" class="grid2"></div>
+      <div class="row">
+        <button type="button" id="fill110">Fill with size 110</button>
+        <button type="button" id="fill122">Fill with 122</button>
+        <button type="button" id="saveMeas">Save on this device</button>
+        <button type="button" id="exportMeas">Export</button>
+        <label class="file">Import <input type="file" id="importMeas" accept=".json"></label>
+      </div>
+    </form>
+    <div class="row">
+      <button id="generate" class="primary">Generate pattern</button>
+      <span id="status" class="status"></span>
+    </div>
+  </section>
+
+  <section id="results" class="panel" hidden>
+    <h2>2 Checks</h2>
+    <ul id="checks"></ul>
+    <ul id="warnings" class="warn"></ul>
+    <details><summary>Measurements used</summary><table id="measTable"></table></details>
+
+    <h2>3 Pattern pieces</h2>
+    <div class="row">
+      <button id="downloadSheet">Download all pieces (SVG, 1:1)</button>
+      <button id="projectAll" class="primary">Open projector</button>
+    </div>
+    <div id="pieces" class="cards"></div>
+
+    <h2>4 Embroidery for this size</h2>
+    <table id="embTable"></table>
+
+    <h2>5 Fabric estimate</h2>
+    <table id="fabTable"></table>
+    <p class="hint">Shelf-packed estimate with grain, nap and a 5 cm embroidery frame margin, plus 10 %. Not a cut. Notions: <span id="notions"></span></p>
+  </section>
+
+  <section id="pieceView" class="panel" hidden>
+    <div class="row">
+      <button id="backToList">Back to all pieces</button>
+      <button id="downloadPiece">Download this piece (SVG, 1:1)</button>
+      <button id="projectPiece" class="primary">Project this piece</button>
+    </div>
+    <h2 id="pieceTitle"></h2>
+    <p id="pieceInfo" class="hint"></p>
+    <div id="pieceBig"></div>
+  </section>
+</main>
+
+<!-- Projector: full screen, black background, lines drawn at true size through the calibration. -->
+<div id="projector" hidden>
+  <svg id="projSvg" xmlns="http://www.w3.org/2000/svg"></svg>
+  <div id="projBar">
+    <select id="projPiece"></select>
+    <button data-act="fit" title="Centre the piece in the calibrated area (F)">Fit</button>
+    <button data-act="rot" title="Rotate 90° (R)">Rotate</button>
+    <button data-act="mirror" title="Mirror for the second piece of a pair (M)">Mirror</button>
+    <button data-act="tiles" title="Split a large piece into sections (T)">Sections</button>
+    <button data-act="prevTile" title="Previous section (B)">◀</button>
+    <span id="tileInfo"></span>
+    <button data-act="nextTile" title="Next section (N)">▶</button>
+    <button data-act="grid" title="10 cm check grid (G)">Grid</button>
+    <button data-act="calib" title="Calibrate (C)">Calibrate</button>
+    <button data-act="full" title="Full screen">Full screen</button>
+    <button data-act="help" title="Keys (H)">?</button>
+    <button data-act="close" title="Close (Esc)">Close</button>
+  </div>
+  <div id="calibPanel" hidden>
+    <h3>Calibrate the projector</h3>
+    <ol>
+      <li>Mount the projector above the table. Keep it fixed from now on.</li>
+      <li>Drag the four white corners until the yellow rectangle measures exactly <input id="calW" type="number" step="0.1" value="40"> × <input id="calH" type="number" step="0.1" value="30"> cm on the table. Use a ruler or a cutting mat. Arrow keys move the last corner by 1 px (Shift: 10 px).</li>
+      <li>Check the 10 cm grid with a ruler in several places. Measure the 20 cm red line. If it is not 20.0 cm, enter what you measure: <input id="calMeasured" type="number" step="0.1" placeholder="20.0"> <button id="calApplyScale">Correct the scale</button></li>
+      <li><button id="calSave" class="primary">Save calibration</button> <button id="calReset">Reset</button></li>
+    </ol>
+    <p class="hint">The calibration is kept in this browser for this projector and screen resolution.</p>
+  </div>
+  <div id="helpPanel" hidden>
+    <h3>Keys</h3>
+    <p>Arrows: move 1 cm (Shift: 10 cm) · R rotate 90° · M mirror · F fit · T sections on/off · N / B next / previous section · PageDown / PageUp next / previous piece · G grid · L labels · S sewing line · P embroidery placement · + / − line width · I invert colours · C calibrate · Esc close.</p>
+    <p>White solid: cutting line. Grey dashed: sewing line. Cyan: fold. Ticks: notches. Magenta dotted: embroidery and lace placement. Orange double line: lengthen or shorten. Crosses: reference marks every 10 cm on the piece (chalk them when you cut a large piece in sections).</p>
+  </div>
+</div>
+
+<footer>
+  <p>Pattern engine: the repository's Python package <code>dressgen</code>, run in the browser with Pyodide for own measurements. Standard sizes load instantly. Check the 10 cm square on every print and the calibration grid before cutting. Illustrations in the booklets are indicative.</p>
+</footer>
+<script src="geometry.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

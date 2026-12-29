@@ -3,7 +3,7 @@
   "110": {
    "sheet_cm": [
     153.5,
-    142.8
+    148.2
    ],
    "a4_tiles": [
     6,
@@ -34,6 +34,19 @@
       -1.0,
       21.1,
       38.1
+     ]
+    },
+    {
+     "code": "D2-A-7",
+     "name": "Button-stand interfacing",
+     "cut": "Cut 2",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "6.5 cm wide; baste to the wrong side of the facing area before folding",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      6.5,
+      34.5
      ]
     },
     {
@@ -154,6 +167,32 @@
      ]
     },
     {
+     "code": "D2-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      63.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D2-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "wool, striped (pasiak)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D2-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -183,8 +222,8 @@
   },
   "122": {
    "sheet_cm": [
-    145.5,
-    155.6
+    147.1,
+    161.6
    ],
    "a4_tiles": [
     7,
@@ -215,6 +254,19 @@
       -1.0,
       22.1,
       41.1
+     ]
+    },
+    {
+     "code": "D2-A-7",
+     "name": "Button-stand interfacing",
+     "cut": "Cut 2",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "6.5 cm wide; baste to the wrong side of the facing area before folding",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      6.5,
+      37.5
      ]
     },
     {
@@ -335,6 +387,32 @@
      ]
     },
     {
+     "code": "D2-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      65.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D2-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "wool, striped (pasiak)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D2-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -365,7 +443,7 @@
   "152": {
    "sheet_cm": [
     148.6,
-    215.5
+    221.5
    ],
    "a4_tiles": [
     9,
@@ -396,6 +474,19 @@
       -1.0,
       25.1,
       48.6
+     ]
+    },
+    {
+     "code": "D2-A-7",
+     "name": "Button-stand interfacing",
+     "cut": "Cut 2",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "6.5 cm wide; baste to the wrong side of the facing area before folding",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      6.5,
+      45.0
      ]
     },
     {
@@ -516,6 +607,32 @@
      ]
     },
     {
+     "code": "D2-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      73.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D2-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "wool, striped (pasiak)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D2-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -552,11 +669,23 @@
     "buy_m": 1.0,
     "layout_png": "layout_linen_ivory.png"
    },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 64.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
    "cotton velvet, black": {
     "width_cm": 140.0,
     "length_cm": 64.0,
     "buy_m": 0.8,
     "layout_png": "layout_cotton_velvet_black.png"
+   },
+   "cotton lawn, black": {
+    "width_cm": 140.0,
+    "length_cm": 34.0,
+    "buy_m": 0.4,
+    "layout_png": "layout_cotton_lawn_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
@@ -578,11 +707,23 @@
     "buy_m": 1.4,
     "layout_png": "layout_linen_ivory.png"
    },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 66.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
    "cotton velvet, black": {
     "width_cm": 140.0,
     "length_cm": 91.0,
     "buy_m": 1.1,
     "layout_png": "layout_cotton_velvet_black.png"
+   },
+   "cotton lawn, black": {
+    "width_cm": 140.0,
+    "length_cm": 37.0,
+    "buy_m": 0.5,
+    "layout_png": "layout_cotton_lawn_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
@@ -604,11 +745,23 @@
     "buy_m": 1.7,
     "layout_png": "layout_linen_ivory.png"
    },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 74.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
    "cotton velvet, black": {
     "width_cm": 140.0,
     "length_cm": 105.0,
     "buy_m": 1.2,
     "layout_png": "layout_cotton_velvet_black.png"
+   },
+   "cotton lawn, black": {
+    "width_cm": 140.0,
+    "length_cm": 44.0,
+    "buy_m": 0.5,
+    "layout_png": "layout_cotton_lawn_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
