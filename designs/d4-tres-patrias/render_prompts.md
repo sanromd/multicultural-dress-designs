@@ -89,3 +89,19 @@ Common to all four dresses:
 - Front: the decorative lacing, the buttons, the tab peplum, the filet collar and the yellow skirt match. The three-nation sprays sit on the front panels beside the lacing; the second pass moved them to the side-front panels.
 - Back: the head turns to a profile. The gorset back shows lacing, buttons and flower sprays; the spec has a plain velvet back with the tabs only.
 - Flags: about 15 visible across the front, which fits the 32 in the spec. They hang about 10-15 cm above the hem; the spec puts them 6 cm above the hem.
+
+### Round 3 — 2026-12-29 18:25 UTC (Higgsfield, nano_banana_3)
+
+Images: renders/D4_front.png and D4_back.png (1530 x 2720 px), D4_twirl.png (2048 x 2048 px); they replace round 2. Checked by eye against the second-pass flats and the outfit list above (verified by viewing, 2026-12-29 18:35 UTC). Not regenerated.
+
+Method: model nano_banana_3, 2k resolution, thinking high (dress 1 was the model test). Reference image 1 for every view: the round-2 front of this dress. Reference image 2 for the twirl only: docs/references/style/ref_twirl_top_view.jpeg. Prompt prefix for every view: "Reference image 1 shows this dress design and this child; keep the garment pieces, colours and embroidery, but where the text below differs from the reference, follow the text exactly." Extra prefix for the twirl: "Reference image 2 shows only the camera angle and composition: seen from directly overhead, looking straight down on the top of her head, the skirt spread into a flat circular disc around her. Do not copy its colours, garment or adult figure." The rest of each prompt is the round-2 prompt above.
+
+Common to all four dresses:
+
+- Fixed since round 2 (verified by viewing): every twirl is now seen from directly overhead with the skirt as a flat disc; every back view shows the back of the head with the face turned away.
+- Twirl: in D2, D3 and D4 she tips her face up to the viewer; the spec shows the top of her head. D1 shows the top of her head, as asked.
+- Fronts are close redraws of the round-2 fronts (reference image 1), so front-view faults from round 2 can carry over.
+
+- Fixed: the gorset back is plain velvet with the tabs only; the ribbons hang down the back.
+- Front: the three-nation sprays still sit on the front panels beside the lacing; the second pass moved them to the side-front panels.
+- Flags: in the front and back views they hang about 10 cm above the hem; the spec puts them 6 cm above. In the overhead twirl they sit near the hem edge, as the spec says.

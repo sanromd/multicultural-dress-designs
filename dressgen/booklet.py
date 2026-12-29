@@ -124,13 +124,11 @@ def _dark(h):
 
 
 ILLUSTRATION_DIFFS = {
-    "D1": ["The rebozo ties at centre back only, not at the front.", "The blouse back has no bead band.", "The skirt is a circle skirt: smooth at the waist, bias folds at the hem."],
-    "D2": ["The gorset back is plain velvet, with no flower sprays.", "The wreath ribbons hang down the back only."],
-    "D3": ["The huipil has no sleeves: it is a rectangle folded at the shoulder with slit arm openings.", "Five short ribbons hang down the back only."],
-    "D4": ["The flower sprays sit on the side-front panels.", "The gorset back is plain velvet with the tabs only: no lacing, buttons or sprays.", "The flags hang 6 cm above the hem."],
+    "D1": ["The skirt is a circle skirt: smooth at the waist, bias folds at the hem."],
+    "D2": ["The wreath ribbons hang down the back only."],
+    "D3": ["The huipil has no sleeves: it is a rectangle folded at the shoulder with slit arm openings.", "The wreath ribbons hang down the back only."],
+    "D4": ["The flower sprays sit on the side-front panels.", "The flags hang 6 cm above the hem."],
 }
-for _d in ILLUSTRATION_DIFFS:
-    ILLUSTRATION_DIFFS[_d] = ILLUSTRATION_DIFFS[_d] + ["The twirl view is drawn from the front; the skirt opens to a full circle."]
 
 
 def finished_measurements(did):
@@ -352,7 +350,7 @@ def build(did):
         t = Table([[f[0] for f in fb], [f[1] for f in fb]], colWidths=[90 * mm] * len(fb))
         t.setStyle(TableStyle([("ALIGN", (0, 0), (-1, -1), "CENTER")]))
         S.append(t)
-    S.append(P("Watercolour illustrations from an image-generation model (round 2, 29 Dec 2026). They show the look and the colours; the flats, the "
+    S.append(P("Watercolour illustrations from an image-generation model (round 3, 29 Dec 2026). They show the look and the colours; the flats, the "
                "pattern and the embroidery files are the reference for construction. Where they differ, follow the flats:", TINY))
     for line in ILLUSTRATION_DIFFS.get(did, []):
         S.append(P("• " + line, TINY))

@@ -91,3 +91,18 @@ Common to all four dresses:
 - Rebozo: knotted at the front in the front and twirl views, and at centre back in the back view. The spec ties it at centre back only.
 - Back: the head turns to a profile. A bead band still runs across the back yoke; the spec has no embroidery on the blouse back. Back buttons match.
 - Skirt: reads as gathered at the waist; the spec is a circle skirt, smooth at the waist with bias folds at the hem.
+
+### Round 3 — 2026-12-29 18:25 UTC (Higgsfield, nano_banana_3)
+
+Images: renders/D1_front.png and D1_back.png (1530 x 2720 px), D1_twirl.png (2048 x 2048 px); they replace round 2. Checked by eye against the second-pass flats and the outfit list above (verified by viewing, 2026-12-29 18:35 UTC). Not regenerated.
+
+Method: model nano_banana_3, 2k resolution, thinking high (dress 1 was the model test). Reference image 1 for every view: the round-2 front of this dress. Reference image 2 for the twirl only: docs/references/style/ref_twirl_top_view.jpeg. Prompt prefix for every view: "Reference image 1 shows this dress design and this child; keep the garment pieces, colours and embroidery, but where the text below differs from the reference, follow the text exactly." Extra prefix for the twirl: "Reference image 2 shows only the camera angle and composition: seen from directly overhead, looking straight down on the top of her head, the skirt spread into a flat circular disc around her. Do not copy its colours, garment or adult figure." The rest of each prompt is the round-2 prompt above.
+
+Common to all four dresses:
+
+- Fixed since round 2 (verified by viewing): every twirl is now seen from directly overhead with the skirt as a flat disc; every back view shows the back of the head with the face turned away.
+- Twirl: in D2, D3 and D4 she tips her face up to the viewer; the spec shows the top of her head. D1 shows the top of her head, as asked.
+- Fronts are close redraws of the round-2 fronts (reference image 1), so front-view faults from round 2 can carry over.
+
+- Fixed: the rebozo is knotted at centre back only; the back yoke is plain; the back buttons match.
+- Front and back: the skirt still reads as gathered at the waist; the spec is a circle skirt, smooth at the waist with bias folds at the hem. The overhead twirl does show a full circle with the ivory band as a ring.
