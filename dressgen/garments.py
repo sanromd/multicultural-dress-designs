@@ -11,10 +11,12 @@ from typing import List
 import numpy as np
 
 from .blocks import bodice, sleeve, circle_radius, skirt_length
-from .geom import Edge, Piece, bezier, line, arc, polylen, point_at, reverse, rect_piece, Pt
+from .geom import Edge, Piece, bezier, line, arc, polylen, point_at, reverse, rect_piece, adjust_line, Pt
 from .sizes import Size
 
 SA = 1.0
+OPENING = 12.0      # skirt placket opening (cm below the waist seam)
+INTERFACING = "sew-in silk organza or cotton organdy (natural-fibre interfacing)"
 
 
 # ------------------------------------------------------------------ helpers
@@ -82,6 +84,13 @@ def blouse(sz: Size, code: str, sleeve_style="puff_short", collar=False, length_
         back.marks.append(("buttonhole", (-ext / 2 + 0.2, y)))
     back.note = "Fold facing on blue line. Buttons 10 mm, sewn flat (no shank loops)."
     pieces.append(back)
+    y_adj = (fr.pts["UA"][1] + fr.pts["CW"][1]) / 2
+    adjust_line(front, y_adj)
+    adjust_line(back, y_adj)
+    # interfacing for the button stand: extension + facing, neck to hem
+    stand = rect_piece("Button-stand interfacing", f"{code}-7", ext + fac + 1.0, hem_yb - bk.pts["CN"][1], "Cut 2",
+                       sa=0.0, fabric=INTERFACING, note=f"{ext + fac + 1.0:.1f} cm wide; baste to the wrong side of the facing area before folding")
+    pieces.append(stand)
     # ---- sleeve
     ah = polylen(fr.armhole) + polylen(bk.armhole)
     sd = sleeve(sz, ah, ease=1.0, armhole_depth=fr.pts["UA"][1] - fr.pts["SP"][1])
@@ -110,6 +119,8 @@ def blouse(sz: Size, code: str, sleeve_style="puff_short", collar=False, length_
         slv.lines.append(("gather", bezier((-hw * 0.72, ch * 0.62), (-hw * 0.3, -0.2), (hw * 0.3, -0.2), (hw * 0.72, ch * 0.62), 20)))
         slv.lines.append(("gather", line((-hw * 0.85, yb + 0.5), (hw * 0.85, yb + 0.5))))
         slv.note = "Gather cap between green marks; gather hem into band"
+    if length > 15:
+        adjust_line(slv, ch + (yb - ch) * 0.5)
     pieces.append(slv)
     # ---- sleeve band (finished band_w wide), lace frill sewn under the band
     band_len = sz.upper_arm + 5.0 if sleeve_style == "puff_short" else sz.wrist + 9.0
@@ -240,6 +251,9 @@ def gorset(sz: Size, code: str, fabric="cotton velvet", tabs=True) -> List[Piece
             Edge("waist", [sw2, ws], SA),
         ], cut="Cut 2 self + 2 lining", fabric=fabric,
             grain=(((ws[0] + sw2[0]) / 2, yc + 1), ((ws[0] + sw2[0]) / 2, yw - 0.5)))
+        y_adj = (yc + yw) / 2 + 0.5
+        adjust_line(centre, y_adj)
+        adjust_line(side, y_adj)
         out += [centre, side]
     if tabs:
         # prairie-point tab: square folded twice into a triangle (Kraków peplum "ząbki")
@@ -304,7 +318,32 @@ def waistband(sz: Size, code: str, fabric, ease=2.0, width=3.0) -> Piece:
                     grain="horizontal")
     wb.lines.append(("fold", [(0, width + SA), (L + 2 * SA, width + SA)]))
     wb.marks.append(("buttonhole", (SA + 1.5, (width + SA) / 2 + SA * 0.5)))
+    # match points: CB (underlap end), sides, CF, CB. The opening is at the left back.
+    g = sz.waist + ease
+    xs = [SA + 3.0 + g * f for f in (0.0, 0.25, 0.5, 0.75, 1.0)]
+    W = L + 2 * SA
+    wb.edges[0].notches = list(xs)                       # top edge runs left -> right
+    wb.edges[2].notches = [W - x for x in xs]            # bottom edge runs right -> left
+    for x, t in zip(xs, ("CB", "side", "CF", "side", "CB")):
+        wb.labels.append((t, (x, width + SA - 0.4), 0.3))
+    wb.labels.append(("underlap", (SA + 1.5, width + SA - 0.4), 0.28))
     return wb
+
+
+def waistband_interfacing(sz: Size, code: str, ease=2.0, width=3.0) -> Piece:
+    L = sz.waist + ease + 3.0
+    return rect_piece("Waistband interfacing", code, L + 2 * SA, width + SA, "Cut 1", sa=0.0, fabric=INTERFACING,
+                      note="baste to the half of the waistband that is sewn to the skirt", grain="horizontal")
+
+
+def placket(code: str, fabric, opening=OPENING) -> Piece:
+    """Continuous lap placket for the skirt opening (finished 1 cm wide)."""
+    pc = rect_piece("Skirt placket (continuous lap)", code, 2 * opening + 2.0, 4.0, "Cut 1", sa=0.0, fabric=fabric,
+                    note=f"for a {opening:.0f} cm opening; 1 cm seams; fold in half lengthwise", grain="horizontal")
+    pc.lines.append(("fold", [(0, 2.0), (2 * opening + 2.0, 2.0)]))
+    pc.edges[0].notches = [opening + 1.0]
+    pc.labels.append(("centre = bottom of the opening", (opening + 1.0, 1.4), 0.28))
+    return pc
 
 
 def circle_skirt_quarters(sz: Size, code: str, length: float, fabric, bands=None, hem=1.0,
@@ -334,6 +373,16 @@ def circle_skirt_quarters(sz: Size, code: str, length: float, fabric, bands=None
         # Straight grain along the CF/CB edge: the quarters nest two across 140-150 cm
         # fabric. Draft 1 put the grain on the 45° line, which needs about twice the fabric.
         pc.note = f"inner radius {r0:.2f} cm, outer {r1:.2f} cm; grain parallel to the CF/CB edge"
+        # match points: mid-arc on curved edges; placket stop on both straight edges (used at CB only)
+        for e in pc.edges:
+            if e.name in ("waist", "join_in", "hem", "join_out"):
+                e.notches = [polylen(e.pts) / 2]
+        if i == 0:
+            pc.edges[1].notches = [OPENING]
+            pc.edges[3].notches = [polylen(pc.edges[3].pts) - OPENING]
+            pc.labels.append((f"CB only: opening {OPENING:.0f} cm to the notch", (1.6, r0 + OPENING / 2), 0.3))
+        if last:
+            pc.labels.append(("lengthen or shorten at the hem: change the outer radius", ((r1 - 3) * 0.45, (r1 - 3) * 0.86), 0.3))
         if last:
             pc.labels.append(("Hang 24 h before levelling the hem (bias drop)", ((r1 - 6) * 0.6, (r1 - 6) * 0.78), 0.35))
         pieces.append(pc)
@@ -349,6 +398,11 @@ def gathered_skirt(sz: Size, code: str, length: float, ratio: float, fabric, hem
                     sa=0.0, fabric=fabric, note=f"gather ratio {ratio:.1f}:1; hem {hem:.0f} cm included")
     pc.lines.append(("gather", [(1.5, SA + 0.6), (pw + 1.5, SA + 0.6)]))
     pc.lines.append(("place", [(0, length + SA - 9), (pw + 3, length + SA - 9)]))
+    pc.edges[0].notches = [(pw + 3.0) / 2]                       # CF / CB
+    pc.edges[1].notches = [SA + OPENING]                         # placket stop (one seam only)
+    pc.edges[3].notches = [length + SA + hem - SA - OPENING]
+    pc.labels.append((f"one side seam: opening {OPENING:.0f} cm to the notch", (pw / 2, SA + 3.0), 0.3))
+    pc.labels.append(("lengthen or shorten at the hem", (pw / 2, length + SA - 1.5), 0.3))
     return [pc]
 
 
@@ -368,6 +422,12 @@ def gored_skirt(sz: Size, code: str, length: float, gores: int, hem_flare: float
         Edge("hem", hemc, SA),
         Edge("seam_l", [(-top / 2 - dx, h), (-top / 2, 0.25)], 1.5),
     ], cut=f"Cut {gores}", fabric=fabric, grain=((0, 3), (0, h - 3)))
+    sl = polylen(pc.edges[1].pts)
+    pc.edges[1].notches = [OPENING]
+    pc.edges[3].notches = [polylen(pc.edges[3].pts) - OPENING]
+    pc.edges[2].notches = [polylen(hemc) / 2]
+    pc.labels.append((f"CB seam only: opening {OPENING:.0f} cm", (0, OPENING - 1.0), 0.3))
+    adjust_line(pc, h * 0.45)
     return [pc]
 
 
@@ -375,6 +435,8 @@ def ruffle(code: str, name: str, length: float, depth: float, fabric, hem=1.0, p
     pc = rect_piece(name, code, length / panels + 2 * SA, depth + SA + hem, f"Cut {panels}", sa=0.0,
                     fabric=fabric, note=f"total length {length:.0f} cm before gathering", grain="horizontal")
     pc.lines.append(("gather", [(SA, SA + 0.5), (length / panels + SA, SA + 0.5)]))
+    w = length / panels + 2 * SA
+    pc.edges[0].notches = [SA + (w - 2 * SA) * f for f in (0.25, 0.5, 0.75)]   # quarter marks to match the skirt
     return pc
 
 
@@ -390,6 +452,12 @@ def petticoat(sz: Size, code: str, length: float, lace_depth=3.0) -> List[Piece]
                     fabric="cotton voile (white)", note="top 3 cm = elastic casing (20 mm elastic)")
     p2 = rect_piece("Petticoat tier 2", f"{code}-2", w2 / 4 + 2, t2 + SA + 1.0, "Cut 4", sa=0.0,
                     fabric="cotton voile (white)", note=f"lace {lace_depth:.0f} cm deep sewn to hem, {w2:.0f} cm long")
+    W1 = w1 / 2 + 3
+    p1.edges[2].notches = [W1 / 2]          # bottom edge: centre (matches the tier-2 seam)
+    W2 = w2 / 4 + 2
+    p2.edges[0].notches = [W2 / 2]
+    p1.labels.append(("casing fold", (W1 / 2, 1.6), 0.3))
+    p1.lines.append(("fold", [(0, 3.0), (W1, 3.0)]))
     return [p1, p2]
 
 

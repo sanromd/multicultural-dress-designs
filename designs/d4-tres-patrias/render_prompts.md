@@ -105,3 +105,12 @@ Common to all four dresses:
 - Fixed: the gorset back is plain velvet with the tabs only; the ribbons hang down the back.
 - Front: the three-nation sprays still sit on the front panels beside the lacing; the second pass moved them to the side-front panels.
 - Flags: in the front and back views they hang about 10 cm above the hem; the spec puts them 6 cm above. In the overhead twirl they sit near the hem edge, as the spec says.
+
+### Round 4 — 2026-12-29 20:51 UTC (Higgsfield, nano_banana_3, targeted fixes)
+
+Replaced: D4_front.png, D4_twirl.png. D4_back.png stays as round 3: the image filter refused the new one twice. Method: model nano_banana_3, 2k resolution; reference image 1 = the round-3 image of the same view; twirls also take docs/references/style/ref_twirl_top_view.jpeg as reference image 2. Approved by Damian (4.5 credits). Checked by eye against the flats (verified by viewing, 2026-12-29 21:05 UTC). Damian's note: the illustrations show the design; the finished dress may differ slightly.
+
+- Twirl: she now looks down. Matches the spec.
+- Front: the flags now hang at the hem, with their tips over the petticoat lace; the spec puts the tips 6 cm above the hem.
+- Front: the sprays still sit on the front panels; the spec puts them on the side-front panels.
+- Back (round 3): flags about 10 cm above the hem.

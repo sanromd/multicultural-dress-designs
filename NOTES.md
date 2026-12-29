@@ -1,13 +1,13 @@
 # NOTES
 
 ## Handoff
-- Goal: four multicultural festival dresses (AR+MX, AR+PL, PL+MX, AR+PL+MX) for Gaia (110 cm, 4-5 y), graded to 122 and 152 cm; seamstress booklets, vector patterns, embroidery, illustrations, 3D figurine, skills and agents.
-- Status: second pass done on branch claude/project-thread-xyziel (PR into main). Round-3 illustrations (nano_banana_3) are in PR #2 and replace round 2. Waits for the user's review of the PR.
-- Completed work (evidence): review docs/review/second_pass_review.md (29 findings); pattern fixes with 20 tests passing (tests/); stitch-level embroidery art (dressgen/stitchart.py); placement with fit checks (dressgen/placement.py, designs/*/embroidery/placement/); flats from the pattern (dressgen/flats.py); seamstress content (dressgen/seamstress.py); new booklet layout (dressgen/booklet.py, 24-25 pages each); round-2 prompts (dressgen/prompts.py, designs/*/render_prompts.md).
-- Failed approaches: first-pass Blender renders did not meet the user's standard (replaced by image-model illustrations); flat hatch previews read as fake embroidery (replaced by stitch rendering).
-- Open issues: DMC numbers recalled; thread skeins estimated; layouts are automatic estimates; round-3 illustrations still differ from the spec (twirl face up in D2-D4, D1 skirt reads gathered, D2/D3 front ribbons, D3 cap sleeves, D4 front sprays and flag height; logged in render_prompts.md); STL shows first-draft garments; machine files only for counted bands.
-- Assumptions: Ottobre body charts; derived neck, upper arm, wrist and head girths; mid-calf skirt; EN 14682 recalled.
-- Next steps: user review; generate round-2 illustrations if approved; toile at 110 on Gaia; confirm DMC colours; decide on commissioning randa.
+- Goal: four multicultural festival dresses (AR+MX, AR+PL, PL+MX, AR+PL+MX) for Gaia (110 cm, 4-5 y), graded to 122 and 152 cm and to any measurements; seamstress booklets, vector patterns, embroidery, illustrations, web app with projector mode.
+- Status: seamstress pass on branch claude/project-thread-xyziel (PR into main). Waits for the user's review.
+- Completed work (evidence): seamstress review docs/review/seamstress_review.md; plackets, interfacing, notches, lengthen lines and per-piece allowances (25 tests pass); custom sizes (dressgen/sizes.py custom_size, dressgen/custom.py); fit and safety checks (dressgen/checks.py); web app and projector (webapp/, tested in headless Chrome); size-specific transfers; round-4 illustrations.
+- Failed approaches: none new. Pyodide CDN is blocked in this environment, so the own-measurement path was tested in CPython and in Pyodide without shapely only.
+- Open issues: browser run with shapely untested here; projector accuracy untested on hardware; DMC numbers recalled; head, neck, upper arm and wrist estimated unless measured; D4 back illustration is round 3.
+- Assumptions: Ottobre body charts; plausible ranges in dressgen/sizes.py RANGES; EN 14682 recalled.
+- Next steps: user review; try the web app on GitHub Pages or a local server; toile at 110 on Gaia with measured head, neck, arm and wrist.
 
 ## Journal
 - 2026-12-29: research (museum pages via Google Arts & Culture), pattern engine, embroidery library, four designs, renders, STL, booklets, skills, agents. Environment: Python 3.13 system for dressgen; bpy 5.0.1 on Python 3.11 venv for Blender.
@@ -19,3 +19,4 @@
 - 2026-12-29 17:30: Second pass. Review of patterns, construction and embroidery (docs/review/second_pass_review.md). Fixed huipil neck (did not pass the head), gorset straps and ease, petticoat lace length, D1 curved band, D1 sleeve band, circle-skirt waist and grain, layouts on grain with nap and frame margins, gorset bagging order. New stitch renderer, placement module, flats from the pattern, seamstress content, booklet layout, round-2 prompts.
 - 2026-12-29 17:55: Coordinator made the 12 round-2 illustrations (18 credits, user approved). Copied into designs/<dress>/renders/ (checksums match), booklets rebuilt with a per-dress list of differences, mismatches logged in each render_prompts.md. No regeneration.
 - 2026-12-29 18:35: Coordinator made round-3 illustrations on nano_banana_3 (user approved), with the round-2 front as reference and the top-down twirl reference for the twirl. Copied into designs/<dress>/renders/ (checksums match), booklets rebuilt, mismatches logged. Fixed: overhead twirls, back views face away, D1 rebozo and back yoke, D2 and D4 plain gorset backs. No regeneration.
+- 2026-12-29 21:40: Seamstress pass. Added plackets, interfacing pieces, notches, lengthen lines, allowances on labels, lining in yardage, size-specific transfers. Custom measurements (custom_size, checks, dressgen.custom CLI). Web app with Pyodide engine and projector mode (homography calibration, sections). Round-4 illustrations (D2/D3/D4 twirls, D3 front/back, D4 front); booklets say illustrations are indicative.

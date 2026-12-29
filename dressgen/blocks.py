@@ -148,5 +148,7 @@ def skirt_length(sz: Size, kind="midi") -> float:
     midi = mid-calf. Chosen 0.68 x outside leg (inferred: leaves ~20 cm floor
     clearance at 110 cm so a running child does not step on the hem).
     """
+    if sz.extra.get("skirt_length"):
+        return round(float(sz.extra["skirt_length"]), 1)
     f = {"midi": 0.68, "knee": 0.55, "tea": 0.75}[kind]
     return round(sz.outside_leg * f, 1)

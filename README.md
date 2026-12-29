@@ -44,3 +44,8 @@ First draft. Open questions and judgement calls: `docs/decisions.md`. Sources: `
 
 ## Second pass (29 Dec 2026)
 The review of every pattern piece, construction step and embroidery design is in `docs/review/second_pass_review.md`, with each finding labelled verified, recalled or inferred and its fix.
+
+## Own measurements, web app and projector (29 Dec 2026)
+- `python -m dressgen.custom D3 --height 116 --chest 62 ... --out out/name` writes the pattern, A4 tiles, A0 file, size-specific transfers and a README with checks and fabric for one child's measurements.
+- `webapp/` is a static web app: chart sizes or own measurements, checks, downloads at 1:1, and a projector mode with four-corner calibration. See `webapp/README.md`.
+- The seamstress review (missing pieces, markings, adaptability) is in `docs/review/seamstress_review.md`.

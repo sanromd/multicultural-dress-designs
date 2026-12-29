@@ -105,3 +105,10 @@ Common to all four dresses:
 
 - Fixed: the gorset back is plain black velvet; the ribbons hang down the back in the back view.
 - Front: two ribbons still hang beside the face on her right; the spec has them down the back only.
+
+### Round 4 — 2026-12-29 20:51 UTC (Higgsfield, nano_banana_3, targeted fixes)
+
+Replaced: D2_twirl.png. Method: model nano_banana_3, 2k resolution; reference image 1 = the round-3 image of the same view; twirls also take docs/references/style/ref_twirl_top_view.jpeg as reference image 2. Approved by Damian (4.5 credits). Checked by eye against the flats (verified by viewing, 2026-12-29 21:05 UTC). Damian's note: the illustrations show the design; the finished dress may differ slightly.
+
+- Twirl: she now looks down; the top of her head and her eyelids show. Matches the spec.
+- Front (round 3): two ribbons still hang beside the face; the spec has them down the back only.

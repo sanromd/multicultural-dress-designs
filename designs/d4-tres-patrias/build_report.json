@@ -2,8 +2,8 @@
  "patterns": {
   "110": {
    "sheet_cm": [
-    149.9,
-    137.7
+    150.2,
+    143.7
    ],
    "a4_tiles": [
     6,
@@ -34,6 +34,19 @@
       -1.0,
       21.1,
       38.1
+     ]
+    },
+    {
+     "code": "D4-A-7",
+     "name": "Button-stand interfacing",
+     "cut": "Cut 2",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "6.5 cm wide; baste to the wrong side of the facing area before folding",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      6.5,
+      34.5
      ]
     },
     {
@@ -180,6 +193,32 @@
      ]
     },
     {
+     "code": "D4-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      63.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D4-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "linen, saffron",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D4-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -209,11 +248,11 @@
   },
   "122": {
    "sheet_cm": [
-    151.6,
-    153.4
+    147.1,
+    159.5
    ],
    "a4_tiles": [
-    6,
+    7,
     9
    ],
    "pieces": [
@@ -241,6 +280,19 @@
       -1.0,
       22.1,
       41.1
+     ]
+    },
+    {
+     "code": "D4-A-7",
+     "name": "Button-stand interfacing",
+     "cut": "Cut 2",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "6.5 cm wide; baste to the wrong side of the facing area before folding",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      6.5,
+      37.5
      ]
     },
     {
@@ -387,6 +439,32 @@
      ]
     },
     {
+     "code": "D4-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      65.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D4-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "linen, saffron",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D4-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -417,7 +495,7 @@
   "152": {
    "sheet_cm": [
     150.1,
-    212.7
+    218.1
    ],
    "a4_tiles": [
     9,
@@ -448,6 +526,19 @@
       -1.0,
       25.1,
       48.6
+     ]
+    },
+    {
+     "code": "D4-A-7",
+     "name": "Button-stand interfacing",
+     "cut": "Cut 2",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "6.5 cm wide; baste to the wrong side of the facing area before folding",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      6.5,
+      45.0
      ]
     },
     {
@@ -594,6 +685,32 @@
      ]
     },
     {
+     "code": "D4-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      73.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D4-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "linen, saffron",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
      "code": "D4-P-1",
      "name": "Petticoat tier 1",
      "cut": "Cut 2",
@@ -630,6 +747,12 @@
     "buy_m": 0.8,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 64.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
     "length_cm": 18.0,
@@ -641,6 +764,12 @@
     "length_cm": 34.0,
     "buy_m": 0.4,
     "layout_png": "layout_cotton_velvet_cobalt.png"
+   },
+   "cotton lawn, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 34.0,
+    "buy_m": 0.4,
+    "layout_png": "layout_cotton_lawn_ivory.png"
    },
    "cotton velvet, cobalt + contrast binding": {
     "width_cm": 140.0,
@@ -668,6 +797,12 @@
     "buy_m": 0.8,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 66.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
     "length_cm": 19.0,
@@ -679,6 +814,12 @@
     "length_cm": 37.0,
     "buy_m": 0.5,
     "layout_png": "layout_cotton_velvet_cobalt.png"
+   },
+   "cotton lawn, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 37.0,
+    "buy_m": 0.5,
+    "layout_png": "layout_cotton_lawn_ivory.png"
    },
    "cotton velvet, cobalt + contrast binding": {
     "width_cm": 140.0,
@@ -706,6 +847,12 @@
     "buy_m": 1.4,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "length_cm": 74.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
     "length_cm": 22.0,
@@ -717,6 +864,12 @@
     "length_cm": 76.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_velvet_cobalt.png"
+   },
+   "cotton lawn, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 44.0,
+    "buy_m": 0.5,
+    "layout_png": "layout_cotton_lawn_ivory.png"
    },
    "cotton velvet, cobalt + contrast binding": {
     "width_cm": 140.0,

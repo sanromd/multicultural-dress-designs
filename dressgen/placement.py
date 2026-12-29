@@ -93,10 +93,11 @@ def _x_at(piece, edge_name, y):
     return min(xs)
 
 
-def placements(did: str, size: str, pieces) -> List[Placement]:
-    """All placements for one design and size. `pieces` = DZ.pieces(did, sz)."""
+def placements(did: str, size: str, pieces, sz=None) -> List[Placement]:
+    """All placements for one design and size. `pieces` = DZ.pieces(did, sz).
+    `sz` is needed for custom measurements; for 110/122/152 it is looked up by `size`."""
     from .sizes import SIZES
-    sz = SIZES[size]
+    sz = sz or SIZES[size]
     ratio = sz.chest / SIZES["110"].chest
     P = {p.code: p for p in pieces}
     out: List[Placement] = []

@@ -113,7 +113,7 @@ DESIGNS = {
             ("Petticoat", "White cotton voile, one tier is enough under the holán."),
             ("Wianek", "Wreath of fabric Tehuana rose, poppies and cornflowers with ribbons 35 cm in rosa, marigold, emerald, celeste, red."),
         ],
-        fabrics=[("Cotton velvet, garnet", "huipil and enagua"), ("Cotton voile, ivory", "huipil lining"),
+        fabrics=[("Cotton velvet, garnet", "huipil and enagua"), ("Cotton lawn, garnet", "skirt placket (velvet is too thick)"), ("Cotton voile, ivory", "huipil lining"),
                  ("Cotton batiste, white", "holán"), ("Cotton voile, white", "petticoat")],
         notions=["Sawtooth (ric-rac or folded-point) ribbon 12 mm, green, 2 x neck + 2 x hem length", "1 button 15 mm (waistband)",
                  "Ready-made cotton broderie anglaise 8-10 cm (if the eyelet edge is not embroidered)", "Ribbons 15 mm x 5 colours x 35 cm",
@@ -153,6 +153,14 @@ DESIGNS = {
 }
 
 
+_INTERFACING_USE = {"D1": "sew-in interfacing: waistband, blouse button stand",
+                    "D2": "sew-in interfacing: waistband, blouse button stand, gorset fronts",
+                    "D3": "sew-in interfacing: waistband",
+                    "D4": "sew-in interfacing: waistband, blouse button stand, gorset fronts"}
+for _k, _u in _INTERFACING_USE.items():
+    DESIGNS[_k]["fabrics"].append(("Silk organza or cotton organdy, white", _u))
+
+
 def pieces(design_id: str, sz: Size):
     L = _L(sz)
     d = design_id
@@ -162,6 +170,7 @@ def pieces(design_id: str, sz: Size):
         out += g.blouse(sz, "D1-A", sleeve_style="puff_short", fabric="cotton lawn, ivory", band_w=3.2)
         out += g.circle_skirt_quarters(sz, "D1-B", L, "cotton-linen", bands=[(round(L * 0.55, 1), "cotton-linen, cochineal"), (round(L * 0.45, 1), "cotton-linen, emerald")], hem=1.0)
         out.append(g.waistband(sz, "D1-C", "cotton-linen, cochineal"))
+        out += [g.waistband_interfacing(sz, "D1-C-i"), g.placket("D1-K", "cotton-linen, cochineal")]
         out += g.petticoat(sz, "D1-P", L + 2.0)   # lace shows 2 cm below the skirt
         out.append(g.sash("D1-S", "Rebozo sash", round(sz.waist * 2.9, 0), 25.0 + (sz.height - 110) * 0.15, "cotton stripe celeste/ivory", note="fringe 6 cm knotted, not in the size"))
         import math as _m
@@ -172,6 +181,7 @@ def pieces(design_id: str, sz: Size):
         out += g.gorset(sz, "D2-G", fabric="cotton velvet, black", tabs=False)
         out += g.gathered_skirt(sz, "D2-B", L, 2.2, "wool, striped (pasiak)", hem=4.0, panels=2, name="Wełniak skirt")
         out.append(g.waistband(sz, "D2-C", "cotton velvet, black"))
+        out += [g.waistband_interfacing(sz, "D2-C-i"), g.placket("D2-K", "wool, striped (pasiak)")]
         out += g.petticoat(sz, "D2-P", L + 2.0)
     elif d == "D3":
         out += g.huipil(sz, "D3-H", fabric="cotton velvet, garnet")
@@ -180,12 +190,14 @@ def pieces(design_id: str, sz: Size):
         hem_circ = (sz.waist + 2.0) * 2.4
         out.append(g.ruffle("D3-R", "Holán (white ruffle)", hem_circ * 2.5, hol, "cotton batiste, white", hem=0.0, panels=3 if hem_circ * 2.5 > 280 else 2))
         out.append(g.waistband(sz, "D3-C", "cotton velvet, garnet"))
+        out += [g.waistband_interfacing(sz, "D3-C-i"), g.placket("D3-K", "cotton lawn, garnet (velvet is too thick for a placket)")]
         out += g.petticoat(sz, "D3-P", L - 3.0)   # hidden under the holán
     elif d == "D4":
         out += g.blouse(sz, "D4-A", sleeve_style="puff_short", collar=True, fabric="cotton batiste, ivory")
         out += g.gorset(sz, "D4-G", fabric="cotton velvet, cobalt", tabs=True)
         out += g.circle_skirt_quarters(sz, "D4-B", L, "linen, saffron")
         out.append(g.waistband(sz, "D4-C", "linen, saffron"))
+        out += [g.waistband_interfacing(sz, "D4-C-i"), g.placket("D4-K", "linen, saffron")]
         out += g.petticoat(sz, "D4-P", L + 2.0)
     _mark_placements(design_id, sz, out)
     return out
@@ -195,7 +207,7 @@ def _mark_placements(design_id, sz, out):
     """Draw each embroidery placement on its pattern piece (outline + label)."""
     from .placement import placements
     P = {p.code: p for p in out}
-    for pl in placements(design_id, sz.code, out):
+    for pl in placements(design_id, sz.code, out, sz):
         pc = P[pl.piece]
         for g in getattr(pl.geom, "geoms", [pl.geom]):
             if g.geom_type != "Polygon" or g.is_empty:

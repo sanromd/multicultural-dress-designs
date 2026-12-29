@@ -2,7 +2,7 @@ PY ?= python
 BPY ?= python3.11
 DESIGNS ?= D1 D2 D3 D4
 
-all: patterns textures sketches renders print booklets test
+all: patterns textures sketches renders print booklets webapp test
 
 patterns:
 	$(PY) -m dressgen.build $(DESIGNS)
@@ -16,6 +16,8 @@ print:
 	$(PY) -m dressgen.printclean $(DESIGNS)
 booklets:
 	$(PY) -m dressgen.booklet $(DESIGNS)
+webapp:
+	$(PY) -m dressgen.web
 test:
 	$(PY) -m pytest -q tests
-.PHONY: all patterns textures sketches renders print booklets test
+.PHONY: all patterns textures sketches renders print booklets webapp test

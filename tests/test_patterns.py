@@ -106,3 +106,63 @@ def test_d1_band_matches_join():
     join = polylen(P["D1-B-1"].edge("join_out").pts)
     band_mid = (polylen(P["D1-E"].edge("inner").pts) + polylen(P["D1-E"].edge("outer").pts)) / 2
     assert abs(join - band_mid) < 0.3
+
+
+# ---------------------------------------------------------------- custom measurements and web app
+def _interp(h):
+    """Measurements between the chart sizes (linear in height), as a seamstress would measure them."""
+    from dressgen.sizes import SIZES as S
+    a, b = (S["110"], S["122"]) if h <= 122 else (S["122"], S["152"])
+    t = (h - a.height) / (b.height - a.height)
+    keys = ("height", "chest", "waist", "hip", "back_waist", "arm", "outside_leg", "shoulder")
+    return {k: round(getattr(a, k) + t * (getattr(b, k) - getattr(a, k)), 1) for k in keys}
+
+
+def test_custom_size_equals_chart_size():
+    from dressgen.sizes import custom_size
+    m = {k: getattr(SIZES["110"], k) for k in ("height", "chest", "waist", "hip", "back_waist", "arm", "outside_leg", "shoulder")}
+    sz = custom_size(code="110", **m)
+    for did in ("D1", "D2", "D3", "D4"):
+        a = {p.code: p.cut_outline() for p in pieces(did, SIZES["110"])}
+        b = {p.code: p.cut_outline() for p in pieces(did, sz)}
+        assert a.keys() == b.keys()
+        for k in a:
+            assert len(a[k]) == len(b[k]) and max(abs(x - u) + abs(y - w) for (x, y), (u, w) in zip(a[k], b[k])) < 1e-9
+
+
+def test_custom_sizes_pass_all_checks():
+    from dressgen import checks
+    from dressgen.sizes import custom_size
+    for h in (104, 110, 116, 128, 140):
+        sz = custom_size(**_interp(h))
+        for did in ("D1", "D2", "D3", "D4"):
+            ps = pieces(did, sz)
+            bad = [t for ok, t in checks.run(did, sz, ps) if not ok]
+            assert not bad, (h, did, bad)
+
+
+def test_web_generate_json():
+    import json
+    from dressgen import web
+    d = json.loads(web.generate("D2", dict(_interp(116), head=52, neck=27.5)))
+    assert d["size"] == "custom" and len(d["pieces"]) >= 15 and all(c["ok"] for c in d["checks"])
+    assert d["measurements"]["head"]["source"] == "measured" and d["measurements"]["wrist"]["source"] == "estimated"
+    assert all(len(p["outline"]) >= 4 for p in d["pieces"])
+
+
+def test_every_skirt_has_placket_and_notches():
+    for did in ("D1", "D2", "D3", "D4"):
+        ps = {p.code: p for p in pieces(did, SIZES["110"])}
+        assert f"{did}-K" in ps and f"{did}-C-i" in ps
+        assert sum(len(e.notches) for e in ps[f"{did}-C"].edges) >= 10
+
+
+def test_geometry_js():
+    import shutil, subprocess, pathlib
+    node = shutil.which("node")
+    if not node:
+        import pytest
+        pytest.skip("node not installed")
+    root = pathlib.Path(__file__).resolve().parents[1]
+    r = subprocess.run([node, str(root / "tests" / "geometry_test.js")], capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
