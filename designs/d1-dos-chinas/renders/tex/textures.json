@@ -1,0 +1,79 @@
+{
+ "lace": {
+  "file": "lace.png",
+  "size_mm": [
+   24.0,
+   30.0
+  ]
+ },
+ "skirt_band": {
+  "file": "skirt_band.png",
+  "size_mm": [
+   126.0,
+   30.0
+  ]
+ },
+ "poblana_band": {
+  "file": "poblana_band.png",
+  "size_mm": [
+   43.2,
+   25.2
+  ]
+ },
+ "randa": {
+  "file": "randa.png",
+  "size_mm": [
+   76.8,
+   15.6
+  ]
+ },
+ "flower_poppy": {
+  "file": "flower_poppy.png",
+  "size_mm": [
+   36.7,
+   36.7
+  ]
+ },
+ "flower_cornflower": {
+  "file": "flower_cornflower.png",
+  "size_mm": [
+   30.3,
+   30.6
+  ]
+ },
+ "flower_dahlia": {
+  "file": "flower_dahlia.png",
+  "size_mm": [
+   38.0,
+   37.2
+  ]
+ },
+ "flower_cempasuchil": {
+  "file": "flower_cempasuchil.png",
+  "size_mm": [
+   31.5,
+   31.7
+  ]
+ },
+ "flower_ceibo": {
+  "file": "flower_ceibo.png",
+  "size_mm": [
+   24.6,
+   40.8
+  ]
+ },
+ "flower_lowicz_rose": {
+  "file": "flower_lowicz_rose.png",
+  "size_mm": [
+   34.9,
+   35.4
+  ]
+ },
+ "flower_tehuana_rose": {
+  "file": "flower_tehuana_rose.png",
+  "size_mm": [
+   41.6,
+   41.3
+  ]
+ }
+}

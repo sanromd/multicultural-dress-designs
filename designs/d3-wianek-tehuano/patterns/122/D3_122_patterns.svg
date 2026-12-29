@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260.0mm" height="1393.8mm" viewBox="0 0 1260.0 1393.8"><style>
+.cut{fill:none;stroke:#111;stroke-width:0.6}
+.sew{fill:none;stroke:#444;stroke-width:0.3;stroke-dasharray:3,2}
+.fold{fill:none;stroke:#1a5fb4;stroke-width:0.5;stroke-dasharray:8,2,1.5,2}
+.place{fill:none;stroke:#a51d2d;stroke-width:0.35;stroke-dasharray:1,1.5}
+.gather{fill:none;stroke:#26a269;stroke-width:0.35;stroke-dasharray:4,1,1,1}
+.grain{fill:none;stroke:#111;stroke-width:0.4}
+.notch{stroke:#111;stroke-width:0.5}
+.lbl{font-family:'DejaVu Sans',sans-serif;fill:#111}
+.small{font-family:'DejaVu Sans',sans-serif;fill:#333}
+.fill{fill:#f6f2e8}
+</style><rect width="100%" height="100%" fill="white"/><text class="lbl" x="20" y="40" font-size="14" font-weight="bold">D3 Wianek Tehuano — sewing patterns — size 122 cm (7T)</text><g transform="translate(960.0,20.0)">
+<path class="cut" d="M0,0 L18,0"/><text class="small" x="22" y="2" font-size="5">Cutting line (seam allowance included)</text>
+<path class="sew" d="M0,8 L18,8"/><text class="small" x="22" y="10" font-size="5">Sewing line</text>
+<path class="fold" d="M0,16 L18,16"/><text class="small" x="22" y="18" font-size="5">Fold line / place on fold</text>
+<path class="place" d="M0,24 L18,24"/><text class="small" x="22" y="26" font-size="5">Placement line (embroidery, lace)</text>
+<path class="gather" d="M0,32 L18,32"/><text class="small" x="22" y="34" font-size="5">Gather between marks</text>
+<path class="grain" d="M0,40 L18,40"/><text class="small" x="22" y="42" font-size="5">Straight grain arrow</text>
+</g><path class="cut fill" d="M 20.00,160.00 L 20.00,820.00 L 220.00,820.00 L 220.00,160.00 Z"/>
+<path class="sew" d="M 205.00,185.00 L 20.00,185.00"/>
+<path class="fold" d="M 20.00,185.00 L 20.00,795.00"/>
+<text class="small" font-size="5" transform="translate(20.0,490.0) rotate(90.0) translate(0,-3)" text-anchor="middle">PLACE ON FOLD</text>
+<path class="sew" d="M 20.00,795.00 L 205.00,795.00"/>
+<path class="sew" d="M 205.00,795.00 L 205.00,185.00"/>
+<path class="notch" d="M 220.00,683.00 L 190.00,683.00"/>
+<path class="notch" d="M 220.00,297.00 L 190.00,297.00"/>
+<path class="place" d="M 20.00,558.60 L 106.75,558.60 L 106.75,470.00 L 20.00,470.00"/>
+<path class="fold" d="M 20.00,490.00 L 205.00,490.00"/>
+<path class="place" d="M 205.00,297.00 L 197.00,297.00"/>
+<path class="place" d="M 205.00,683.00 L 197.00,683.00"/>
+<path class="place" d="M 20.00,578.60 L 185.00,578.60 L 185.00,775.00 L 20.00,775.00"/>
+<path class="grain" d="M 131.00,225.00 L 131.00,755.00"/>
+<path class="grain" d="M 127.88,747.63 L 131.00,755.00 L 134.12,747.63"/>
+<path class="grain" d="M 134.12,232.37 L 131.00,225.00 L 127.88,232.37"/>
+<text class="lbl" x="112.5" y="484.4" font-size="4.4" font-weight="bold" text-anchor="middle">D3-H-1  Huipil (front + back in one, fold at shoulders)</text>
+<text class="lbl" x="112.5" y="490.0" font-size="4.4" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
+<text class="lbl" x="112.5" y="495.6" font-size="4.4" font-weight="normal" text-anchor="middle">Cut 1 on fold (fold = CF/CB); lining the same in cotton voile</text>
+<text class="lbl" x="112.5" y="501.1" font-size="4.4" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, garnet</text>
+<text class="lbl" x="112.5" y="506.7" font-size="4.4" font-weight="normal" text-anchor="middle">finished width 37.0 cm, length 30.5 cm front and back</text>
+<text class="small" x="112.5" y="570.6" font-size="3.2" text-anchor="middle">cut neck opening after embroidery (face with lining)</text>
+<text class="small" x="121.8" y="486.0" font-size="4.0" text-anchor="middle">SHOULDER FOLD</text>
+<text class="small" x="193.0" y="490.0" font-size="3.0" text-anchor="middle">arm opening</text>
+<text class="small" x="112.5" y="760.0" font-size="3.5" text-anchor="middle">front embroidery field</text>
+<path class="cut fill" d="M 339.73,160.93 L 354.25,160.31 L 369.28,160.00 L 384.47,160.00 L 399.49,160.31 L 414.02,160.93 L 440.38,162.74 L 513.74,539.50 L 480.86,543.20 L 462.91,544.82 L 444.38,546.11 L 425.41,547.08 L 406.12,547.72 L 386.64,548.05 L 367.10,548.05 L 347.62,547.72 L 328.33,547.08 L 309.36,546.11 L 290.83,544.82 L 272.88,543.20 L 240.00,539.50 L 313.36,162.74 Z"/>
+<path class="sew" d="M 326.87,171.84 L 340.28,170.92 L 354.57,170.31 L 369.38,170.00 L 384.36,170.00 L 399.17,170.31 L 413.46,170.92 L 426.87,171.84"/>
+<path class="sew" d="M 426.87,171.84 L 496.87,531.34"/>
+<path class="sew" d="M 496.87,531.34 L 479.85,533.25 L 462.11,534.85 L 443.78,536.13 L 424.99,537.09 L 405.87,537.73 L 386.56,538.05 L 367.18,538.05 L 347.87,537.73 L 328.75,537.09 L 309.96,536.13 L 291.63,534.85 L 273.89,533.25 L 256.87,531.34"/>
+<path class="sew" d="M 256.87,531.34 L 326.87,171.84"/>
+<path class="grain" d="M 376.87,199.34 L 376.87,501.34"/>
+<path class="grain" d="M 373.76,493.97 L 376.87,501.34 L 379.99,493.97"/>
+<path class="grain" d="M 379.99,206.71 L 376.87,199.34 L 373.76,206.71"/>
+<text class="lbl" x="376.9" y="342.2" font-size="7.5" font-weight="bold" text-anchor="middle">D3-B-1  Gored skirt panel (enagua)</text>
+<text class="lbl" x="376.9" y="351.6" font-size="7.5" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
+<text class="lbl" x="376.9" y="360.9" font-size="7.5" font-weight="normal" text-anchor="middle">Cut 6</text>
+<text class="lbl" x="376.9" y="370.3" font-size="7.5" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, garnet</text>
+<path class="cut fill" d="M 1129.74,160.00 L 1129.74,425.15 L 533.74,425.15 L 533.74,160.00 Z"/>
+<path class="sew" d="M 533.74,160.00 L 1129.74,160.00"/>
+<path class="sew" d="M 1129.74,160.00 L 1129.74,425.15"/>
+<path class="sew" d="M 1129.74,425.15 L 533.74,425.15"/>
+<path class="sew" d="M 533.74,425.15 L 533.74,160.00"/>
+<path class="grain" d="M 831.74,213.03 L 831.74,372.12"/>
+<path class="grain" d="M 828.63,364.75 L 831.74,372.12 L 834.86,364.75"/>
+<path class="grain" d="M 834.86,220.40 L 831.74,213.03 L 828.63,220.40"/>
+<text class="lbl" x="831.7" y="282.6" font-size="8.0" font-weight="bold" text-anchor="middle">D3-P-2  Petticoat tier 2</text>
+<text class="lbl" x="831.7" y="292.6" font-size="8.0" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
+<text class="lbl" x="831.7" y="302.6" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 4</text>
+<text class="lbl" x="831.7" y="312.6" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton voile (white)</text>
+<text class="lbl" x="831.7" y="322.6" font-size="8.0" font-weight="normal" text-anchor="middle">lace 3 cm deep sewn to hem, 230 cm long</text>
+<path class="cut fill" d="M 626.00,840.00 L 626.00,1092.85 L 20.00,1092.85 L 20.00,840.00 Z"/>
+<path class="sew" d="M 20.00,840.00 L 626.00,840.00"/>
+<path class="sew" d="M 626.00,840.00 L 626.00,1092.85"/>
+<path class="sew" d="M 626.00,1092.85 L 20.00,1092.85"/>
+<path class="sew" d="M 20.00,1092.85 L 20.00,840.00"/>
+<path class="grain" d="M 323.00,890.57 L 323.00,1042.28"/>
+<path class="grain" d="M 319.88,1034.91 L 323.00,1042.28 L 326.12,1034.91"/>
+<path class="grain" d="M 326.12,897.94 L 323.00,890.57 L 319.88,897.94"/>
+<text class="lbl" x="323.0" y="956.4" font-size="8.0" font-weight="bold" text-anchor="middle">D3-P-1  Petticoat tier 1</text>
+<text class="lbl" x="323.0" y="966.4" font-size="8.0" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
+<text class="lbl" x="323.0" y="976.4" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 2</text>
+<text class="lbl" x="323.0" y="986.4" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton voile (white)</text>
+<text class="lbl" x="323.0" y="996.4" font-size="8.0" font-weight="normal" text-anchor="middle">top 3 cm = elastic casing (20 mm elastic)</text>
+<path class="cut fill" d="M 1240.00,1112.85 L 1240.00,1273.85 L 20.00,1273.85 L 20.00,1112.85 Z"/>
+<path class="sew" d="M 20.00,1112.85 L 1240.00,1112.85"/>
+<path class="sew" d="M 1240.00,1112.85 L 1240.00,1273.85"/>
+<path class="sew" d="M 1240.00,1273.85 L 20.00,1273.85"/>
+<path class="sew" d="M 20.00,1273.85 L 20.00,1112.85"/>
+<path class="gather" d="M 30.00,1127.85 L 1230.00,1127.85"/>
+<path class="grain" d="M 264.00,1193.35 L 996.00,1193.35"/>
+<path class="grain" d="M 988.63,1196.47 L 996.00,1193.35 L 988.63,1190.23"/>
+<path class="grain" d="M 271.37,1190.23 L 264.00,1193.35 L 271.37,1196.47"/>
+<text class="lbl" x="630.0" y="1183.3" font-size="8.0" font-weight="bold" text-anchor="middle">D3-R  Holán (white ruffle)</text>
+<text class="lbl" x="630.0" y="1193.3" font-size="8.0" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
+<text class="lbl" x="630.0" y="1203.3" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 3</text>
+<text class="lbl" x="630.0" y="1213.3" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton batiste, white</text>
+<text class="lbl" x="630.0" y="1223.3" font-size="8.0" font-weight="normal" text-anchor="middle">total length 360 cm before gathering</text>
+<path class="cut fill" d="M 670.00,1293.85 L 670.00,1373.85 L 20.00,1373.85 L 20.00,1293.85 Z"/>
+<path class="sew" d="M 20.00,1293.85 L 670.00,1293.85"/>
+<path class="sew" d="M 670.00,1293.85 L 670.00,1373.85"/>
+<path class="sew" d="M 670.00,1373.85 L 20.00,1373.85"/>
+<path class="sew" d="M 20.00,1373.85 L 20.00,1293.85"/>
+<path class="fold" d="M 20.00,1333.85 L 670.00,1333.85"/>
+<path class="grain" d="M 150.00,1333.85 L 540.00,1333.85"/>
+<path class="grain" d="M 532.63,1336.97 L 540.00,1333.85 L 532.63,1330.73"/>
+<path class="grain" d="M 157.37,1330.73 L 150.00,1333.85 L 157.37,1336.97"/>
+<path class="cut" d="M39.0,1318.8 L51.0,1318.8"/>
+<text class="lbl" x="345.0" y="1325.3" font-size="6.8" font-weight="bold" text-anchor="middle">D3-C  Waistband</text>
+<text class="lbl" x="345.0" y="1333.8" font-size="6.8" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
+<text class="lbl" x="345.0" y="1342.4" font-size="6.8" font-weight="normal" text-anchor="middle">Cut 1 (interface half)</text>
+<text class="lbl" x="345.0" y="1351.0" font-size="6.8" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, garnet</text>
+<text class="lbl" x="345.0" y="1359.5" font-size="6.8" font-weight="normal" text-anchor="middle">finished 63.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm</text></svg>

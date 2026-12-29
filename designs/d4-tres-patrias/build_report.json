@@ -1,0 +1,747 @@
+{
+ "patterns": {
+  "110": {
+   "sheet_cm": [
+    150.2,
+    136.2
+   ],
+   "a4_tiles": [
+    6,
+    9
+   ],
+   "pieces": [
+    {
+     "code": "D4-A-1",
+     "name": "Blouse front",
+     "cut": "Cut 1 on fold",
+     "fabric": "cotton batiste, ivory",
+     "note": "",
+     "bbox_cm": [
+      0.0,
+      -1.2,
+      20.1,
+      38.7
+     ]
+    },
+    {
+     "code": "D4-A-2",
+     "name": "Blouse back",
+     "cut": "Cut 2 (mirror)",
+     "fabric": "cotton batiste, ivory",
+     "note": "Fold facing on blue line. Buttons 10 mm, sewn flat (no shank loops).",
+     "bbox_cm": [
+      -5.5,
+      -1.0,
+      21.1,
+      38.1
+     ]
+    },
+    {
+     "code": "D4-A-3",
+     "name": "Puff sleeve",
+     "cut": "Cut 2 (mirror)",
+     "fabric": "cotton batiste, ivory",
+     "note": "Gather cap between green marks; gather hem into band",
+     "bbox_cm": [
+      -23.0,
+      -1.0,
+      23.0,
+      22.2
+     ]
+    },
+    {
+     "code": "D4-A-4",
+     "name": "Sleeve band",
+     "cut": "Cut 2",
+     "fabric": "cotton batiste, ivory",
+     "note": "finished 23.0 x 2.0 cm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      25.0,
+      6.0
+     ]
+    },
+    {
+     "code": "D4-A-5",
+     "name": "Neck binding (bias)",
+     "cut": "Cut 1 on the bias",
+     "fabric": "cotton batiste, ivory",
+     "note": "45° bias strip, finished 0.8 cm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      46.9,
+      3.4
+     ]
+    },
+    {
+     "code": "D4-A-6",
+     "name": "Flat collar (randa lace or self + lace edge)",
+     "cut": "Cut 1 pair: 2 self + 2 lining (or 2 in randa lace)",
+     "fabric": "cotton batiste or randa lace",
+     "note": "collar depth 5.0 cm; CB on fold",
+     "bbox_cm": [
+      -0.9,
+      -9.3,
+      11.6,
+      10.8
+     ]
+    },
+    {
+     "code": "D4-G-1",
+     "name": "Gorset front",
+     "cut": "Cut 2 self + 2 lining + 2 interfacing",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      -1.0,
+      -1.2,
+      16.6,
+      31.3
+     ]
+    },
+    {
+     "code": "D4-G-2",
+     "name": "Gorset side front",
+     "cut": "Cut 2 self + 2 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      6.6,
+      8.3,
+      17.2,
+      30.6
+     ]
+    },
+    {
+     "code": "D4-G-3",
+     "name": "Gorset back",
+     "cut": "Cut 1 on fold self + 1 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      0.0,
+      -1.1,
+      17.1,
+      30.6
+     ]
+    },
+    {
+     "code": "D4-G-4",
+     "name": "Gorset side back",
+     "cut": "Cut 2 self + 2 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      6.9,
+      7.9,
+      18.1,
+      30.6
+     ]
+    },
+    {
+     "code": "D4-G-5",
+     "name": "Peplum tab (fold to triangle)",
+     "cut": "Cut see table",
+     "fabric": "cotton velvet, cobalt + contrast binding",
+     "note": "square 5 cm, no SA",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      5.0,
+      5.0
+     ]
+    },
+    {
+     "code": "D4-B-1",
+     "name": "Circle skirt quarter",
+     "cut": "Cut 4 (one per quarter)",
+     "fabric": "linen, saffron",
+     "note": "inner radius 9.23 cm, outer 54.13 cm; grain on the 45° line",
+     "bbox_cm": [
+      -1.5,
+      -1.5,
+      55.2,
+      55.2
+     ]
+    },
+    {
+     "code": "D4-C",
+     "name": "Waistband",
+     "cut": "Cut 1 (interface half)",
+     "fabric": "linen, saffron",
+     "note": "finished 61.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      63.0,
+      8.0
+     ]
+    },
+    {
+     "code": "D4-P-1",
+     "name": "Petticoat tier 1",
+     "cut": "Cut 2",
+     "fabric": "cotton voile (white)",
+     "note": "top 3 cm = elastic casing (20 mm elastic)",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      57.4,
+      23.5
+     ]
+    },
+    {
+     "code": "D4-P-2",
+     "name": "Petticoat tier 2",
+     "cut": "Cut 4",
+     "fabric": "cotton voile (white)",
+     "note": "lace 3 cm deep sewn to hem, 218 cm long",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      56.4,
+      24.4
+     ]
+    }
+   ]
+  },
+  "122": {
+   "sheet_cm": [
+    146.4,
+    159.8
+   ],
+   "a4_tiles": [
+    7,
+    9
+   ],
+   "pieces": [
+    {
+     "code": "D4-A-1",
+     "name": "Blouse front",
+     "cut": "Cut 1 on fold",
+     "fabric": "cotton batiste, ivory",
+     "note": "",
+     "bbox_cm": [
+      0.0,
+      -1.2,
+      21.1,
+      41.7
+     ]
+    },
+    {
+     "code": "D4-A-2",
+     "name": "Blouse back",
+     "cut": "Cut 2 (mirror)",
+     "fabric": "cotton batiste, ivory",
+     "note": "Fold facing on blue line. Buttons 10 mm, sewn flat (no shank loops).",
+     "bbox_cm": [
+      -5.5,
+      -1.0,
+      22.1,
+      41.1
+     ]
+    },
+    {
+     "code": "D4-A-3",
+     "name": "Puff sleeve",
+     "cut": "Cut 2 (mirror)",
+     "fabric": "cotton batiste, ivory",
+     "note": "Gather cap between green marks; gather hem into band",
+     "bbox_cm": [
+      -23.9,
+      -1.0,
+      23.9,
+      23.7
+     ]
+    },
+    {
+     "code": "D4-A-4",
+     "name": "Sleeve band",
+     "cut": "Cut 2",
+     "fabric": "cotton batiste, ivory",
+     "note": "finished 24.2 x 2.0 cm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.2,
+      6.0
+     ]
+    },
+    {
+     "code": "D4-A-5",
+     "name": "Neck binding (bias)",
+     "cut": "Cut 1 on the bias",
+     "fabric": "cotton batiste, ivory",
+     "note": "45° bias strip, finished 0.8 cm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      48.1,
+      3.4
+     ]
+    },
+    {
+     "code": "D4-A-6",
+     "name": "Flat collar (randa lace or self + lace edge)",
+     "cut": "Cut 1 pair: 2 self + 2 lining (or 2 in randa lace)",
+     "fabric": "cotton batiste or randa lace",
+     "note": "collar depth 5.5 cm; CB on fold",
+     "bbox_cm": [
+      -0.9,
+      -9.8,
+      12.3,
+      11.5
+     ]
+    },
+    {
+     "code": "D4-G-1",
+     "name": "Gorset front",
+     "cut": "Cut 2 self + 2 lining + 2 interfacing",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      -1.0,
+      -1.2,
+      17.7,
+      34.3
+     ]
+    },
+    {
+     "code": "D4-G-2",
+     "name": "Gorset side front",
+     "cut": "Cut 2 self + 2 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      6.9,
+      8.6,
+      18.2,
+      33.6
+     ]
+    },
+    {
+     "code": "D4-G-3",
+     "name": "Gorset back",
+     "cut": "Cut 1 on fold self + 1 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      0.0,
+      -1.1,
+      18.2,
+      33.6
+     ]
+    },
+    {
+     "code": "D4-G-4",
+     "name": "Gorset side back",
+     "cut": "Cut 2 self + 2 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      7.2,
+      8.2,
+      19.1,
+      33.6
+     ]
+    },
+    {
+     "code": "D4-G-5",
+     "name": "Peplum tab (fold to triangle)",
+     "cut": "Cut see table",
+     "fabric": "cotton velvet, cobalt + contrast binding",
+     "note": "square 5 cm, no SA",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      5.0,
+      5.0
+     ]
+    },
+    {
+     "code": "D4-B-1",
+     "name": "Circle skirt quarter",
+     "cut": "Cut 4 (one per quarter)",
+     "fabric": "linen, saffron",
+     "note": "inner radius 9.55 cm, outer 59.85 cm; grain on the 45° line",
+     "bbox_cm": [
+      -1.5,
+      -1.5,
+      60.9,
+      60.9
+     ]
+    },
+    {
+     "code": "D4-C",
+     "name": "Waistband",
+     "cut": "Cut 1 (interface half)",
+     "fabric": "linen, saffron",
+     "note": "finished 63.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      65.0,
+      8.0
+     ]
+    },
+    {
+     "code": "D4-P-1",
+     "name": "Petticoat tier 1",
+     "cut": "Cut 2",
+     "fabric": "cotton voile (white)",
+     "note": "top 3 cm = elastic casing (20 mm elastic)",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      60.6,
+      26.0
+     ]
+    },
+    {
+     "code": "D4-P-2",
+     "name": "Petticoat tier 2",
+     "cut": "Cut 4",
+     "fabric": "cotton voile (white)",
+     "note": "lace 3 cm deep sewn to hem, 230 cm long",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      59.6,
+      27.3
+     ]
+    }
+   ]
+  },
+  "152": {
+   "sheet_cm": [
+    150.1,
+    212.6
+   ],
+   "a4_tiles": [
+    9,
+    9
+   ],
+   "pieces": [
+    {
+     "code": "D4-A-1",
+     "name": "Blouse front",
+     "cut": "Cut 1 on fold",
+     "fabric": "cotton batiste, ivory",
+     "note": "",
+     "bbox_cm": [
+      0.0,
+      -1.1,
+      24.1,
+      49.2
+     ]
+    },
+    {
+     "code": "D4-A-2",
+     "name": "Blouse back",
+     "cut": "Cut 2 (mirror)",
+     "fabric": "cotton batiste, ivory",
+     "note": "Fold facing on blue line. Buttons 10 mm, sewn flat (no shank loops).",
+     "bbox_cm": [
+      -5.5,
+      -1.0,
+      25.1,
+      48.6
+     ]
+    },
+    {
+     "code": "D4-A-3",
+     "name": "Puff sleeve",
+     "cut": "Cut 2 (mirror)",
+     "fabric": "cotton batiste, ivory",
+     "note": "Gather cap between green marks; gather hem into band",
+     "bbox_cm": [
+      -27.0,
+      -1.0,
+      27.0,
+      27.8
+     ]
+    },
+    {
+     "code": "D4-A-4",
+     "name": "Sleeve band",
+     "cut": "Cut 2",
+     "fabric": "cotton batiste, ivory",
+     "note": "finished 27.8 x 2.0 cm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      29.8,
+      6.0
+     ]
+    },
+    {
+     "code": "D4-A-5",
+     "name": "Neck binding (bias)",
+     "cut": "Cut 1 on the bias",
+     "fabric": "cotton batiste, ivory",
+     "note": "45° bias strip, finished 0.8 cm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      51.8,
+      3.4
+     ]
+    },
+    {
+     "code": "D4-A-6",
+     "name": "Flat collar (randa lace or self + lace edge)",
+     "cut": "Cut 1 pair: 2 self + 2 lining (or 2 in randa lace)",
+     "fabric": "cotton batiste or randa lace",
+     "note": "collar depth 6.7 cm; CB on fold",
+     "bbox_cm": [
+      -0.9,
+      -11.0,
+      14.2,
+      13.2
+     ]
+    },
+    {
+     "code": "D4-G-1",
+     "name": "Gorset front",
+     "cut": "Cut 2 self + 2 lining + 2 interfacing",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      -1.0,
+      -1.1,
+      20.4,
+      41.8
+     ]
+    },
+    {
+     "code": "D4-G-2",
+     "name": "Gorset side front",
+     "cut": "Cut 2 self + 2 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      7.9,
+      9.6,
+      21.3,
+      41.1
+     ]
+    },
+    {
+     "code": "D4-G-3",
+     "name": "Gorset back",
+     "cut": "Cut 1 on fold self + 1 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      0.0,
+      -1.0,
+      20.9,
+      41.1
+     ]
+    },
+    {
+     "code": "D4-G-4",
+     "name": "Gorset side back",
+     "cut": "Cut 2 self + 2 lining",
+     "fabric": "cotton velvet, cobalt",
+     "note": "",
+     "bbox_cm": [
+      8.2,
+      9.2,
+      22.1,
+      41.1
+     ]
+    },
+    {
+     "code": "D4-G-5",
+     "name": "Peplum tab (fold to triangle)",
+     "cut": "Cut see table",
+     "fabric": "cotton velvet, cobalt + contrast binding",
+     "note": "square 6 cm, no SA",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      6.0,
+      6.0
+     ]
+    },
+    {
+     "code": "D4-B-1",
+     "name": "Circle skirt quarter",
+     "cut": "Cut 4 (one per quarter)",
+     "fabric": "linen, saffron",
+     "note": "inner radius 10.82 cm, outer 74.42 cm; grain on the 45° line",
+     "bbox_cm": [
+      -1.5,
+      -1.5,
+      75.4,
+      75.4
+     ]
+    },
+    {
+     "code": "D4-C",
+     "name": "Waistband",
+     "cut": "Cut 1 (interface half)",
+     "fabric": "linen, saffron",
+     "note": "finished 71.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      73.0,
+      8.0
+     ]
+    },
+    {
+     "code": "D4-P-1",
+     "name": "Petticoat tier 1",
+     "cut": "Cut 2",
+     "fabric": "cotton voile (white)",
+     "note": "top 3 cm = elastic casing (20 mm elastic)",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      71.8,
+      31.9
+     ]
+    },
+    {
+     "code": "D4-P-2",
+     "name": "Petticoat tier 2",
+     "cut": "Cut 4",
+     "fabric": "cotton voile (white)",
+     "note": "lace 3 cm deep sewn to hem, 275 cm long",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      70.8,
+      34.7
+     ]
+    }
+   ]
+  }
+ },
+ "layouts": {
+  "110": {
+   "cotton batiste, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 72.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_cotton_batiste_ivory.png"
+   },
+   "cotton batiste or randa lace": {
+    "width_cm": 140.0,
+    "length_cm": 21.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_batiste_or_randa_lace.png"
+   },
+   "cotton velvet, cobalt": {
+    "width_cm": 140.0,
+    "length_cm": 33.0,
+    "buy_m": 0.4,
+    "layout_png": "layout_cotton_velvet_cobalt.png"
+   },
+   "cotton velvet, cobalt + contrast binding": {
+    "width_cm": 140.0,
+    "length_cm": 6.0,
+    "buy_m": 0.1,
+    "layout_png": "layout_cotton_velvet_cobalt_contrast_binding.png"
+   },
+   "linen, saffron": {
+    "width_cm": 150.0,
+    "length_cm": 124.0,
+    "buy_m": 1.4,
+    "layout_png": "layout_linen_saffron.png"
+   },
+   "cotton voile (white)": {
+    "width_cm": 140.0,
+    "length_cm": 75.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_cotton_voile_white.png"
+   }
+  },
+  "122": {
+   "cotton batiste, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 77.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_cotton_batiste_ivory.png"
+   },
+   "cotton batiste or randa lace": {
+    "width_cm": 140.0,
+    "length_cm": 22.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_batiste_or_randa_lace.png"
+   },
+   "cotton velvet, cobalt": {
+    "width_cm": 140.0,
+    "length_cm": 36.0,
+    "buy_m": 0.5,
+    "layout_png": "layout_cotton_velvet_cobalt.png"
+   },
+   "cotton velvet, cobalt + contrast binding": {
+    "width_cm": 140.0,
+    "length_cm": 12.0,
+    "buy_m": 0.2,
+    "layout_png": "layout_cotton_velvet_cobalt_contrast_binding.png"
+   },
+   "linen, saffron": {
+    "width_cm": 150.0,
+    "length_cm": 136.0,
+    "buy_m": 1.5,
+    "layout_png": "layout_linen_saffron.png"
+   },
+   "cotton voile (white)": {
+    "width_cm": 140.0,
+    "length_cm": 84.0,
+    "buy_m": 1.0,
+    "layout_png": "layout_cotton_voile_white.png"
+   }
+  },
+  "152": {
+   "cotton batiste, ivory": {
+    "width_cm": 140.0,
+    "length_cm": 88.0,
+    "buy_m": 1.0,
+    "layout_png": "layout_cotton_batiste_ivory.png"
+   },
+   "cotton batiste or randa lace": {
+    "width_cm": 140.0,
+    "length_cm": 25.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_batiste_or_randa_lace.png"
+   },
+   "cotton velvet, cobalt": {
+    "width_cm": 140.0,
+    "length_cm": 76.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_cotton_velvet_cobalt.png"
+   },
+   "cotton velvet, cobalt + contrast binding": {
+    "width_cm": 140.0,
+    "length_cm": 14.0,
+    "buy_m": 0.2,
+    "layout_png": "layout_cotton_velvet_cobalt_contrast_binding.png"
+   },
+   "linen, saffron": {
+    "width_cm": 150.0,
+    "length_cm": 321.0,
+    "buy_m": 3.6,
+    "layout_png": "layout_linen_saffron.png"
+   },
+   "cotton voile (white)": {
+    "width_cm": 140.0,
+    "length_cm": 209.0,
+    "buy_m": 2.3,
+    "layout_png": "layout_cotton_voile_white.png"
+   }
+  }
+ },
+ "embroidery": [
+  "d4_gorset_spray",
+  "cutwork_flags",
+  "randa_collar_chart",
+  "wianek_d4"
+ ]
+}

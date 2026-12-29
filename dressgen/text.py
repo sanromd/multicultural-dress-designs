@@ -1,0 +1,158 @@
+"""Text blocks for the booklets: sewing procedures (Simplified Technical English),
+safety, care, references, and flagged decisions."""
+
+SEWING = {
+    "prep": [
+        "Wash and dry all cotton and linen before you cut. Linen can shrink 3-5 %.",
+        "Steam wool at a low temperature. Do not wash wool before you cut.",
+        "Print the A4 tiles at 100 %. Measure the 10 cm test square on tile A1.",
+        "Tape the tiles together. Overlap each tile 1 cm along the grey dashed line.",
+        "Make a toile (test garment) of the blouse and the gorset in cheap cotton. Fit it on the child.",
+        "Seam allowance is included: 1.0 cm in general, 1.5 cm on side seams, 0.6 cm on necklines and armholes. Hems are stated on each piece.",
+        "Do the embroidery on uncut fabric. Trace the cut line first, embroider, then cut.",
+    ],
+    "blouse": [
+        "Stay-stitch the neckline of the front and backs, 0.5 cm from the edge.",
+        "Sew the shoulder seams. Finish the seams with a French seam or overlock.",
+        "Fold the back facings to the inside on the blue fold line. Press.",
+        "Gather the sleeve cap between the green marks. Use two rows of long stitches.",
+        "Set the sleeve into the armhole. Match the single notch (front) and the double notch (back).",
+        "Sew the side seam and the sleeve seam in one pass.",
+        "Gather the sleeve hem. Sew the lace frill to the hem, then sew the band over it.",
+        "Bind the neckline with the bias strip. Do not use ties or cords at the neck.",
+        "Make the buttonholes on the right back. Sew flat buttons (no shank loops) on the left back.",
+        "Hem the blouse 1 cm, double fold.",
+    ],
+    "gorset": [
+        "Interface the two fronts with cotton or silk organza.",
+        "Embroider the fronts before you cut them (see the embroidery pages).",
+        "Sew the princess seams of the self fabric. Match the notch. Clip the curve. Press open on a towel (velvet).",
+        "Sew the shoulder and side seams of the self fabric. Repeat for the lining.",
+        "Put the lining on the self, right sides together. Sew the neckline, armholes and centre-front edges.",
+        "Turn through the shoulders. Understitch the lining where you can. Press lightly from the lining side.",
+        "Kraków version: fold the peplum tabs (square folded twice into a triangle). Bind the folded edges with the contrast. Overlap the tabs by half. Sew them to the waist edge.",
+        "Close the waist edge with a lining strip or bias.",
+        "Sew 4-5 hooks and eyes along the centre front on the inside.",
+        "Kraków version: stitch the sawtooth ribbon beside the opening. Sew the covered buttons flat. Couch the decorative cord in a zigzag between the buttons. The cord must be stitched down along its full length.",
+    ],
+    "circle_skirt": [
+        "Cut the four quarters. Mark the 45° grain line.",
+        "Stay-stitch the waist edge to stop it stretching.",
+        "Sew the side seams and the centre front seam. Leave 12 cm open at centre back for the placket.",
+        "Hang the skirt from the waist for 24 h. The bias will drop.",
+        "Put the skirt on the child or a form. Mark an even hem. Trim.",
+        "Finish the hem with a narrow rolled hem or a 1 cm bias facing.",
+        "Sew the placket. Sew the waistband (see 'Waistband').",
+    ],
+    "circle_two_band": [
+        "D1: sew each red quarter to its green quarter along the join curve before you join the quarters.",
+        "Stitch the embroidered ivory band over the join. Turn under 1 cm on both edges. Topstitch at 2 mm.",
+    ],
+    "gathered_skirt": [
+        "Check the stripe direction: the stripes run from waist to hem.",
+        "Sew the two panels together on one side. Leave 12 cm open at the top of the second seam for the placket.",
+        "Stitch the guarda pampa band before you hem: embroider it through waste canvas, or apply a woven band.",
+        "Turn up the 4 cm hem. Hand-stitch (invisible) on wool.",
+        "Gather the top with three rows of long stitches (2.2 : 1).",
+        "Sew to the waistband. Distribute the gathers evenly; keep more fullness at the back.",
+    ],
+    "gored_skirt": [
+        "Sew the six gores together. Leave 12 cm open at the top of the centre-back seam.",
+        "Embroider the floral band across the seams after you join the gores, 3 cm above the holán line.",
+        "Hem the holán strip (or use broderie anglaise with a finished edge).",
+        "Join the holán panels into a ring. Gather the top (2.5 : 1).",
+        "Sew the holán to the hem of the gored skirt. Finish the seam. Press the seam up.",
+        "Starch the holán lightly for parades (traditional Tehuana practice).",
+        "Sew the placket and the waistband.",
+    ],
+    "huipil": [
+        "Embroider the front field on uncut velvet in a large frame. Use a velvet board or a thick towel when you press.",
+        "Cut the rectangle on the fold. Cut the square neck after the embroidery.",
+        "Cut the lining the same. Put lining and velvet right sides together. Sew around the neck opening. Clip the corners. Turn.",
+        "Sew the side seams from the hem up to the arm-opening notch. Leave the arm openings open.",
+        "Finish the arm openings and the hem with the lining. Slip-stitch.",
+        "Stitch the green sawtooth ribbon along the neck and the hem.",
+    ],
+    "waistband": [
+        "Interface half of the waistband.",
+        "Sew the interfaced half to the skirt waist. Leave the 3 cm underlap at the left back.",
+        "Fold the band on the fold line. Close the ends. Slip-stitch inside.",
+        "Make one buttonhole. Sew one flat button (15 mm).",
+        "Optional growth margin: leave 1.5 cm seam allowances on the skirt side seams.",
+    ],
+    "petticoat": [
+        "Gather tier 2 (2 : 1) and sew it to tier 1.",
+        "Sew the lace to the hem of tier 2. The lace must show 2 cm below the skirt.",
+        "Fold the top 3 cm to make a casing. Insert 20 mm elastic. Close.",
+    ],
+    "wianek": [
+        "Cover a 15 mm headband with green cotton bias.",
+        "Make the fabric flowers: cut the petals from felted wool or stiffened cotton with the flower drawings in the embroidery pages. Embroider the centres.",
+        "Sew the flowers to the band, largest at the front.",
+        "Sew the ribbons to a short tab at the back. Ribbons stay 35 cm or shorter. Do not tie ribbons around the neck.",
+    ],
+    "rebozo": [
+        "Hem the long edges 0.5 cm.",
+        "Knot the fringe in groups of 6-8 threads, 6 cm long.",
+        "Tie at the back with a flat bow. Tack the knot to the waistband so it stays in place.",
+    ],
+    "applique": [
+        "Fuse the flag fabric to fusible web (check cotton compatibility).",
+        "Trace the flag template. Cut the outer shape and the cut-outs with sharp small scissors or a craft cutter.",
+        "Place the flags 6 cm above the finished hem. Leave 2-3 cm between flags. Stitch the cord line first.",
+        "Fuse the flags. Edge every flag and every cut-out with a narrow satin stitch (1.5 mm) or blanket stitch.",
+        "Sew the skirt seams first if the flags cross a seam.",
+    ],
+    "embroidery_transfer": [
+        "Print the 1 : 1 transfer drawing. Check the scale bar.",
+        "Light fabrics (lawn, linen, batiste): trace with a water-soluble pen on a light box.",
+        "Dark fabrics (velvet, black, garnet): trace onto water-soluble stabiliser. Baste it on the fabric. Stitch through. Wash it away.",
+        "Use 2 strands of mouliné for satin and long-and-short; 3 strands for stem; perlé no. 5 or 3 strands for chain stitch.",
+        "Shade the Łowicz flowers in bands: darkest at the centre, lightest at the outer petals. The colour numbers on the drawing give the band.",
+        "Cross-stitch bands: use 14-count waste canvas. Remove the canvas threads one by one after stitching.",
+    ],
+}
+
+SAFETY = [
+    "Cords and drawstrings: no functional cords or ties in the hood and neck area for children up to 7 years (EN 14682). The designs close with buttons, hooks or elastic. Decorative lacing is stitched down along its full length.",
+    "Small parts: buttons, beads, sequins and covered buttons are choking hazards for small children. Sew each through at least 4 times; prefer embroidery over beads for size 110. The poblana band is charted as cross stitch for this reason.",
+    "Ribbons on the wianek: keep free ends 35 cm or shorter (inferred safe length for a parade; check the event rules). Never tie ribbons around the neck.",
+    "Skirt length: mid-calf, about 20 cm above the floor at 110 cm. Check with the child's shoes on. Long hems are a trip hazard on parade routes and stairs.",
+    "Necklaces (korale): use a breakaway clasp or skip them. Coral-colour wooden beads are lighter than glass.",
+    "Heat: cotton velvet and wool are warm. For a summer parade, consider cotton sateen instead of velvet and wool challis instead of flannel.",
+]
+
+CARE = [
+    "Cotton and linen: hand-wash or gentle 30 °C, inside out. Dry flat. Iron on the reverse over a towel (protects embroidery).",
+    "Cotton velvet: spot-clean or hand-wash cold. Never press the pile directly; steam from the back.",
+    "Wool skirt: air between uses; spot-clean; dry-clean if needed.",
+    "Embroidery threads: DMC mouliné is colourfast at 40 °C (recalled from DMC care notes); test the red on a scrap first.",
+]
+
+REFERENCES = [
+    ("Łowicz costume, 1940/1950, State Ethnographic Museum in Warsaw (stripe colours by period; cross-stitch then flat shaded embroidery)", "https://artsandculture.google.com/asset/%C5%81owicz-region-traditional-folk-costume/ewFRahJgy682CQ"),
+    ("Łowicz fabric — handwoven wool pasiak, natural dyes, green for younger women (University of Bologna, Fashioning CUSE)", "https://site.unibo.it/fashioning-cuse/en/thread-of-identity/owicz-fabric-poland"),
+    ("Bodice from Przewóz (Kraków), purchased 1933, Ethnographic Museum in Kraków (sawtooth ribbons, covered buttons, folded tabs)", "https://artsandculture.google.com/asset/a-bodice-belonging-to-a-resident-of-the-village-of-przew%C3%B3z-unknown/RgFDzYatnXsCrw"),
+    ("The Wardrobe of a Kraków Woman — gorset pleats, coral beads, ruffled skirts, pinafore (Ethnographic Museum in Kraków)", "https://artsandculture.google.com/story/KgURf_C6RjvnoQ"),
+    ("Corset with red corals and silver sequins, Ethnographic Museum Kraków (Visit Małopolska)", "https://visitmalopolska.pl/en_GB/-/krakow-muzeum-etnograficzne-stroje-5"),
+    ("Tehuana dress — gala velvet, silk flowers, lace hólan, petticoats (Spurlock Museum flipbook)", "https://www.spurlock.illinois.edu/pdf/exhibits/tehuana-flipbook.pdf"),
+    ("Los colores del Istmo de Tehuantepec — velvet gala dress, silk/perlé/mercerised cotton, starched lace olán (Secretaría de las Culturas y Artes de Oaxaca)", "https://artsandculture.google.com/story/nAUxxsAW4El5fQ"),
+    ("China poblana — blouse beadwork and embroidery, castor skirt with sequins, rebozo; history caveats", "https://en.wikipedia.org/wiki/China_poblana"),
+    ("Pampean poncho, white with dark brown and red ornaments, 20th c., Museo de Arte Popular José Hernández, Buenos Aires", "https://artsandculture.google.com/asset/pampean-poncho-white-with-dark-brown-and-red-ornaments-unknown-artisan/rgHyMvDt7gc7-A"),
+    ("Randa — needle lace of El Cercado, Monteros (interview with A. Mizrahi; cotton mercerised thread; collars, puntillas, entredós)", "https://www.tiempoar.com.ar/ta_article/alejandra-mizrahi-la-randa-es-un-patrimonio-que-mantienen-vivo-50-mujeres/"),
+    ("Randa — Tucumán tourism board (El Cercado, Monteros, randeras)", "https://www.tucumanturismo.gob.ar/articulos/articulo/830/randa"),
+    ("Ceibo, national flower of Argentina, Decree 13.847 of 22 Dec 1942 (argentina.gob.ar)", "https://www.argentina.gob.ar/pais/ceibo"),
+    ("Children's body measurements 92-122 cm (Ottobre design)", "https://www.ottobredesign.com/wp/wp-content/uploads/fill-in_size-chart_pre-schoolers_EN.pdf"),
+    ("Girls' body measurements 128-170 cm (Ottobre design)", "https://www.ottobredesign.com/pages/girls-128-170cm"),
+]
+
+GLOBAL_FLAGS = [
+    ("Sizes", "The brief says a 4-year-old and lists 5T (110 cm), 7T and 12T. I based the fit on 110 cm (Gaia, confirmed in your second message) and graded the same blocks to 122 cm (7T) and 152 cm (12). The 12 size uses a pre-pubertal girls' chart (Ottobre), so it suits a slim 11-12-year-old and needs a fitting."),
+    ("Measurements", "Chest, waist, hip, back-waist, arm, outside leg and shoulder come from the Ottobre charts (verified). Neck, upper arm, wrist and head are inferred from chest or height. Measure Gaia before cutting; the toile step is in every booklet."),
+    ("Regional choices", "Poland: Łowicz (striped wełniak, flat shaded flowers, black gorset) and Kraków (bodice cut, sawtooth ribbons, tabs, wianek with ribbons, eyelet embroidery). Mexico: Tehuana (huipil, enagua, holán) and china poblana (two-colour skirt, bead bands, rebozo). Argentina: paisana/china (shared blouse-skirt-petticoat), guarda pampa from the Pampean poncho, randa lace of Tucumán, ceibo flower, celeste. I left out ñandutí (mainly Paraguayan) and Andean aguayo (shared with Bolivia/Peru) to keep Argentine elements clearly Argentine."),
+    ("Embroidery authenticity", "All embroidery is original drawing built on documented conventions: Łowicz shading in tonal bands, Tehuana cabbage roses in chain stitch on velvet, stepped-cross guarda pampa, bead-band geometry of the poblana blouse, filet-grid randa. No designer piece was copied. The randa chart is a filet simplification; real randa uses many needle-woven fills. I recommend commissioning the collar and cuff lace from El Cercado randeras."),
+    ("Thread numbers", "DMC numbers are recalled from the DMC range, not checked against a physical card. Confirm every colour on a DMC card before buying."),
+    ("Renders", "The renders are path-traced (Cycles) on a procedural 110 cm mannequin with olive skin and brown hair. Garments are parametric shells with modelled folds, not a cloth simulation, so drape is approximate and seams are not modelled. The mannequin face is left blank on purpose (no photorealistic child face)."),
+    ("Fibres", "All main fabrics are cotton, linen or wool. Exceptions: elastic (natural rubber core), fusible web for the appliqué (polyamide/cotton blends exist), and optional sequins. Interfacing can be cotton or silk organza."),
+    ("Machine embroidery", "DST and PES files are provided only for the counted cross-stitch bands (guarda pampa, poblana band). The satin and chain-stitch flowers are hand-embroidery drawings; a digitiser should convert them if machine work is wanted."),
+]

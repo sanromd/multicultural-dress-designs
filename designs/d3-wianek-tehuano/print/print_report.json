@@ -1,0 +1,16 @@
+{
+ "source": "D3_figurine_150mm.stl",
+ "clean": "D3_figurine_150mm.stl",
+ "bodies_before": 517,
+ "bodies_after": 1,
+ "watertight": true,
+ "winding_consistent": true,
+ "size_mm": [
+  87.0,
+  87.0,
+  149.1
+ ],
+ "volume_cm3": 67.3,
+ "faces": 323772,
+ "note": "Scale 1:7.3 of a 110 cm child. Garment shells thickened to >= 0.9 mm at print scale. Print upright, base on the build plate; supports under arms and skirt hem."
+}
