@@ -1,0 +1,13 @@
+# NOTES
+
+## Handoff
+- Goal: four multicultural festival dresses (AR+MX, AR+PL, PL+MX, AR+PL+MX) for Gaia (110 cm, 4-5 y), graded to 122 and 152 cm; seamstress booklets, vector patterns, embroidery, renders (front/side/back/top), 3D-print mesh, skills and agents.
+- Status: first draft complete; awaiting the user's second-opinion notes for a full second pass.
+- Completed work (evidence): patterns for 4 designs x 3 sizes (designs/*/patterns, 16 seam tests pass in tests/); embroidery motifs, charts, transfers, DST/PES (designs/*/embroidery); flats (designs/*/sketches); Cycles renders 6 views each (designs/*/renders); watertight single-body STL figurines (designs/*/print/print_report.json); booklets (designs/*/booklet).
+- Failed approaches: metaball mannequin was far too slim (hip 45 cm instead of 64 cm) — replaced by lofted sections + voxel remesh. AgX view transform desaturated the palette — switched to Standard. Bing image search via browser is too verbose; Google Arts & Culture museum pages work.
+- Open issues: see docs/decisions.md. Renders are not cloth-simulated; mannequin faceless; DMC numbers recalled; randa chart is a filet simplification; cutting layouts are estimates.
+- Assumptions: Ottobre body charts; derived neck/upper arm/head; mid-calf skirt; EN 14682 rules recalled.
+- Next steps: apply second-opinion notes; toile at 110 on Gaia; confirm DMC colours; decide on commissioning randa; optional cloth simulation (Blender cloth or Marvelous Designer) for drape-accurate renders; optional paid photoreal pass (Higgsfield) only after the user approves cost.
+
+## Journal
+- 2026-12-29: research (museum pages via Google Arts & Culture), pattern engine, embroidery library, four designs, renders, STL, booklets, skills, agents. Environment: Python 3.13 system for dressgen; bpy 5.0.1 on Python 3.11 venv for Blender.

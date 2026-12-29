@@ -1,0 +1,16 @@
+name: dress
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy
+  - shapely>=2
+  - cairosvg
+  - pypdf
+  - reportlab
+  - pillow
+  - trimesh
+  - scipy
+  - pytest
+  - pip
+  - pip:
+      - pyembroidery

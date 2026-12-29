@@ -1,0 +1,10 @@
+numpy
+shapely>=2.0
+cairosvg
+pypdf
+reportlab
+pyembroidery
+pillow
+trimesh
+scipy
+pytest

@@ -30,7 +30,7 @@ def guarda_pampa(repeats=6, block=2) -> Dict:
     rows = []
     for by in range(hb):
         row = ""
-        for bx in range(period * repeats + 1):
+        for bx in range(period * repeats):
             cx = (bx // period) * period + period // 2
             dx, dy = abs(bx - cx), abs(by - cy)
             d = dx + dy

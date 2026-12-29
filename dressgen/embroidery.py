@@ -477,7 +477,7 @@ def transfer_svg(m: Motif, title="", pad=6.0) -> str:
     keys = list(dict.fromkeys((e.thread, e.stitch) for e in m.elements))
     key_h = 6 + 4.2 * len(keys)
     x0 -= pad; y0 -= pad + 8; x1 += pad; y1 += pad + key_h
-    W, H = max(x1 - x0, 90), y1 - y0
+    W, H = max(x1 - x0, 150), y1 - y0
     body = [f'<rect x="{x0}" y="{y0}" width="{W}" height="{H}" fill="white"/>',
             f'<text x="{x0+3}" y="{y0+5}" font-family="DejaVu Sans" font-size="3.6" font-weight="bold">{title or m.name} — transfer at 100 %</text>']
     for e in m.elements:

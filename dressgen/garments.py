@@ -255,8 +255,8 @@ def gorset_waist(sz):
 def huipil(sz: Size, code: str, fabric="cotton velvet (garnet)") -> List[Piece]:
     """Short boxy huipil: one rectangle folded at the shoulders, square neck,
     side seams closed below the arm opening. Traditional rectangular construction."""
-    W = (sz.chest + 16.0) / 2.0                 # half girth + ease
-    Lf = sz.back_waist + 3.0                    # finished length from shoulder fold, front
+    W = (sz.chest + 10.0) / 2.0                 # half girth + ease (boxy, drop shoulder)
+    Lf = sz.back_waist + 1.0                    # finished length from shoulder fold (to the waist)
     neck_w = sz.neck / 2.0 + 3.0
     neck_df, neck_db = 6.5 + (sz.height - 110) * 0.03, 2.0
     arm_open = sz.chest / 5.0 + 6.5
