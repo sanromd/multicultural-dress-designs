@@ -55,13 +55,23 @@ To get one plate like ref_front_back_adult.jpeg, use the front prompt and replac
 
 ## Generation log
 
-### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, 3 images, full prompts)
+### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, full prompts)
 
-The images are in Damian's Higgsfield library only. This repo does not have copies yet, because the image host (d8j0ntlcm91z4.cloudfront.net) is not reachable from the build sessions. Target folder once downloaded: renders/illustrated/ (front, back, twirl).
+Images: renders/illustrated/D2_front.png and D2_back.png (1536 x 2720 px), D2_twirl.png (2048 x 2048 px). Checked by eye against the technical flats, the outfit list above and embroidery/*_colour.png (verified by viewing, 2026-12-29 16:20 UTC).
 
-Mismatches below were found by the coordinator session's visual check. I have not seen the images, so they are reported, not verified by me. A full check against the flats and the embroidery colour sheets is still to do.
+Common to all four dresses:
 
-- Twirl: not top-down. The model drew a front three-quarter spin. Fix for round 2 (inferred): open the prompt with the camera, for example "Overhead bird's-eye view, camera directly above the head looking straight down", and attach ref_twirl_top_view.jpeg as a composition reference.
-- Back: the head turns towards the viewer. Fix for round 2 (inferred): add "head and face turned fully away, only the back of the head visible, no face, no profile".
-- Skin: reads lighter than olive. Fix for round 2 (inferred): add "warm olive-tan Mediterranean-Latin skin tone, medium depth" and attach ref_child_front.png as the skin reference.
-- D2 front: black shoes instead of brown leather Mary Janes. Fix for round 2 (inferred): move the shoe colour into the outfit list as item 5.
+- Twirl: not top-down. All four show a front view of a spinning girl at a slight high angle. Fix for round 2 (inferred): open the prompt with the camera, "Overhead bird's-eye view, camera directly above the head looking straight down", and attach ref_twirl_top_view.jpeg as a composition reference.
+- Back: the head turns to a profile in every back view. Fix for round 2 (inferred): add "head and face turned fully away, only the back of the head visible, no face, no profile".
+- Skin: light with pink cheeks, lighter than olive. Fix for round 2 (inferred): add "warm olive-tan Mediterranean-Latin skin tone, medium depth" and attach ref_child_front.png as the skin reference.
+- Matches: brown eyes, brown hair, child proportions of about 4-5 years, hem near the knee, watercolour style close to the references.
+
+D2 Pampa i Łowicz:
+
+- Front matches: black velvet gorset with mirrored Łowicz sprays (red rose, violet rose, cornflowers, yellow bud), 3/4 puff sleeves with lace frills and sleeve sprays, emerald-dominant vertical stripes, guarda pampa band with red edge lines near the hem, wianek with poppy, cornflower, ceibo and rose, four ribbons in celeste, ivory, emerald and orange.
+- Front: black shoes; the spec is brown Mary Janes (the back view has brown shoes, so the two views disagree).
+- Front: the ribbons hang in front of the shoulders; the spec has them from a tab at the back.
+- Back: the gorset back carries two flower sprays; the spec has no embroidery on the back.
+- Guarda pampa: diamonds and linking bars read well, but the small stepped cross inside each diamond is missing. Orange stripes read wider than the 4 + 2 mm marigold in the sequence.
+- All views: the petticoat shows about 5-6 cm; the spec is 2 cm.
+- Fixes for round 2 (inferred): move "brown leather Mary Jane shoes" into the outfit list; "ribbons hang only down the back"; "gorset back plain black velvet, no embroidery"; "each diamond holds a small stepped cross"; "orange only as thin pinstripes".

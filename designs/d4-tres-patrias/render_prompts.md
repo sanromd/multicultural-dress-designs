@@ -55,13 +55,22 @@ To get one plate like ref_front_back_adult.jpeg, use the front prompt and replac
 
 ## Generation log
 
-### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, 3 images, full prompts)
+### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, full prompts)
 
-The images are in Damian's Higgsfield library only. This repo does not have copies yet, because the image host (d8j0ntlcm91z4.cloudfront.net) is not reachable from the build sessions. Target folder once downloaded: renders/illustrated/ (front, back, twirl).
+Images: renders/illustrated/D4_front.png and D4_back.png (1536 x 2720 px), D4_twirl.png (2048 x 2048 px). Checked by eye against the technical flats, the outfit list above and embroidery/*_colour.png (verified by viewing, 2026-12-29 16:20 UTC).
 
-Mismatches below were found by the coordinator session's visual check. I have not seen the images, so they are reported, not verified by me. A full check against the flats and the embroidery colour sheets is still to do.
+Common to all four dresses:
 
-- Twirl: not top-down. The model drew a front three-quarter spin. Fix for round 2 (inferred): open the prompt with the camera, for example "Overhead bird's-eye view, camera directly above the head looking straight down", and attach ref_twirl_top_view.jpeg as a composition reference.
-- Back: the head turns towards the viewer. Fix for round 2 (inferred): add "head and face turned fully away, only the back of the head visible, no face, no profile".
-- Skin: reads lighter than olive. Fix for round 2 (inferred): add "warm olive-tan Mediterranean-Latin skin tone, medium depth" and attach ref_child_front.png as the skin reference.
-- D4 back: the decorative front lacing (sawtooth ribbon, buttons, rosa cord) appears on the back. Fix for round 2 (inferred): add "the back of the gorset is plain cobalt velvet with two princess seams only, no buttons, no cord, no ribbon".
+- Twirl: not top-down. All four show a front view of a spinning girl at a slight high angle. Fix for round 2 (inferred): open the prompt with the camera, "Overhead bird's-eye view, camera directly above the head looking straight down", and attach ref_twirl_top_view.jpeg as a composition reference.
+- Back: the head turns to a profile in every back view. Fix for round 2 (inferred): add "head and face turned fully away, only the back of the head visible, no face, no profile".
+- Skin: light with pink cheeks, lighter than olive. Fix for round 2 (inferred): add "warm olive-tan Mediterranean-Latin skin tone, medium depth" and attach ref_child_front.png as the skin reference.
+- Matches: brown eyes, brown hair, child proportions of about 4-5 years, hem near the knee, watercolour style close to the references.
+
+D4 Tres Patrias:
+
+- Front matches closely: cobalt velvet gorset with teal sawtooth ribbon, covered buttons and rosa zigzag cord at centre front, mirrored three-nation sprays (ceibo, marigold, cornflower, dahlia, poppy), tab peplum bound in rosa, randa-style lace collar, puff sleeves, saffron skirt, papel picado flags in emerald, rosa, cobalt and orange on a brown cord, wianek with all five flowers and flag-colour ribbons.
+- Back: shows the front opening (sawtooth ribbon, buttons, cord) and the flower sprays; the spec is a plain back with princess seams only.
+- Flags: placed near mid-skirt in front and back views; the spec puts them 6 cm above the hem. They also look larger than 6 x 7 cm.
+- Front: ribbons reach about the waist, which is probably longer than 35 cm at size 110 (inferred from proportions).
+- All views: the skirt reads as gathered, not a circle skirt; the petticoat shows about 5 cm, not 2 cm.
+- Fixes for round 2 (inferred): "the back of the gorset is plain cobalt velvet with two princess seams only, no buttons, no cord, no ribbon, no embroidery"; "flags hang in one row just above the hem, small, 12 or more around the skirt"; "ribbons end at the shoulder blades".

@@ -55,13 +55,23 @@ To get one plate like ref_front_back_adult.jpeg, use the front prompt and replac
 
 ## Generation log
 
-### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, 3 images, full prompts)
+### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, full prompts)
 
-The images are in Damian's Higgsfield library only. This repo does not have copies yet, because the image host (d8j0ntlcm91z4.cloudfront.net) is not reachable from the build sessions. Target folder once downloaded: renders/illustrated/ (front, back, twirl).
+Images: renders/illustrated/D1_front.png and D1_back.png (1536 x 2720 px), D1_twirl.png (2048 x 2048 px). Checked by eye against the technical flats, the outfit list above and embroidery/*_colour.png (verified by viewing, 2026-12-29 16:20 UTC).
 
-Mismatches below were found by the coordinator session's visual check. I have not seen the images, so they are reported, not verified by me. A full check against the flats and the embroidery colour sheets is still to do.
+Common to all four dresses:
 
-- Twirl: not top-down. The model drew a front three-quarter spin. Fix for round 2 (inferred): open the prompt with the camera, for example "Overhead bird's-eye view, camera directly above the head looking straight down", and attach ref_twirl_top_view.jpeg as a composition reference.
-- Back: the head turns towards the viewer. Fix for round 2 (inferred): add "head and face turned fully away, only the back of the head visible, no face, no profile".
-- Skin: reads lighter than olive. Fix for round 2 (inferred): add "warm olive-tan Mediterranean-Latin skin tone, medium depth" and attach ref_child_front.png as the skin reference.
-- D1 back: the poblana bead band appears on the back yoke. The spec puts it on the front neckline and the sleeve bands only. Fix for round 2 (inferred): state "no embroidery on the blouse back" in the outfit list, not only in the view sentence.
+- Twirl: not top-down. All four show a front view of a spinning girl at a slight high angle. Fix for round 2 (inferred): open the prompt with the camera, "Overhead bird's-eye view, camera directly above the head looking straight down", and attach ref_twirl_top_view.jpeg as a composition reference.
+- Back: the head turns to a profile in every back view. Fix for round 2 (inferred): add "head and face turned fully away, only the back of the head visible, no face, no profile".
+- Skin: light with pink cheeks, lighter than olive. Fix for round 2 (inferred): add "warm olive-tan Mediterranean-Latin skin tone, medium depth" and attach ref_child_front.png as the skin reference.
+- Matches: brown eyes, brown hair, child proportions of about 4-5 years, hem near the knee, watercolour style close to the references.
+
+D1 Dos Chinas:
+
+- Front matches: red over green skirt with the ivory flower band at the join (dahlias, marigolds, ceibo), bead band on the sleeve bands with lace below, ribbon bow with ceibo and dahlia, brown Mary Janes.
+- Front neckline: has a keyhole slit with a button; the spec is a plain round neck with back buttons. The bead band runs straight across the yoke, not around the neckline.
+- Front and twirl: the rebozo knot sits at the side front with the fringed end hanging at the hip; the spec ties it at centre back.
+- Twirl: the neckline turns square with a square bead-band frame; the spec is round.
+- Back: a bead band runs across the back yoke; the spec has no embroidery on the blouse back. Back buttons and the centre-back rebozo knot match.
+- All views: the petticoat shows about 8-10 cm below the skirt; the spec is 2 cm. The skirt reads as gathered, not as a circle skirt (no bias drape at the hem).
+- Fixes for round 2 (inferred): "round neckline with no slit"; "no embroidery on the blouse back" inside the outfit list; "rebozo knot at centre back, nothing tied at the front"; "petticoat lace shows only a thin 2 cm edge"; "circle skirt, smooth at the waist, flaring in soft bias folds".
