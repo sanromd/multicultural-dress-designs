@@ -1,23 +1,27 @@
+# The engine lives in the atelier submodule; outputs go to ./designs/<slug>/.
+# First time: git submodule update --init
 PY ?= python
 BPY ?= python3.11
 DESIGNS ?= D1 D2 D3 D4
+ENGINE := atelier
+RUN := DRESSGEN_PROJECT=$(CURDIR) PYTHONPATH=$(CURDIR)/$(ENGINE)
 
-all: patterns textures sketches renders print booklets webapp test
+all: patterns textures sketches prompts renders print booklets test
 
 patterns:
-	$(PY) -m dressgen.build $(DESIGNS)
+	$(RUN) $(PY) -m dressgen.build $(DESIGNS)
 textures:
-	$(PY) -m dressgen.textures $(DESIGNS)
+	$(RUN) $(PY) -m dressgen.textures $(DESIGNS)
 sketches:
-	$(PY) -m dressgen.flats $(DESIGNS)
+	$(RUN) $(PY) -m dressgen.flats $(DESIGNS)
+prompts:
+	$(RUN) $(PY) -m dressgen.prompts
 renders:
-	for d in $(DESIGNS); do RES_PCT=80 $(BPY) blender/scene.py $$d --samples 48; done
+	for d in $(DESIGNS); do $(RUN) RES_PCT=80 $(BPY) $(ENGINE)/blender/scene.py $$d --samples 48; done
 print:
-	$(PY) -m dressgen.printclean $(DESIGNS)
+	$(RUN) $(PY) -m dressgen.printclean $(DESIGNS)
 booklets:
-	$(PY) -m dressgen.booklet $(DESIGNS)
-webapp:
-	$(PY) -m dressgen.web
+	$(RUN) $(PY) -m dressgen.booklet $(DESIGNS)
 test:
-	$(PY) -m pytest -q tests
-.PHONY: all patterns textures sketches renders print booklets webapp test
+	cd $(ENGINE) && $(PY) -m pytest -q tests
+.PHONY: all patterns textures sketches prompts renders print booklets test

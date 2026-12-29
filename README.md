@@ -18,26 +18,25 @@ Four festival dresses for a girl (base size 110 cm, graded to 122 and 152 cm) th
 - `render_prompts.md` — image prompts per view, a short version for tools with length limits, and the generation log with mismatches.
 - `print/` — watertight STL figurine (150 mm tall) and `print_report.json`.
 
+## Engine (atelier submodule)
+The pattern engine, web app, Blender scene, tests, skills and agents come from [folk-dress-atelier](https://github.com/sanromd/folk-dress-atelier), included here as the git submodule `atelier/`. This repository keeps the four designs' outputs, decisions, research and reviews. After cloning, run `git submodule update --init`.
+
 ## Rebuild
 ```bash
+git submodule update --init
 micromamba create -n dress -c conda-forge python=3.12 -y && micromamba activate dress
-pip install -r requirements.txt
-python -m dressgen.build            # patterns + embroidery for all designs
-python -m dressgen.textures         # render textures
-python -m dressgen.flats            # technical flats (second pass)
-python -m dressgen.prompts          # illustration prompts (render_prompts.md)
+pip install -r requirements.txt     # = atelier/requirements.txt
+make patterns textures sketches prompts booklets   # outputs to ./designs/<slug>/
+make test                           # atelier tests
 # renders and print mesh (bpy needs Python 3.11):
 micromamba create -n dressrender -c conda-forge python=3.11 -y && micromamba activate dressrender
 pip install bpy==5.0.1 numpy pillow scipy trimesh
-python blender/scene.py D1          # Blender views to renders/blender/ + STL; RES_PCT=40 for quick tests
-python -m dressgen.printclean       # remove debris/voids from the STL
-python -m dressgen.booklet          # booklets
-python -m pytest -q tests           # seam-matching tests
+make renders print                  # Blender views to renders/blender/ + STL; RES_PCT=40 for quick tests
 ```
-Or `make all`.
+Or `make all`. Without make, prefix each command with `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier`, for example `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier python -m dressgen.build D2`.
 
 ## Skills and agents
-`.claude/skills/` (new-dress-design, pattern-drafting, folk-embroidery-charting, dress-rendering, seamstress-booklet, seamstress-consultant) and `.claude/agents/` (costume-researcher, pattern-drafter, embroidery-designer, render-artist, design-critic) let Claude Code repeat this pipeline for new dresses.
+`.claude/skills` and `.claude/agents` link to the atelier's copies (new-dress-design, pattern-drafting, folk-embroidery-charting, dress-rendering, seamstress-booklet, seamstress-consultant; costume-researcher, pattern-drafter, embroidery-designer, render-artist, design-critic), so Claude Code loads them here. Change them in the atelier repository.
 
 ## Status
 First draft. Open questions and judgement calls: `docs/decisions.md`. Sources: `docs/research/references.md`. Handoff state: `NOTES.md`.
@@ -46,6 +45,6 @@ First draft. Open questions and judgement calls: `docs/decisions.md`. Sources: `
 The review of every pattern piece, construction step and embroidery design is in `docs/review/second_pass_review.md`, with each finding labelled verified, recalled or inferred and its fix.
 
 ## Own measurements, web app and projector (29 Dec 2026)
-- `python -m dressgen.custom D3 --height 116 --chest 62 ... --out out/name` writes the pattern, A4 tiles, A0 file, size-specific transfers and a README with checks and fabric for one child's measurements.
-- `webapp/` is a static web app: chart sizes or own measurements, checks, downloads at 1:1, and a projector mode with four-corner calibration. See `webapp/README.md`.
+- `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier python -m dressgen.custom D3 --height 116 --chest 62 ... --out out/name` writes the pattern, A4 tiles, A0 file, size-specific transfers and a README with checks and fabric for one child's measurements.
+- The web app is in `atelier/webapp/`: chart sizes or own measurements, checks, downloads at 1:1, and a projector mode with four-corner calibration. Serve this repository root (`python -m http.server 8000`) and open `http://localhost:8000/atelier/webapp/?designs=../../designs/`. See `atelier/webapp/README.md`.
 - The seamstress review (missing pieces, markings, adaptability) is in `docs/review/seamstress_review.md`.

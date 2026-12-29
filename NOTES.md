@@ -2,7 +2,8 @@
 
 ## Handoff
 - Goal: four multicultural festival dresses (AR+MX, AR+PL, PL+MX, AR+PL+MX) for Gaia (110 cm, 4-5 y), graded to 122 and 152 cm and to any measurements; seamstress booklets, vector patterns, embroidery, illustrations, web app with projector mode.
-- Status: seamstress pass on branch claude/project-thread-xyziel (PR into main). Waits for the user's review.
+- Status: engine, web app, tests, skills and agents moved to the atelier submodule (atelier/, github.com/sanromd/folk-dress-atelier). PR into main waits for the user's review.
+- Engine location: atelier/ submodule; run commands with DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier or make. .claude/skills and .claude/agents link into atelier/.claude/.
 - Completed work (evidence): seamstress review docs/review/seamstress_review.md; plackets, interfacing, notches, lengthen lines and per-piece allowances (25 tests pass); custom sizes (dressgen/sizes.py custom_size, dressgen/custom.py); fit and safety checks (dressgen/checks.py); web app and projector (webapp/, tested in headless Chrome); size-specific transfers; round-4 illustrations.
 - Failed approaches: none new. Pyodide CDN is blocked in this environment, so the own-measurement path was tested in CPython and in Pyodide without shapely only.
 - Open issues: browser run with shapely untested here; projector accuracy untested on hardware; DMC numbers recalled; head, neck, upper arm and wrist estimated unless measured; D4 back illustration is round 3.
@@ -21,3 +22,4 @@
 - 2026-12-29 18:35: Coordinator made round-3 illustrations on nano_banana_3 (user approved), with the round-2 front as reference and the top-down twirl reference for the twirl. Copied into designs/<dress>/renders/ (checksums match), booklets rebuilt, mismatches logged. Fixed: overhead twirls, back views face away, D1 rebozo and back yoke, D2 and D4 plain gorset backs. No regeneration.
 - 2026-12-29 21:40: Seamstress pass. Added plackets, interfacing pieces, notches, lengthen lines, allowances on labels, lining in yardage, size-specific transfers. Custom measurements (custom_size, checks, dressgen.custom CLI). Web app with Pyodide engine and projector mode (homography calibration, sections). Round-4 illustrations (D2/D3/D4 twirls, D3 front/back, D4 front); booklets say illustrations are indicative.
 - 2026-12-29 21:20: Added the user's seamstress-consultant skill (.claude/skills/seamstress-consultant/SKILL.md, copied unchanged) and listed it in README.md. Replaced at 21:20 by the reviewed version built around five tasks: feasibility, problems, solutions, improvements, readiness.
+- 2026-12-29 21:45: Replaced the in-repo dressgen, blender, webapp, tests, skills and agents with the folk-dress-atelier submodule (atelier/). Makefile and README run the engine with DRESSGEN_PROJECT so outputs stay in ./designs/. Skills and agents are symlinks into atelier/.claude/.
