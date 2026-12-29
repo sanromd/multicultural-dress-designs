@@ -17,22 +17,44 @@ def _leaf_pair(m, base, ang, L, W, dark="green_dk", light="green_md"):
 
 
 # ------------------------------------------------------------------ D1 skirt garland
-def d1_skirt_band(length=360.0) -> Motif:
-    """Ivory linen band (50 mm) with ceibo, dahlia and cempasúchil on a running stem."""
+def d1_skirt_band(length=360.0, period=120.0) -> Motif:
+    """Ivory linen band (50 mm) with ceibo, dahlia and cempasúchil on a running stem.
+    `period` sets the repeat; flower sizes stay fixed, only their spacing changes."""
     m = Motif("D1 skirt band — ceibo, dahlia, cempasúchil",
               source="Ceibo (AR national flower), dahlia (MX national flower), cempasúchil (MX)")
-    period = 120.0
-    n = int(length // period)
-    stem = [(x, 3.5 * math.sin(2 * math.pi * x / period)) for x in np.linspace(0, n * period, 200)]
+    n = max(1, int(round(length / period)))
+    f = period / 120.0
+    stem = [(x, 3.5 * math.sin(2 * math.pi * x / period)) for x in np.linspace(0, n * period, 60 * n)]
     m.add(El("line", stem, "green_dk", "stem", width=1.0))
     for i in range(n):
         x0 = i * period
-        m.merge(E.dahlia((x0 + 20, -2), 11.5, cols=("rosa_mx", "rosa_lt", "pink_lt")))
-        m.merge(E.ceibo_spray((x0 + 36, 6), -12, 0.62, n=2))
-        m.merge(E.cempasuchil((x0 + 92, 1), 9.5))
-        _leaf_pair(m, (x0 + 78, 3.5 * math.sin(2 * math.pi * (x0 + 78) / period)), -140, 13, 4.2)
-        _leaf_pair(m, (x0 + 106, 3.5 * math.sin(2 * math.pi * (x0 + 106) / period)), 40, 13, 4.2)
+        m.merge(E.dahlia((x0 + 20 * f, -2), 11.5, cols=("rosa_mx", "rosa_lt", "pink_lt")))
+        m.merge(E.ceibo_spray((x0 + 36 * f, 6), -12, 0.62, n=2))
+        m.merge(E.cempasuchil((x0 + 92 * f, 1), 9.5))
+        _leaf_pair(m, (x0 + 78 * f, 3.5 * math.sin(2 * math.pi * (x0 + 78 * f) / period)), -140, 13, 4.2)
+        _leaf_pair(m, (x0 + 106 * f, 3.5 * math.sin(2 * math.pi * (x0 + 106 * f) / period)), 40, 13, 4.2)
     return m
+
+
+def warp_to_arc(m: Motif, r_mid_mm: float, start_deg=0.0) -> Motif:
+    """Bend a straight band motif (x along, y across, y down = towards the hem) onto a
+    circle of radius r_mid_mm, so it lies on a curved circle-skirt band. Returns a new
+    motif in mm with the circle centre at (0, 0) (= waist centre of the skirt)."""
+    out = Motif(m.name + " (curved)", source=m.source)
+    a0 = math.radians(start_deg)
+    for e in m.elements:
+        pts = []
+        for x, y in e.pts:
+            a = a0 + x / r_mid_mm
+            r = r_mid_mm + y
+            pts.append((r * math.cos(a), r * math.sin(a)))
+        # x maps to the tangent and y to the radius (a reflection), so a stitch angle t
+        # becomes (a + 90° - t) at the element's own position a
+        xc = sum(p[0] for p in e.pts) / len(e.pts)
+        ac = math.degrees(a0 + xc / r_mid_mm)
+        ang = None if e.angle is None else ac + 90.0 - e.angle
+        out.elements.append(El(e.kind, pts, e.thread, e.stitch, ang, e.width, e.region))
+    return out
 
 
 # ------------------------------------------------------------------ D2 Łowicz sprays
@@ -139,18 +161,20 @@ def d3_holan_edge(length=240.0) -> Motif:
 # ------------------------------------------------------------------ D4 three nations
 def d4_gorset_spray() -> Motif:
     """Three-nation spray for each gorset front: poppy + cornflower (PL), dahlia +
-    cempasúchil (MX), ceibo (AR); about 55 x 115 mm."""
+    cempasúchil (MX), ceibo (AR). Narrow vine, about 32 x 112 mm: the front panel at
+    size 110 has about 4.5 cm between the trim at CF and the princess seam (draft 1
+    spray was 44 mm wide and did not fit)."""
     m = Motif("D4 gorset spray — poppy, cornflower, dahlia, cempasúchil, ceibo",
               source="National and folk flowers of Poland, Mexico and Argentina")
-    m.add(El("line", E.bez((0, 58), (5, 25), (-5, -5), (1, -52), 30), "green", "stem", width=1.0))
-    m.merge(E.dahlia((0, 10), 12.5, cols=("rosa_mx", "rosa_lt", "pink_lt")))
-    m.merge(E.poppy((-3, 40), 10))
-    m.merge(E.cempasuchil((4, -18), 8.5))
-    m.merge(E.ceibo_flower((1, -32), -78, 0.78))
-    m.merge(E.cornflower((-13, -2), 6.5))
-    m.merge(E.cornflower((14, 26), 6.5))
-    for (b, a) in (((1, 24), 25), ((-1, 26), 155), ((1, -4), 30), ((0, 52), 60), ((0, 54), 120)):
-        _leaf_pair(m, b, a, 14, 4.2, "green_dk", "green_md")
+    m.add(El("line", E.bez((0, 56), (2.5, 25), (-2.5, -5), (0.5, -50), 30), "green", "stem", width=1.0))
+    m.merge(E.ceibo_flower((0.5, -36), -84, 0.62))
+    m.merge(E.cempasuchil((1.5, -19), 7.0))
+    m.merge(E.cornflower((-8.5, -7), 5.0))
+    m.merge(E.dahlia((0, 7), 9.5, cols=("rosa_mx", "rosa_lt", "pink_lt")))
+    m.merge(E.cornflower((8.5, 22), 5.0))
+    m.merge(E.poppy((-1, 36), 8.0))
+    for (bb, ang, L) in (((0.5, -27), 35, 9), ((0, -27), 145, 9), ((1, 21), 150, 10), ((0, 48), 55, 10), ((0, 50), 125, 10)):
+        _leaf_pair(m, bb, ang, L, 3.2, "green_dk", "green_md")
     return m
 
 

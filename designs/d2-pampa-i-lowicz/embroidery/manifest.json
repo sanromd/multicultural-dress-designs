@@ -4,6 +4,7 @@
   "kind": "motif",
   "name": "D2 sleeve spray — Łowicz rose, ceibo, cornflower",
   "source": "Łowicz late-period flat shaded floral embroidery; ceibo added for Argentina",
+  "fabric": "ivory_linen",
   "size_mm": [
    48,
    97
@@ -124,6 +125,7 @@
   "kind": "motif",
   "name": "D2 gorset spray — Łowicz roses, ceibo, cornflowers",
   "source": "Łowicz embroidered black gorset (flat shaded satin), with ceibo",
+  "fabric": "black_velvet",
   "size_mm": [
    43,
    135
@@ -269,6 +271,7 @@
   "name": "Guarda pampa band",
   "source": "Pampean poncho, Museo de Arte Popular José Hernández (Buenos Aires), 20th c.",
   "note": "Repeat length 20 stitches. On 14-count Aida / waste canvas: 3.6 cm per repeat, band 4.7 cm high.",
+  "fabric": "wool_brown",
   "size_stitches": [
    120,
    28
@@ -299,6 +302,7 @@
   "kind": "motif",
   "name": "Wianek flower set (embroidered felt-wool or fabric flowers)",
   "source": "",
+  "fabric": "ivory_linen",
   "size_mm": [
    129,
    37

@@ -44,3 +44,4 @@ First-draft judgement calls. Each item: what I decided, why, and how to change i
 - Skirt length = 0.68 x outside leg (45 cm at 110), mid-calf, ~20 cm floor clearance. Inferred as a safe parade length.
 - Movement: D1 and D4 full circle skirts (D4 = best twirl), D2 gathered 2.2:1 wool, D3 gored skirt with 2.5:1 holán; ribbons and sash add motion.
 - Blouse ease +10 cm chest, gorset +5 cm chest / +2.5 cm waist, huipil +10 cm (boxy). Make a toile.
+- **Second pass (29 Dec 2026).** D1 bead band runs straight across the front yoke (a counted band cannot follow a round neck). D1 band over the skirt join is cut on the curve. D4 three-nation spray sits on the side-front panels (no room beside the Kraków trim at 110). D3 huipil carries the field front and back. Circle-skirt quarters are cut with the grain along CF/CB. Details and evidence in docs/review/second_pass_review.md.

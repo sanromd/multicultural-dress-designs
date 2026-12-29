@@ -3,10 +3,10 @@
   "110": {
    "sheet_cm": [
     122.0,
-    129.4
+    128.0
    ],
    "a4_tiles": [
-    6,
+    5,
     7
    ],
    "pieces": [
@@ -15,7 +15,7 @@
      "name": "Huipil (front + back in one, fold at shoulders)",
      "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
      "fabric": "cotton velvet, garnet",
-     "note": "finished width 35.0 cm, length 27.5 cm front and back",
+     "note": "finished width 35.0 cm, length 27.5 cm front and back; neck 18.0 x 11.0 cm (opening 58 cm)",
      "bbox_cm": [
       0.0,
       -30.0,
@@ -72,7 +72,7 @@
       0.0,
       -0.0,
       57.4,
-      22.9
+      21.5
      ]
     },
     {
@@ -85,7 +85,7 @@
       0.0,
       -0.0,
       56.4,
-      23.5
+      23.4
      ]
     }
    ]
@@ -93,7 +93,7 @@
   "122": {
    "sheet_cm": [
     126.0,
-    139.4
+    138.0
    ],
    "a4_tiles": [
     6,
@@ -105,7 +105,7 @@
      "name": "Huipil (front + back in one, fold at shoulders)",
      "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
      "fabric": "cotton velvet, garnet",
-     "note": "finished width 37.0 cm, length 30.5 cm front and back",
+     "note": "finished width 37.0 cm, length 30.5 cm front and back; neck 18.8 x 11.4 cm (opening 60 cm)",
      "bbox_cm": [
       0.0,
       -33.0,
@@ -162,7 +162,7 @@
       0.0,
       -0.0,
       60.6,
-      25.3
+      23.9
      ]
     },
     {
@@ -175,7 +175,7 @@
       0.0,
       -0.0,
       59.6,
-      26.5
+      26.4
      ]
     }
    ]
@@ -183,7 +183,7 @@
   "152": {
    "sheet_cm": [
     142.0,
-    164.4
+    163.0
    ],
    "a4_tiles": [
     7,
@@ -195,7 +195,7 @@
      "name": "Huipil (front + back in one, fold at shoulders)",
      "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
      "fabric": "cotton velvet, garnet",
-     "note": "finished width 43.0 cm, length 38.0 cm front and back",
+     "note": "finished width 43.0 cm, length 38.0 cm front and back; neck 21.0 x 12.3 cm (opening 66 cm)",
      "bbox_cm": [
       0.0,
       -40.5,
@@ -252,7 +252,7 @@
       0.0,
       -0.0,
       71.8,
-      31.3
+      29.9
      ]
     },
     {
@@ -265,7 +265,7 @@
       0.0,
       -0.0,
       70.8,
-      33.8
+      33.7
      ]
     }
    ]
@@ -275,39 +275,39 @@
   "110": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
-    "length_cm": 106.0,
-    "buy_m": 1.2,
+    "length_cm": 163.0,
+    "buy_m": 1.8,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton batiste, white": {
     "width_cm": 140.0,
-    "length_cm": 46.0,
-    "buy_m": 0.6,
+    "length_cm": 129.0,
+    "buy_m": 1.5,
     "layout_png": "layout_cotton_batiste_white.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 73.0,
-    "buy_m": 0.9,
+    "length_cm": 71.0,
+    "buy_m": 0.8,
     "layout_png": "layout_cotton_voile_white.png"
    }
   },
   "122": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
-    "length_cm": 116.0,
-    "buy_m": 1.3,
+    "length_cm": 177.0,
+    "buy_m": 2.0,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton batiste, white": {
     "width_cm": 140.0,
-    "length_cm": 51.0,
-    "buy_m": 0.6,
+    "length_cm": 133.0,
+    "buy_m": 1.5,
     "layout_png": "layout_cotton_batiste_white.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 81.0,
+    "length_cm": 80.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_voile_white.png"
    }
@@ -315,19 +315,19 @@
   "152": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
-    "length_cm": 140.0,
-    "buy_m": 1.6,
+    "length_cm": 210.0,
+    "buy_m": 2.4,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton batiste, white": {
     "width_cm": 140.0,
-    "length_cm": 63.0,
-    "buy_m": 0.7,
+    "length_cm": 149.0,
+    "buy_m": 1.7,
     "layout_png": "layout_cotton_batiste_white.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 204.0,
+    "length_cm": 201.0,
     "buy_m": 2.3,
     "layout_png": "layout_cotton_voile_white.png"
    }

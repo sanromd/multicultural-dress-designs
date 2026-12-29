@@ -471,12 +471,12 @@ def preview_svg(m: Motif, background="#f2ead8", fabric_texture=True, scale=1.0, 
             f'viewBox="{x0:.2f} {y0:.2f} {W:.2f} {H:.2f}"><defs>{"".join(defs)}</defs>{"".join(body)}</svg>')
 
 
-def transfer_svg(m: Motif, title="", pad=6.0) -> str:
+def transfer_svg(m: Motif, title="", pad=6.0, key_top=False) -> str:
     """1:1 transfer drawing: outlines only with colour/stitch numbers and a key."""
     x0, y0, x1, y1 = m.bounds()
     keys = list(dict.fromkeys((e.thread, e.stitch) for e in m.elements))
     key_h = 6 + 4.2 * len(keys)
-    x0 -= pad; y0 -= pad + 8; x1 += pad; y1 += pad + key_h
+    x0 -= pad; y0 -= pad + 8; x1 += pad; y1 += pad + (0 if key_top else key_h)
     W, H = max(x1 - x0, 150), y1 - y0
     body = [f'<rect x="{x0}" y="{y0}" width="{W}" height="{H}" fill="white"/>',
             f'<text x="{x0+3}" y="{y0+5}" font-family="DejaVu Sans" font-size="3.6" font-weight="bold">{title or m.name} — transfer at 100 %</text>']
@@ -488,13 +488,20 @@ def transfer_svg(m: Motif, title="", pad=6.0) -> str:
             area = 0.5 * abs(np.dot(a[:, 0], np.roll(a[:, 1], 1)) - np.dot(a[:, 1], np.roll(a[:, 0], 1)))
             if area > 8:
                 body.append(f'<text x="{c[0]:.1f}" y="{c[1]+0.8:.1f}" font-family="DejaVu Sans" font-size="1.8" fill="#a51d2d" text-anchor="middle">{k}</text>')
+            if e.angle is not None and area > 20 and e.stitch in ("satin", "longshort"):
+                # stitch-direction guide (blue dotted), as embroidery transfers mark it
+                L = 0.35 * math.sqrt(area)
+                dx, dy = math.cos(math.radians(e.angle)) * L, math.sin(math.radians(e.angle)) * L
+                body.append(f'<path d="M{c[0]-dx:.2f},{c[1]-dy:.2f} L{c[0]+dx:.2f},{c[1]+dy:.2f}" stroke="#1d4e89" stroke-width="0.2" stroke-dasharray="0.4,0.5" fill="none"/>')
         elif e.kind == "line":
             body.append(f'<path d="{_d(e.pts, False)}" fill="none" stroke="#222" stroke-width="0.25" stroke-dasharray="1,0.6"/>')
         else:
             for x, y in e.pts:
                 body.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="0.6" fill="none" stroke="#222" stroke-width="0.2"/>')
-    ky = y1 - key_h + 4
-    body.append(f'<text x="{x0+3}" y="{ky}" font-family="DejaVu Sans" font-size="3" font-weight="bold">Key: number = thread + stitch (DMC numbers recalled — confirm on a DMC card)</text>')
+    ky = (y0 + 14) if key_top else (y1 - key_h + 4)
+    body.append(f'<text x="{x0+3}" y="{ky}" font-family="DejaVu Sans" font-size="3" font-weight="bold">Key: number = thread + stitch (DMC numbers recalled — confirm on a DMC card). Blue dotted line = satin direction; round flower bands: stitch towards the flower centre.</text>')
+    body.append(f'<path d="M{x1-pad-10:.1f},{y0+5} l10,0 M{x1-pad-10:.1f},{y0+4} l0,2 M{x1-pad:.1f},{y0+4} l0,2" stroke="#111" stroke-width="0.3"/>'
+                f'<text x="{x1-pad-5:.1f}" y="{y0+3.4}" font-family="DejaVu Sans" font-size="2.4" text-anchor="middle">10 mm</text>')
     for i, (th, st) in enumerate(keys):
         y = ky + 4.2 * (i + 1)
         body.append(f'<rect x="{x0+3}" y="{y-2.8}" width="6" height="3.2" fill="{T(th)}" stroke="#333" stroke-width="0.15"/>'

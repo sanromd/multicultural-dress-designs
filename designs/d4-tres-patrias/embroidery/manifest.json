@@ -4,9 +4,10 @@
   "kind": "motif",
   "name": "D4 gorset spray — poppy, cornflower, dahlia, cempasúchil, ceibo",
   "source": "National and folk flowers of Poland, Mexico and Argentina",
+  "fabric": "cobalt_velvet",
   "size_mm": [
-   44,
-   122
+   31,
+   114
   ],
   "threads": [
    [
@@ -16,34 +17,16 @@
     "stem stitch"
    ],
    [
-    "917",
-    "rosa_mx",
-    "#c8186f",
-    "satin stitch"
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "stem stitch"
    ],
    [
-    "3607",
-    "rosa_lt",
-    "#e05a9c",
+    "815",
+    "garnet",
+    "#6e0f1a",
     "satin stitch"
-   ],
-   [
-    "3706",
-    "pink_lt",
-    "#f5a8ae",
-    "satin stitch"
-   ],
-   [
-    "972",
-    "yellow",
-    "#f7b733",
-    "satin stitch"
-   ],
-   [
-    "900",
-    "orange_dk",
-    "#c4471b",
-    "French knot"
    ],
    [
     "321",
@@ -58,28 +41,22 @@
     "long-and-short"
    ],
    [
-    "310",
-    "black",
-    "#141414",
+    "304",
+    "red_dk",
+    "#8f1420",
     "satin stitch"
    ],
    [
-    "310",
-    "black",
-    "#141414",
+    "744",
+    "yellow_lt",
+    "#fbd66b",
     "stem stitch"
    ],
    [
-    "310",
-    "black",
-    "#141414",
+    "972",
+    "yellow",
+    "#f7b733",
     "French knot"
-   ],
-   [
-    "580",
-    "olive",
-    "#6b7a2a",
-    "satin stitch"
    ],
    [
     "900",
@@ -112,36 +89,6 @@
     "long-and-short"
    ],
    [
-    "890",
-    "green_dk",
-    "#1f4d2b",
-    "stem stitch"
-   ],
-   [
-    "815",
-    "garnet",
-    "#6e0f1a",
-    "satin stitch"
-   ],
-   [
-    "304",
-    "red_dk",
-    "#8f1420",
-    "satin stitch"
-   ],
-   [
-    "744",
-    "yellow_lt",
-    "#fbd66b",
-    "stem stitch"
-   ],
-   [
-    "972",
-    "yellow",
-    "#f7b733",
-    "French knot"
-   ],
-   [
     "797",
     "blue",
     "#2f4fa3",
@@ -164,6 +111,60 @@
     "blue_dk",
     "#1d2f6f",
     "French knot"
+   ],
+   [
+    "917",
+    "rosa_mx",
+    "#c8186f",
+    "satin stitch"
+   ],
+   [
+    "3607",
+    "rosa_lt",
+    "#e05a9c",
+    "satin stitch"
+   ],
+   [
+    "3706",
+    "pink_lt",
+    "#f5a8ae",
+    "satin stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "satin stitch"
+   ],
+   [
+    "900",
+    "orange_dk",
+    "#c4471b",
+    "French knot"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "satin stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "stem stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "French knot"
+   ],
+   [
+    "580",
+    "olive",
+    "#6b7a2a",
+    "satin stitch"
    ],
    [
     "890",
@@ -202,6 +203,7 @@
   "name": "Randa-style filet collar edge",
   "source": "Randa of El Cercado, Monteros, Tucumán (needle lace on knotted mesh)",
   "note": "Mesh square ~2 mm. F = darned (zurcido) square, S = spider/rosette square, . = open mesh.",
+  "fabric": "white_batiste",
   "size_stitches": [
    64,
    13
@@ -211,13 +213,13 @@
     "B5200",
     "white",
     "#fafaf7",
-    "cross stitch"
+    "darning (zurcido)"
    ],
    [
     "Ecru",
     "ecru",
     "#e8dcc4",
-    "cross stitch"
+    "darning (zurcido)"
    ]
   ]
  },
@@ -226,6 +228,7 @@
   "kind": "motif",
   "name": "Wianek flower set (embroidered felt-wool or fabric flowers)",
   "source": "",
+  "fabric": "ivory_linen",
   "size_mm": [
    146,
    36

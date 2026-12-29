@@ -21,7 +21,7 @@ Goal: a seamstress-ready package (booklet PDF, vector patterns for 3 sizes, embr
 2. Concept: add an entry to `DESIGNS` in `dressgen/designs.py` (copy an existing one). Fill story, palette, garments, fabrics, notions, embroidery keys, render recipe.
 3. Patterns: add or reuse garment generators in `dressgen/garments.py` (see `pattern-drafting` skill). Add the piece list in `designs.pieces()`.
 4. Embroidery: add compositions in `dressgen/compositions.py` from motifs in `dressgen/embroidery.py` / charts in `dressgen/charts.py` (see `folk-embroidery-charting`).
-5. Build: `python -m dressgen.build Dn && python -m dressgen.textures Dn && python -m dressgen.sketches Dn`.
+5. Build: `python -m dressgen.build Dn && python -m dressgen.textures Dn && python -m dressgen.flats Dn && python -m dressgen.prompts`.
 6. Render: `/opt/bvenv/bin/python blender/scene.py Dn` (see `dress-rendering`). Add a `dress()` branch for the new design.
 7. Print mesh: produced by the same command; then `python -m dressgen.printclean Dn`.
 8. Booklet: `python -m dressgen.booklet Dn`.

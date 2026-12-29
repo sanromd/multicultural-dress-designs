@@ -2,8 +2,8 @@
  "patterns": {
   "110": {
    "sheet_cm": [
-    150.2,
-    136.2
+    149.9,
+    137.7
    ],
    "a4_tiles": [
     6,
@@ -96,8 +96,8 @@
      "note": "",
      "bbox_cm": [
       -1.0,
-      -1.2,
-      16.6,
+      -1.5,
+      12.4,
       31.3
      ]
     },
@@ -108,9 +108,9 @@
      "fabric": "cotton velvet, cobalt",
      "note": "",
      "bbox_cm": [
-      6.6,
-      8.3,
-      17.2,
+      6.7,
+      9.4,
+      17.8,
       30.6
      ]
     },
@@ -123,7 +123,7 @@
      "bbox_cm": [
       0.0,
       -1.1,
-      17.1,
+      13.1,
       30.6
      ]
     },
@@ -134,9 +134,9 @@
      "fabric": "cotton velvet, cobalt",
      "note": "",
      "bbox_cm": [
-      6.9,
-      7.9,
-      18.1,
+      7.0,
+      9.1,
+      18.9,
       30.6
      ]
     },
@@ -158,12 +158,12 @@
      "name": "Circle skirt quarter",
      "cut": "Cut 4 (one per quarter)",
      "fabric": "linen, saffron",
-     "note": "inner radius 9.23 cm, outer 54.13 cm; grain on the 45° line",
+     "note": "inner radius 8.99 cm, outer 53.89 cm; grain parallel to the CF/CB edge",
      "bbox_cm": [
       -1.5,
       -1.5,
-      55.2,
-      55.2
+      54.9,
+      54.9
      ]
     },
     {
@@ -189,7 +189,7 @@
       0.0,
       -0.0,
       57.4,
-      23.5
+      23.8
      ]
     },
     {
@@ -202,18 +202,18 @@
       0.0,
       -0.0,
       56.4,
-      24.4
+      26.1
      ]
     }
    ]
   },
   "122": {
    "sheet_cm": [
-    146.4,
-    159.8
+    151.6,
+    153.4
    ],
    "a4_tiles": [
-    7,
+    6,
     9
    ],
    "pieces": [
@@ -303,8 +303,8 @@
      "note": "",
      "bbox_cm": [
       -1.0,
-      -1.2,
-      17.7,
+      -1.4,
+      13.5,
       34.3
      ]
     },
@@ -316,8 +316,8 @@
      "note": "",
      "bbox_cm": [
       6.9,
-      8.6,
-      18.2,
+      9.7,
+      18.8,
       33.6
      ]
     },
@@ -330,7 +330,7 @@
      "bbox_cm": [
       0.0,
       -1.1,
-      18.2,
+      14.1,
       33.6
      ]
     },
@@ -342,8 +342,8 @@
      "note": "",
      "bbox_cm": [
       7.2,
-      8.2,
-      19.1,
+      9.4,
+      19.9,
       33.6
      ]
     },
@@ -365,12 +365,12 @@
      "name": "Circle skirt quarter",
      "cut": "Cut 4 (one per quarter)",
      "fabric": "linen, saffron",
-     "note": "inner radius 9.55 cm, outer 59.85 cm; grain on the 45° line",
+     "note": "inner radius 9.31 cm, outer 59.61 cm; grain parallel to the CF/CB edge",
      "bbox_cm": [
       -1.5,
       -1.5,
-      60.9,
-      60.9
+      60.6,
+      60.6
      ]
     },
     {
@@ -396,7 +396,7 @@
       0.0,
       -0.0,
       60.6,
-      26.0
+      26.2
      ]
     },
     {
@@ -409,7 +409,7 @@
       0.0,
       -0.0,
       59.6,
-      27.3
+      29.1
      ]
     }
    ]
@@ -417,7 +417,7 @@
   "152": {
    "sheet_cm": [
     150.1,
-    212.6
+    212.7
    ],
    "a4_tiles": [
     9,
@@ -510,8 +510,8 @@
      "note": "",
      "bbox_cm": [
       -1.0,
-      -1.1,
-      20.4,
+      -1.2,
+      16.3,
       41.8
      ]
     },
@@ -522,9 +522,9 @@
      "fabric": "cotton velvet, cobalt",
      "note": "",
      "bbox_cm": [
-      7.9,
-      9.6,
-      21.3,
+      8.0,
+      10.6,
+      21.9,
       41.1
      ]
     },
@@ -536,8 +536,8 @@
      "note": "",
      "bbox_cm": [
       0.0,
-      -1.0,
-      20.9,
+      -1.1,
+      16.9,
       41.1
      ]
     },
@@ -548,9 +548,9 @@
      "fabric": "cotton velvet, cobalt",
      "note": "",
      "bbox_cm": [
-      8.2,
-      9.2,
-      22.1,
+      8.3,
+      10.3,
+      22.9,
       41.1
      ]
     },
@@ -572,12 +572,12 @@
      "name": "Circle skirt quarter",
      "cut": "Cut 4 (one per quarter)",
      "fabric": "linen, saffron",
-     "note": "inner radius 10.82 cm, outer 74.42 cm; grain on the 45° line",
+     "note": "inner radius 10.58 cm, outer 74.18 cm; grain parallel to the CF/CB edge",
      "bbox_cm": [
       -1.5,
       -1.5,
-      75.4,
-      75.4
+      75.2,
+      75.2
      ]
     },
     {
@@ -603,7 +603,7 @@
       0.0,
       -0.0,
       71.8,
-      31.9
+      32.2
      ]
     },
     {
@@ -616,7 +616,7 @@
       0.0,
       -0.0,
       70.8,
-      34.7
+      36.4
      ]
     }
    ]
@@ -626,19 +626,19 @@
   "110": {
    "cotton batiste, ivory": {
     "width_cm": 140.0,
-    "length_cm": 72.0,
+    "length_cm": 67.0,
     "buy_m": 0.8,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
-    "length_cm": 21.0,
+    "length_cm": 18.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_batiste_or_randa_lace.png"
    },
    "cotton velvet, cobalt": {
     "width_cm": 140.0,
-    "length_cm": 33.0,
+    "length_cm": 34.0,
     "buy_m": 0.4,
     "layout_png": "layout_cotton_velvet_cobalt.png"
    },
@@ -650,13 +650,13 @@
    },
    "linen, saffron": {
     "width_cm": 150.0,
-    "length_cm": 124.0,
-    "buy_m": 1.4,
+    "length_cm": 135.0,
+    "buy_m": 1.5,
     "layout_png": "layout_linen_saffron.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 75.0,
+    "length_cm": 79.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_voile_white.png"
    }
@@ -664,19 +664,19 @@
   "122": {
    "cotton batiste, ivory": {
     "width_cm": 140.0,
-    "length_cm": 77.0,
-    "buy_m": 0.9,
+    "length_cm": 71.0,
+    "buy_m": 0.8,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
-    "length_cm": 22.0,
+    "length_cm": 19.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_batiste_or_randa_lace.png"
    },
    "cotton velvet, cobalt": {
     "width_cm": 140.0,
-    "length_cm": 36.0,
+    "length_cm": 37.0,
     "buy_m": 0.5,
     "layout_png": "layout_cotton_velvet_cobalt.png"
    },
@@ -688,13 +688,13 @@
    },
    "linen, saffron": {
     "width_cm": 150.0,
-    "length_cm": 136.0,
-    "buy_m": 1.5,
+    "length_cm": 212.0,
+    "buy_m": 2.4,
     "layout_png": "layout_linen_saffron.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 84.0,
+    "length_cm": 87.0,
     "buy_m": 1.0,
     "layout_png": "layout_cotton_voile_white.png"
    }
@@ -702,13 +702,13 @@
   "152": {
    "cotton batiste, ivory": {
     "width_cm": 140.0,
-    "length_cm": 88.0,
-    "buy_m": 1.0,
+    "length_cm": 121.0,
+    "buy_m": 1.4,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
-    "length_cm": 25.0,
+    "length_cm": 22.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_batiste_or_randa_lace.png"
    },
@@ -726,14 +726,14 @@
    },
    "linen, saffron": {
     "width_cm": 150.0,
-    "length_cm": 321.0,
-    "buy_m": 3.6,
+    "length_cm": 351.0,
+    "buy_m": 3.9,
     "layout_png": "layout_linen_saffron.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
-    "length_cm": 209.0,
-    "buy_m": 2.3,
+    "length_cm": 216.0,
+    "buy_m": 2.4,
     "layout_png": "layout_cotton_voile_white.png"
    }
   }

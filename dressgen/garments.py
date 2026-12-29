@@ -33,7 +33,7 @@ def _extend(pts, dy):
 
 # ------------------------------------------------------------------ blouse
 def blouse(sz: Size, code: str, sleeve_style="puff_short", collar=False, length_below_waist=8.0,
-           neck_lower=0.6, fabric="cotton lawn / voile (ivory)") -> List[Piece]:
+           neck_lower=0.6, fabric="cotton lawn / voile (ivory)", band_w=2.0) -> List[Piece]:
     """Gathered-sleeve blouse with back button opening (no cords at the neck, EN 14682)."""
     pieces: List[Piece] = []
     ease = 10.0
@@ -111,11 +111,11 @@ def blouse(sz: Size, code: str, sleeve_style="puff_short", collar=False, length_
         slv.lines.append(("gather", line((-hw * 0.85, yb + 0.5), (hw * 0.85, yb + 0.5))))
         slv.note = "Gather cap between green marks; gather hem into band"
     pieces.append(slv)
-    # ---- sleeve band (finished 2.0 cm wide), lace frill sewn under the band
+    # ---- sleeve band (finished band_w wide), lace frill sewn under the band
     band_len = sz.upper_arm + 5.0 if sleeve_style == "puff_short" else sz.wrist + 9.0
-    band = rect_piece("Sleeve band", f"{code}-4", band_len + 2 * SA, 2 * 2.0 + 2 * SA, "Cut 2", sa=0.0,
-                      fabric=fabric, note=f"finished {band_len:.1f} x 2.0 cm", grain="horizontal")
-    band.lines.append(("fold", [(0, 2.0 + SA), (band_len + 2 * SA, 2.0 + SA)]))
+    band = rect_piece("Sleeve band", f"{code}-4", band_len + 2 * SA, 2 * band_w + 2 * SA, "Cut 2", sa=0.0,
+                      fabric=fabric, note=f"finished {band_len:.1f} x {band_w:.1f} cm", grain="horizontal")
+    band.lines.append(("fold", [(0, band_w + SA), (band_len + 2 * SA, band_w + SA)]))
     pieces.append(band)
     # ---- neck binding (bias), finished 0.8 cm
     neck_len = 2 * (polylen(fr.neck) + polylen(bk.neck)) + 2 * (ext + fac) + 4
@@ -182,8 +182,13 @@ def gorset(sz: Size, code: str, fabric="cotton velvet", tabs=True) -> List[Piece
     free cords — EN 14682 caution for children under 7)."""
     out: List[Piece] = []
     for front in (True, False):
-        d = bodice(sz, front=front, ease_chest=5.0, ease_waist=2.5, scye_extra=1.6,
-                   neck_widen=1.8, neck_lower=(3.2 if front else 0.8))
+        # Ease 7 cm over the blouse (5 cm in draft 1 was tight over gathered lawn).
+        # Narrow straps: the shoulder ends ~2.5 cm inside the blouse shoulder point so the
+        # puff sleeve shows (Kraków/Łowicz gorsets are cut in at the armhole).
+        strap = max(sz.shoulder - 1.8 - 2.2, 4.0)
+        d = bodice(sz, front=front, ease_chest=7.0, ease_waist=3.0, scye_extra=1.6,
+                   neck_widen=1.8, neck_lower=(3.2 if front else 0.8), shoulder_len=strap,
+                   across_in=0.5)
         yw = d.pts["SW"][1]
         ext = 1.5  # length below the waist (tabs attach here)
         # princess split point on armhole
@@ -200,7 +205,7 @@ def gorset(sz: Size, code: str, fabric="cotton velvet", tabs=True) -> List[Piece
         arm2 = [A] + d.armhole[idx:]
         cx_w = d.pts["SW"][0]
         xp = 0.52 * cx_w           # princess line x at the waist
-        supp = (sz.chest + 5.0 - (sz.waist + 2.5)) / 4.0 - (d.pts["UA"][0] - d.pts["SW"][0])  # remaining suppression
+        supp = (sz.chest + 7.0 - (sz.waist + 3.0)) / 4.0 - (d.pts["UA"][0] - d.pts["SW"][0])  # remaining suppression
         supp = max(supp, 0.4)
         yc = d.pts["UA"][1]
         wc = (xp - supp / 2, yw + ext)
@@ -248,7 +253,7 @@ def gorset(sz: Size, code: str, fabric="cotton velvet", tabs=True) -> List[Piece
 
 
 def gorset_waist(sz):
-    return sz.waist + 2.5
+    return sz.waist + 3.0
 
 
 # ------------------------------------------------------------------ huipil (Tehuana-style)
@@ -257,9 +262,11 @@ def huipil(sz: Size, code: str, fabric="cotton velvet (garnet)") -> List[Piece]:
     side seams closed below the arm opening. Traditional rectangular construction."""
     W = (sz.chest + 10.0) / 2.0                 # half girth + ease (boxy, drop shoulder)
     Lf = sz.back_waist + 1.0                    # finished length from shoulder fold (to the waist)
-    neck_w = sz.neck / 2.0 + 3.0
-    neck_df, neck_db = 6.5 + (sz.height - 110) * 0.03, 2.0
-    arm_open = sz.chest / 5.0 + 6.5
+    # Square neck. The huipil goes on over the head, so the finished opening must be at
+    # least head girth + 5 cm (draft 1 gave 50.2 cm for a 51 cm head: it did not fit).
+    neck_df, neck_db = 8.0 + (sz.height - 110) * 0.03, 3.0
+    neck_w = max(sz.neck / 2.0 + 4.4, (sz.head + 5.0) / 2.0 - (neck_df + neck_db))
+    arm_open = sz.chest / 5.0 + 4.0              # shoulder fold to underarm (drop shoulder ~2.5 cm)
     hem = 2.5
     # draw full width (cut on fold at CF/CB -> half width piece), shoulder fold at y = 0
     hwid = W / 2.0
@@ -284,7 +291,8 @@ def huipil(sz: Size, code: str, fabric="cotton velvet (garnet)") -> List[Piece]:
     # embroidery fields
     p.lines.append(("place", [(0, neck_df + 2), (hwid - 2, neck_df + 2), (hwid - 2, Lf - 2), (0, Lf - 2)]))
     p.labels.append(("front embroidery field", (hwid * 0.5, Lf - 3.5), 0.35))
-    p.note = f"finished width {W:.1f} cm, length {Lf:.1f} cm front and back"
+    p.note = (f"finished width {W:.1f} cm, length {Lf:.1f} cm front and back; neck {neck_w:.1f} x "
+              f"{neck_df + neck_db:.1f} cm (opening {2 * (neck_w + neck_df + neck_db):.0f} cm)")
     return [p]
 
 
@@ -304,7 +312,9 @@ def circle_skirt_quarters(sz: Size, code: str, length: float, fabric, bands=None
     """Full circle skirt cut as 4 quarter panels (seams at CF, CB, sides; CB has the
     placket). `bands` = list of (radial_length, fabric) from the waist outwards to
     split the skirt into concentric colour bands (each band = its own quarter piece)."""
-    wl = sz.waist + 2.0
+    # The bias waist edge stretches while it is sewn. Draft the radius for waist + 0.5 cm;
+    # after stay-stitching it eases to the waistband (waist + 2 cm).
+    wl = sz.waist + 0.5
     rw = circle_radius(wl)
     bands = bands or [(length, fabric)]
     pieces = []
@@ -320,8 +330,10 @@ def circle_skirt_quarters(sz: Size, code: str, length: float, fabric, bands=None
             Edge("hem" if last else "join_out", outer, hem if last else SA),
             Edge("seam_b", [(r1, 0), (r0, 0)], 1.5),
         ], cut="Cut 4 (one per quarter)", fabric=fab,
-            grain=(((r0 + 2) * 0.7071, (r0 + 2) * 0.7071), ((r1 - 3) * 0.7071, (r1 - 3) * 0.7071)))
-        pc.note = f"inner radius {r0:.2f} cm, outer {r1:.2f} cm; grain on the 45° line"
+            grain=((2.0, r0 + 1.0), (2.0, r1 - 2.0)))
+        # Straight grain along the CF/CB edge: the quarters nest two across 140-150 cm
+        # fabric. Draft 1 put the grain on the 45° line, which needs about twice the fabric.
+        pc.note = f"inner radius {r0:.2f} cm, outer {r1:.2f} cm; grain parallel to the CF/CB edge"
         if last:
             pc.labels.append(("Hang 24 h before levelling the hem (bias drop)", ((r1 - 6) * 0.6, (r1 - 6) * 0.78), 0.35))
         pieces.append(pc)
@@ -368,8 +380,10 @@ def ruffle(code: str, name: str, length: float, depth: float, fabric, hem=1.0, p
 
 def petticoat(sz: Size, code: str, length: float, lace_depth=3.0) -> List[Piece]:
     """Two-tier petticoat (enagua / halka) in cotton voile, lace at the hem; elastic waist."""
-    t1 = length * 0.45
-    t2 = length - t1 - lace_depth * 0.5
+    # `length` = waist to the lower edge of the lace. The lace is sewn on below tier 2.
+    body = length - lace_depth
+    t1 = body * 0.45
+    t2 = body - t1
     w1 = 1.6 * (sz.hip + 4.0)          # must pass over the hips (elastic waist)
     w2 = 2.0 * w1
     p1 = rect_piece("Petticoat tier 1", f"{code}-1", w1 / 2 + 3, t1 + 3.0 + SA, "Cut 2", sa=0.0,
@@ -389,3 +403,22 @@ def apron(sz: Size, code: str, length: float, fabric) -> Piece:
 
 def sash(code: str, name: str, length: float, width: float, fabric, note="") -> Piece:
     return rect_piece(name, code, length, width, "Cut 1", sa=1.0, fabric=fabric, note=note, grain="horizontal")
+
+
+def ring_band(sz: Size, code: str, r_mid: float, width: float, fabric, name="Embroidered band",
+              turn=1.0) -> Piece:
+    """A curved band that lies flat over a circle-skirt join: one quarter of an annulus.
+    A straight tape cannot follow a circle (draft 1 error): the inner and outer edges of a
+    5 cm band at r = 34 cm differ by 15 %. `turn` = allowance turned under on both edges."""
+    r0, r1 = r_mid - width / 2.0, r_mid + width / 2.0
+    inner = arc(0, 0, r0, 0, math.pi / 2, 40)
+    outer = arc(0, 0, r1, math.pi / 2, 0, 60)
+    pc = Piece(name, code, [
+        Edge("inner", inner, turn),
+        Edge("seam_a", [(0, r0), (0, r1)], 1.0),
+        Edge("outer", outer, turn),
+        Edge("seam_b", [(r1, 0), (r0, 0)], 1.0),
+    ], cut="Cut 4 (one per quarter)", fabric=fabric,
+        grain=((1.0, r0 + 0.5), (1.0, r1 - 0.5)))
+    pc.note = f"finished width {width:.1f} cm on radius {r_mid:.1f} cm; embroider before cutting out"
+    return pc

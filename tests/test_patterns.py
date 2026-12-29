@@ -8,6 +8,8 @@ from dressgen.blocks import bodice, sleeve
 from dressgen.geom import polylen
 from dressgen.sizes import SIZES, ORDER
 
+pieces = DZ.pieces
+
 
 def seams(did, s):
     return {p.code: p for p in DZ.pieces(did, SIZES[s])}
@@ -68,4 +70,39 @@ def test_circle_skirt_waist_length():
     P = seams("D4", "110")
     q = P["D4-B-1"]
     w = polylen(q.edge("waist").pts) * 4
-    assert abs(w - (sz.waist + 2)) < 0.2
+    # drafted 1.5 cm under the waistband length: the bias edge stretches when sewn
+    assert abs(w - (sz.waist + 0.5)) < 0.2
+
+
+def test_huipil_goes_over_the_head():
+    for code, sz in SIZES.items():
+        h = [p for p in pieces("D3", sz) if p.code == "D3-H-1"][0]
+        neck = [l for k, l in h.lines if k == "place"][0]   # CF -> corner -> corner -> CB (half)
+        perim = 2 * polylen(neck)
+        assert perim >= sz.head + 5.0, (code, perim, sz.head)
+
+
+def test_gorset_strap_inside_blouse_shoulder():
+    for code, sz in SIZES.items():
+        P = {p.code: p for p in pieces("D4", sz)}
+        g_sp = P["D4-G-1"].edge("shoulder").pts[-1][0]
+        b_sp = P["D4-A-1"].edge("shoulder").pts[-1][0]
+        assert b_sp - g_sp >= 2.0, (code, g_sp, b_sp)
+
+
+def test_petticoat_lace_shows_2cm():
+    from dressgen.blocks import skirt_length
+    sz = SIZES["110"]
+    P = {p.code: p for p in pieces("D1", sz)}
+    t1 = P["D1-P-1"].bounds()[3] - P["D1-P-1"].bounds()[1] - 3.0 - 1.0   # minus casing, SA
+    t2 = P["D1-P-2"].bounds()[3] - P["D1-P-2"].bounds()[1] - 1.0 - 1.0   # minus SA, lace seam
+    assert abs(t1 + t2 + 3.0 - (skirt_length(sz) + 2.0)) < 0.3
+
+
+def test_d1_band_matches_join():
+    import math
+    sz = SIZES["110"]
+    P = {p.code: p for p in pieces("D1", sz)}
+    join = polylen(P["D1-B-1"].edge("join_out").pts)
+    band_mid = (polylen(P["D1-E"].edge("inner").pts) + polylen(P["D1-E"].edge("outer").pts)) / 2
+    assert abs(join - band_mid) < 0.3

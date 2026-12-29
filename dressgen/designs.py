@@ -52,8 +52,8 @@ DESIGNS = {
                "a nod to the blue-and-white rebozos of Santa María del Río and to the Argentine flag at the same time."),
         palette=["cochineal", "emerald", "ivory", "celeste", "marigold", "rosa"],
         garments=[
-            ("Blouse", "Ivory cotton lawn, short puff sleeves, round neck, back buttons. Poblana bead band (counted cross stitch, 2.5 cm) around the front neckline and on the sleeve bands. Narrow cotton or randa lace under the sleeve bands."),
-            ("Circle skirt", "Full circle in mid-weight cotton-linen: upper 55 % cochineal red, lower 45 % emerald. The join is covered by a 50 mm ivory linen band embroidered with ceibo, dahlia and cempasúchil."),
+            ("Blouse", "Ivory cotton lawn, short puff sleeves, round neck, back buttons. Poblana bead band (counted cross stitch, 2.5 cm high) straight across the front yoke 2 cm below the neck, and on the 3.2 cm sleeve bands. Narrow cotton or randa lace under the sleeve bands."),
+            ("Circle skirt", "Full circle in mid-weight cotton-linen: upper 55 % cochineal red, lower 45 % emerald. The join is covered by a curved 5 cm ivory linen band (four quarters cut on the curve) embroidered with ceibo, dahlia and cempasúchil."),
             ("Petticoat", "White cotton voile, two tiers, 3 cm cotton lace showing 2 cm below the skirt."),
             ("Rebozo sash", "Celeste-and-ivory striped cotton, 25 x 160 cm (110), knotted fringe (rapacejo) 6 cm, tied at the back."),
             ("Hair", "Ivory ribbon bow with one fabric ceibo flower and one dahlia on a clip."),
@@ -81,7 +81,7 @@ DESIGNS = {
         palette=["emerald", "grass", "celeste", "ivory", "marigold", "black", "pampa_brown", "cream"],
         garments=[
             ("Blouse", "Ivory linen, three-quarter puff sleeves gathered into a band with a cotton lace frill; Łowicz-style sprays on the upper sleeves."),
-            ("Gorset", "Black cotton velvet, princess seams, scooped neck, edge-to-edge front with hidden hooks; Łowicz rose, ceibo and cornflower sprays on both fronts."),
+            ("Gorset", "Black cotton velvet, princess seams, narrow straps so the puff sleeves show, scooped neck, edge-to-edge front with hidden hooks; Łowicz rose, ceibo and cornflower sprays on both fronts."),
             ("Wełniak skirt", "Striped wool challis or fine wool flannel (stripe sequence in the booklet), gathered 2.2:1 into a black velvet waistband; guarda pampa band 4.7 cm above the hem."),
             ("Petticoat", "White cotton voile, two tiers, lace hem (adds swing for parades)."),
             ("Wianek", "Headband with fabric poppy, cornflower, ceibo and Łowicz rose; ribbons in celeste, ivory, emerald and orange, 35 cm long."),
@@ -107,7 +107,7 @@ DESIGNS = {
                "Garnet velvet, magenta and marigold suit olive skin and brown hair."),
         palette=["garnet", "rosa", "marigold", "emerald", "celeste", "ivory"],
         garments=[
-            ("Huipil", "Garnet cotton velvet, short and boxy (rectangular construction, fold at the shoulders), square neck, lined in cotton voile; Tehuana roses with poppies and cornflowers in chain stitch; neck and hem edged with a green sawtooth ribbon (Kraków ząbki)."),
+            ("Huipil", "Garnet cotton velvet, short and boxy (rectangular construction, fold at the shoulders), square neck large enough to pass over the head, lined in cotton voile; front and back fields of Tehuana roses with poppies and cornflowers in chain stitch; neck and hem edged with a green sawtooth ribbon (Kraków ząbki)."),
             ("Enagua", "Six-gore A-line skirt in garnet cotton velvet or cotton sateen, floral band above the holán."),
             ("Holán", "White cotton batiste, depth 30 % of skirt length, gathered 2.5:1, lower edge in Kraków eyelet scallops (or ready-made cotton broderie anglaise)."),
             ("Petticoat", "White cotton voile, one tier is enough under the holán."),
@@ -134,8 +134,8 @@ DESIGNS = {
         palette=["cobalt", "saffron", "ivory", "teal", "rosa", "emerald", "cochineal", "celeste"],
         garments=[
             ("Blouse", "Ivory cotton batiste, short puff sleeves, flat collar in randa lace (commissioned) or batiste edged with lace."),
-            ("Gorset", "Cobalt cotton velvet, Kraków cut: princess seams, edge-to-edge front with hidden hooks and stitched-down decorative lacing, teal sawtooth ribbon beside the opening, covered buttons, peplum of folded tabs bound in rosa."),
-            ("Circle skirt", "Full circle in saffron linen or cotton-linen; appliqué border of 10-14 cut-work flags (papel picado x wycinanki) in emerald, rosa, cobalt and orange on a brown cord line."),
+            ("Gorset", "Cobalt cotton velvet, Kraków cut: princess seams, narrow straps, edge-to-edge front with hidden hooks and stitched-down decorative lacing, teal sawtooth ribbon beside the opening, covered buttons, peplum of folded tabs bound in rosa; three-nation flower spray on each side-front panel."),
+            ("Circle skirt", "Full circle in saffron linen or cotton-linen; appliqué border of cut-work flags (papel picado x wycinanki: 32 at size 110, 36 at 122, 44 at 152) in emerald, rosa, cobalt and orange hanging from a brown cord, 6 cm above the hem."),
             ("Petticoat", "White cotton voile, two tiers, lace hem."),
             ("Wianek", "Wreath with poppy, cornflower, dahlia, cempasúchil and ceibo; ribbons in three pairs of flag colours: white-red, green-white-red, celeste-white."),
         ],
@@ -158,18 +158,21 @@ def pieces(design_id: str, sz: Size):
     d = design_id
     out = []
     if d == "D1":
-        out += g.blouse(sz, "D1-A", sleeve_style="puff_short", fabric="cotton lawn, ivory")
+        # sleeve band 3.2 cm finished: the counted bead band is 2.5 cm high (draft 1 band was 2.0 cm)
+        out += g.blouse(sz, "D1-A", sleeve_style="puff_short", fabric="cotton lawn, ivory", band_w=3.2)
         out += g.circle_skirt_quarters(sz, "D1-B", L, "cotton-linen", bands=[(round(L * 0.55, 1), "cotton-linen, cochineal"), (round(L * 0.45, 1), "cotton-linen, emerald")], hem=1.0)
         out.append(g.waistband(sz, "D1-C", "cotton-linen, cochineal"))
-        out += g.petticoat(sz, "D1-P", L - 1.5)
+        out += g.petticoat(sz, "D1-P", L + 2.0)   # lace shows 2 cm below the skirt
         out.append(g.sash("D1-S", "Rebozo sash", round(sz.waist * 2.9, 0), 25.0 + (sz.height - 110) * 0.15, "cotton stripe celeste/ivory", note="fringe 6 cm knotted, not in the size"))
-        out.append(g.sash("D1-E", "Embroidered band (ivory linen)", 25.0, 5.0 + 2.0, "linen tape, ivory", note="length = hem circumference of the join; see booklet table"))
+        import math as _m
+        r_join = (sz.waist + 0.5) / (2 * _m.pi) + round(L * 0.55, 1)
+        out.append(g.ring_band(sz, "D1-E", r_join, 5.0, "linen, ivory", name="Embroidered band (curved, over the join)"))
     elif d == "D2":
         out += g.blouse(sz, "D2-A", sleeve_style="puff_34", fabric="linen, ivory")
         out += g.gorset(sz, "D2-G", fabric="cotton velvet, black", tabs=False)
         out += g.gathered_skirt(sz, "D2-B", L, 2.2, "wool, striped (pasiak)", hem=4.0, panels=2, name="Wełniak skirt")
         out.append(g.waistband(sz, "D2-C", "cotton velvet, black"))
-        out += g.petticoat(sz, "D2-P", L - 1.5)
+        out += g.petticoat(sz, "D2-P", L + 2.0)
     elif d == "D3":
         out += g.huipil(sz, "D3-H", fabric="cotton velvet, garnet")
         hol = round(L * 0.30, 1)
@@ -177,14 +180,31 @@ def pieces(design_id: str, sz: Size):
         hem_circ = (sz.waist + 2.0) * 2.4
         out.append(g.ruffle("D3-R", "Holán (white ruffle)", hem_circ * 2.5, hol, "cotton batiste, white", hem=0.0, panels=3 if hem_circ * 2.5 > 280 else 2))
         out.append(g.waistband(sz, "D3-C", "cotton velvet, garnet"))
-        out += g.petticoat(sz, "D3-P", L - 3.0)
+        out += g.petticoat(sz, "D3-P", L - 3.0)   # hidden under the holán
     elif d == "D4":
         out += g.blouse(sz, "D4-A", sleeve_style="puff_short", collar=True, fabric="cotton batiste, ivory")
         out += g.gorset(sz, "D4-G", fabric="cotton velvet, cobalt", tabs=True)
         out += g.circle_skirt_quarters(sz, "D4-B", L, "linen, saffron")
         out.append(g.waistband(sz, "D4-C", "linen, saffron"))
-        out += g.petticoat(sz, "D4-P", L - 1.5)
+        out += g.petticoat(sz, "D4-P", L + 2.0)
+    _mark_placements(design_id, sz, out)
     return out
+
+
+def _mark_placements(design_id, sz, out):
+    """Draw each embroidery placement on its pattern piece (outline + label)."""
+    from .placement import placements
+    P = {p.code: p for p in out}
+    for pl in placements(design_id, sz.code, out):
+        pc = P[pl.piece]
+        for g in getattr(pl.geom, "geoms", [pl.geom]):
+            if g.geom_type != "Polygon" or g.is_empty:
+                continue
+            g = g.simplify(0.08)
+            pc.lines.append(("place", [tuple(map(float, c)) for c in g.exterior.coords]))
+        c = pl.geom.representative_point()
+        pc.labels.append((f"embroidery {pl.key} {'(x' + format(pl.scale, '.2f') + ')' if pl.scale != 1.0 else ''}".strip(),
+                          (float(c.x), float(pl.geom.bounds[3]) + 0.8), 0.3))
 
 
 def embroidery_assets(design_id: str):
