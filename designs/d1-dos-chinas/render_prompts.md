@@ -52,3 +52,16 @@ To get one plate like ref_front_back_adult.jpeg, use the front prompt and replac
 - Compare embroidery placement and colours with embroidery/*_colour.png and the technical flats. Image models often move or invent motifs.
 - Check the hem: just below the knee, petticoat lace (if any) 2 cm below. Check ribbons end at the shoulder blades or above.
 - Check the child looks 4 years old (head about one fifth of her height). Reject adult proportions.
+
+## Generation log
+
+### Round 1 — 2026-12-29 14:00 UTC (Higgsfield, seedream_5_5, 3 images, full prompts)
+
+The images are in Damian's Higgsfield library only. This repo does not have copies yet, because the image host (d8j0ntlcm91z4.cloudfront.net) is not reachable from the build sessions. Target folder once downloaded: renders/illustrated/ (front, back, twirl).
+
+Mismatches below were found by the coordinator session's visual check. I have not seen the images, so they are reported, not verified by me. A full check against the flats and the embroidery colour sheets is still to do.
+
+- Twirl: not top-down. The model drew a front three-quarter spin. Fix for round 2 (inferred): open the prompt with the camera, for example "Overhead bird's-eye view, camera directly above the head looking straight down", and attach ref_twirl_top_view.jpeg as a composition reference.
+- Back: the head turns towards the viewer. Fix for round 2 (inferred): add "head and face turned fully away, only the back of the head visible, no face, no profile".
+- Skin: reads lighter than olive. Fix for round 2 (inferred): add "warm olive-tan Mediterranean-Latin skin tone, medium depth" and attach ref_child_front.png as the skin reference.
+- D1 back: the poblana bead band appears on the back yoke. The spec puts it on the front neckline and the sleeve bands only. Fix for round 2 (inferred): state "no embroidery on the blouse back" in the outfit list, not only in the view sentence.
