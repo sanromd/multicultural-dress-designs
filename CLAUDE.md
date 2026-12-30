@@ -5,7 +5,7 @@
 - Fix every fault that the seamstress-consultant skill, the design-critic agent, or any review finds; do not leave it as a flagged note. Ask the client only about a client item or a choice between designs.
 - Keep no lessons-learned notebook or other working notes about Claude's process in this repository.
 - The engine, web app, Blender scene, tests, skills and agents live in the `atelier/` git submodule (github.com/sanromd/folk-dress-atelier). Run `git submodule update --init` after cloning.
-- `.claude/skills` and `.claude/agents` are links into `atelier/.claude/`. Where a skill names `dressgen/`, `blender/`, `webapp/` or `tests/`, read `atelier/dressgen/` and so on. `designs/`, `docs/decisions.md` and `docs/research/references.md` are in this repository.
+- `.claude/skills` and `.claude/agents` are links into `atelier/.claude/`. Where a skill names `dressgen/`, `blender/`, `data/` or `tests/`, read `atelier/dressgen/` and so on. `designs/`, `docs/decisions.md` and `docs/research/references.md` are in this repository.
 - Run engine commands from this repository root with `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier`, or use `make`, so outputs go to `./designs/<slug>/` and not into the submodule.
 - Change the engine, skills or agents in the atelier repository (branch and PR there), then move the submodule pointer here. Do not edit files inside `atelier/` from this repository.
 - Units: cm in pattern code, mm in embroidery and SVG output, metres in Blender. SI only. A4 paper.
