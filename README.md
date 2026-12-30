@@ -43,4 +43,4 @@ Judgement calls: `docs/decisions.md`. Sources: `docs/research/references.md`. Ha
 
 ## Own measurements, web app and projector
 - `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier python -m dressgen.custom D3 --height 116 --chest 62 ... --out out/name` writes the pattern, A4 tiles, A0 file, size-specific transfers and a README with checks and fabric for one child's measurements.
-- The web app is in `atelier/webapp/`: chart sizes or own measurements, checks, downloads at 1:1, and a projector mode with four-corner calibration. Serve this repository root (`python -m http.server 8000`) and open `http://localhost:8000/atelier/webapp/?designs=../../designs/`. See `atelier/webapp/README.md`.
+- The web app is [atelier-studio](https://github.com/sanromd/atelier-studio): chart sizes or own measurements, checks, print at 1:1 on any page size, a projector over the cutting table, and an inspiration board whose `.zip` export unzips into `designs/<slug>/` with its `brief.md`.
