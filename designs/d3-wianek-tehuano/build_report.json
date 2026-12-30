@@ -353,36 +353,48 @@
   "110": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 163.0,
     "buy_m": 1.8,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton voile, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 61.0,
     "buy_m": 0.7,
     "layout_png": "layout_cotton_voile_ivory.png"
    },
    "cotton batiste, white": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 129.0,
     "buy_m": 1.5,
     "layout_png": "layout_cotton_batiste_white.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 64.0,
     "buy_m": 0.8,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton lawn, garnet (velvet is too thick for a placket)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 27.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 71.0,
     "buy_m": 0.8,
     "layout_png": "layout_cotton_voile_white.png"
@@ -391,36 +403,48 @@
   "122": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 177.0,
     "buy_m": 2.0,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton voile, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 67.0,
     "buy_m": 0.8,
     "layout_png": "layout_cotton_voile_ivory.png"
    },
    "cotton batiste, white": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 133.0,
     "buy_m": 1.5,
     "layout_png": "layout_cotton_batiste_white.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 66.0,
     "buy_m": 0.8,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton lawn, garnet (velvet is too thick for a placket)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 27.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 80.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_voile_white.png"
@@ -429,36 +453,48 @@
   "152": {
    "cotton velvet, garnet": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 210.0,
     "buy_m": 2.4,
     "layout_png": "layout_cotton_velvet_garnet.png"
    },
    "cotton voile, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 82.0,
     "buy_m": 1.0,
     "layout_png": "layout_cotton_voile_ivory.png"
    },
    "cotton batiste, white": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 149.0,
     "buy_m": 1.7,
     "layout_png": "layout_cotton_batiste_white.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 74.0,
     "buy_m": 0.9,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton lawn, garnet (velvet is too thick for a placket)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 27.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 201.0,
     "buy_m": 2.3,
     "layout_png": "layout_cotton_voile_white.png"

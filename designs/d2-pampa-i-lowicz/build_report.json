@@ -665,36 +665,48 @@
   "110": {
    "linen, ivory": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 91.0,
     "buy_m": 1.0,
     "layout_png": "layout_linen_ivory.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 64.0,
     "buy_m": 0.8,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton velvet, black": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 64.0,
     "buy_m": 0.8,
     "layout_png": "layout_cotton_velvet_black.png"
    },
    "cotton lawn, black": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 34.0,
     "buy_m": 0.4,
     "layout_png": "layout_cotton_lawn_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 122.0,
     "buy_m": 1.4,
     "layout_png": "layout_wool_striped_pasiak.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 79.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_voile_white.png"
@@ -703,36 +715,48 @@
   "122": {
    "linen, ivory": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 123.0,
     "buy_m": 1.4,
     "layout_png": "layout_linen_ivory.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 66.0,
     "buy_m": 0.8,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton velvet, black": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 91.0,
     "buy_m": 1.1,
     "layout_png": "layout_cotton_velvet_black.png"
    },
    "cotton lawn, black": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 37.0,
     "buy_m": 0.5,
     "layout_png": "layout_cotton_lawn_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 133.0,
     "buy_m": 1.5,
     "layout_png": "layout_wool_striped_pasiak.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 87.0,
     "buy_m": 1.0,
     "layout_png": "layout_cotton_voile_white.png"
@@ -741,36 +765,48 @@
   "152": {
    "linen, ivory": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 154.0,
     "buy_m": 1.7,
     "layout_png": "layout_linen_ivory.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 74.0,
     "buy_m": 0.9,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton velvet, black": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 105.0,
     "buy_m": 1.2,
     "layout_png": "layout_cotton_velvet_black.png"
    },
    "cotton lawn, black": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 44.0,
     "buy_m": 0.5,
     "layout_png": "layout_cotton_lawn_black.png"
    },
    "wool, striped (pasiak)": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 159.0,
     "buy_m": 1.8,
     "layout_png": "layout_wool_striped_pasiak.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 216.0,
     "buy_m": 2.4,
     "layout_png": "layout_cotton_voile_white.png"
