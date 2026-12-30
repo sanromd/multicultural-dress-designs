@@ -14,8 +14,8 @@ Four festival dresses for a girl (base size 110 cm, graded to 122 and 152 cm) th
 - `patterns/<size>/` — `*_patterns.svg` (full scale, editable vector, mm), `*_A4_tiled.pdf` (home printer, 1 cm overlap, 10 cm test square), `*_fullsize_plotter.pdf`, preview PNG, cutting layouts. `patterns/*_nested_all_sizes.svg` overlays the three sizes.
 - `embroidery/` — stitched art (`*_stitched.png`, stitch-level rendering), vector colour keys, 1:1 transfer drawings (SVG/PDF) with thread keys and satin-direction guides, counted charts, DST/PES machine files for the counted bands, `manifest.json`. `placement/` holds placement diagrams and `placements.json` (position, scale and fit for every size). D1 has curved band transfers per size (1:1 and A4 tiled).
 - `sketches/` — technical flats drawn from the pattern pieces, front and back, colour and line versions with numbered callouts (SVG/PDF/PNG).
-- `renders/` — watercolour illustrations used in the booklet: front, back and twirl (image-generation model, prompts in `render_prompts.md`, known differences logged there). `renders/tex/` holds the true-scale textures. Blender renders, if you run them, go to `renders/blender/`.
-- `render_prompts.md` — image prompts per view, a short version for tools with length limits, and the generation log with mismatches.
+- `renders/` — watercolour illustrations used in the booklet: front, back and twirl (image-generation model, prompts in `render_prompts.md`, known mismatches listed there). `renders/tex/` holds the true-scale textures. Blender renders, if you run them, go to `renders/blender/`.
+- `render_prompts.md` — image prompts per view, a short version for tools with length limits, and the known mismatches of the current illustrations.
 - `print/` — watertight STL figurine (150 mm tall) and `print_report.json`.
 
 ## Engine (atelier submodule)
@@ -39,12 +39,8 @@ Or `make all`. Without make, prefix each command with `DRESSGEN_PROJECT=$PWD PYT
 `.claude/skills` and `.claude/agents` link to the atelier's copies (new-dress-design, pattern-drafting, folk-embroidery-charting, dress-rendering, seamstress-booklet, seamstress-consultant; costume-researcher, pattern-drafter, embroidery-designer, render-artist, design-critic), so Claude Code loads them here. Change them in the atelier repository.
 
 ## Status
-First draft. Open questions and judgement calls: `docs/decisions.md`. Sources: `docs/research/references.md`. Handoff state: `NOTES.md`.
+Judgement calls: `docs/decisions.md`. Sources: `docs/research/references.md`. Handoff state: `NOTES.md`.
 
-## Second pass (29 Dec 2026)
-The review of every pattern piece, construction step and embroidery design is in `docs/review/second_pass_review.md`, with each finding labelled verified, recalled or inferred and its fix.
-
-## Own measurements, web app and projector (29 Dec 2026)
+## Own measurements, web app and projector
 - `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier python -m dressgen.custom D3 --height 116 --chest 62 ... --out out/name` writes the pattern, A4 tiles, A0 file, size-specific transfers and a README with checks and fabric for one child's measurements.
 - The web app is in `atelier/webapp/`: chart sizes or own measurements, checks, downloads at 1:1, and a projector mode with four-corner calibration. Serve this repository root (`python -m http.server 8000`) and open `http://localhost:8000/atelier/webapp/?designs=../../designs/`. See `atelier/webapp/README.md`.
-- The seamstress review (missing pieces, markings, adaptability) is in `docs/review/seamstress_review.md`.

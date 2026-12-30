@@ -91,12 +91,12 @@
     {
      "code": "D4-A-6",
      "name": "Flat collar (randa lace or self + lace edge)",
-     "cut": "Cut 1 pair: 2 self + 2 lining (or 2 in randa lace)",
+     "cut": "Cut 2 self + 2 lining, mirror pairs (or 2 in randa lace)",
      "fabric": "cotton batiste or randa lace",
-     "note": "collar depth 5.0 cm; CB on fold",
+     "note": "collar depth 5.0 cm; two halves, finished at CB",
      "bbox_cm": [
       -0.9,
-      -9.3,
+      -9.6,
       11.6,
       10.8
      ]
@@ -337,12 +337,12 @@
     {
      "code": "D4-A-6",
      "name": "Flat collar (randa lace or self + lace edge)",
-     "cut": "Cut 1 pair: 2 self + 2 lining (or 2 in randa lace)",
+     "cut": "Cut 2 self + 2 lining, mirror pairs (or 2 in randa lace)",
      "fabric": "cotton batiste or randa lace",
-     "note": "collar depth 5.5 cm; CB on fold",
+     "note": "collar depth 5.5 cm; two halves, finished at CB",
      "bbox_cm": [
       -0.9,
-      -9.8,
+      -10.1,
       12.3,
       11.5
      ]
@@ -583,12 +583,12 @@
     {
      "code": "D4-A-6",
      "name": "Flat collar (randa lace or self + lace edge)",
-     "cut": "Cut 1 pair: 2 self + 2 lining (or 2 in randa lace)",
+     "cut": "Cut 2 self + 2 lining, mirror pairs (or 2 in randa lace)",
      "fabric": "cotton batiste or randa lace",
-     "note": "collar depth 6.7 cm; CB on fold",
+     "note": "collar depth 6.7 cm; two halves, finished at CB",
      "bbox_cm": [
       -0.9,
-      -11.0,
+      -11.3,
       14.2,
       13.2
      ]
@@ -743,48 +743,64 @@
   "110": {
    "cotton batiste, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 67.0,
     "buy_m": 0.8,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 64.0,
     "buy_m": 0.8,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 18.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_batiste_or_randa_lace.png"
    },
    "cotton velvet, cobalt": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 34.0,
     "buy_m": 0.4,
     "layout_png": "layout_cotton_velvet_cobalt.png"
    },
    "cotton lawn, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 34.0,
     "buy_m": 0.4,
     "layout_png": "layout_cotton_lawn_ivory.png"
    },
    "cotton velvet, cobalt + contrast binding": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 6.0,
     "buy_m": 0.1,
     "layout_png": "layout_cotton_velvet_cobalt_contrast_binding.png"
    },
    "linen, saffron": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 135.0,
     "buy_m": 1.5,
     "layout_png": "layout_linen_saffron.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 79.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_voile_white.png"
@@ -793,48 +809,64 @@
   "122": {
    "cotton batiste, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 71.0,
     "buy_m": 0.8,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 66.0,
     "buy_m": 0.8,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 19.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_batiste_or_randa_lace.png"
    },
    "cotton velvet, cobalt": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 37.0,
     "buy_m": 0.5,
     "layout_png": "layout_cotton_velvet_cobalt.png"
    },
    "cotton lawn, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 37.0,
     "buy_m": 0.5,
     "layout_png": "layout_cotton_lawn_ivory.png"
    },
    "cotton velvet, cobalt + contrast binding": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 12.0,
     "buy_m": 0.2,
     "layout_png": "layout_cotton_velvet_cobalt_contrast_binding.png"
    },
    "linen, saffron": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 212.0,
     "buy_m": 2.4,
     "layout_png": "layout_linen_saffron.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 87.0,
     "buy_m": 1.0,
     "layout_png": "layout_cotton_voile_white.png"
@@ -843,48 +875,64 @@
   "152": {
    "cotton batiste, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 121.0,
     "buy_m": 1.4,
     "layout_png": "layout_cotton_batiste_ivory.png"
    },
    "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 74.0,
     "buy_m": 0.9,
     "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
    },
    "cotton batiste or randa lace": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 22.0,
     "buy_m": 0.3,
     "layout_png": "layout_cotton_batiste_or_randa_lace.png"
    },
    "cotton velvet, cobalt": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 76.0,
     "buy_m": 0.9,
     "layout_png": "layout_cotton_velvet_cobalt.png"
    },
    "cotton lawn, ivory": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 44.0,
     "buy_m": 0.5,
     "layout_png": "layout_cotton_lawn_ivory.png"
    },
    "cotton velvet, cobalt + contrast binding": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 14.0,
     "buy_m": 0.2,
     "layout_png": "layout_cotton_velvet_cobalt_contrast_binding.png"
    },
    "linen, saffron": {
     "width_cm": 150.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 351.0,
     "buy_m": 3.9,
     "layout_png": "layout_linen_saffron.png"
    },
    "cotton voile (white)": {
     "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
     "length_cm": 216.0,
     "buy_m": 2.4,
     "layout_png": "layout_cotton_voile_white.png"
