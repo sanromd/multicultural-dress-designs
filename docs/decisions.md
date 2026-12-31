@@ -33,7 +33,7 @@ Judgement calls behind the four designs. Each item: what was decided, why, and h
 
 ## D4
 
-- The gorset follows the Przewóz bodice (Kraków, 1933): sawtooth ribbons, a front trim of 11 mm padded satin-stitch dots below 122 cm and covered buttons from 122 cm (no small hard parts on the youngest sizes), and folded tabs cut from cobalt cotton sateen, because velvet will not hold the fold. Real Kraków gorsets are often beaded and sequined; here embroidery replaces beads for safety.
+- The gorset follows the Przewóz bodice (Kraków, 1933): sawtooth ribbons, a front trim of 11 mm padded satin-stitch dots below 122 cm and covered buttons from 122 cm (no small hard parts on the youngest sizes), and folded tabs cut from cobalt cotton sateen, because velvet will not hold the fold. The trim rows start 1.2 cm below the blouse collar edge and end 1.2 cm above the waist seam. The rosa cord is couched on each front separately, so it never closes the opening. Real Kraków gorsets are often beaded and sequined; here embroidery replaces beads for safety.
 - The cut-work flags are an original design. Papel picado is Mexican tissue-paper cutting; wycinanki is Polish paper cutting. The joint motif is a new idea, not a historical tradition.
 - The three-nation spray sits on the side-front panels; the centre-front panel has no room for it beside the Kraków trim.
 - Decorative lacing is stitched down; the real closure is hooks and eyes (EN 14682).
