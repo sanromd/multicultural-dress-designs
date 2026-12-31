@@ -16,10 +16,10 @@ Four festival dresses for a girl (base size 110 cm, graded to 122 and 152 cm) th
 - `sketches/` — technical flats drawn from the pattern pieces, front and back, colour and line versions with numbered callouts (SVG/PDF/PNG).
 - `renders/` — watercolour illustrations used in the booklet: front, back and twirl (image-generation model, prompts in `render_prompts.md`, known mismatches listed there). `renders/tex/` holds the true-scale textures. Blender renders, if you run them, go to `renders/blender/`.
 - `render_prompts.md` — image prompts per view, a short version for tools with length limits, and the known mismatches of the current illustrations.
-- `print/` — watertight STL figurine (150 mm tall) and `print_report.json`.
+- `print/` — watertight STL figurine (150 mm tall) and `print_report.json`. The figurine is not yet rebuilt from the current patterns (see `NOTES.md`).
 
 ## Engine (atelier submodule)
-The pattern engine, web app, Blender scene, tests, skills and agents come from [folk-dress-atelier](https://github.com/sanromd/folk-dress-atelier), included here as the git submodule `atelier/`. This repository keeps the four designs' outputs, decisions, research and reviews. After cloning, run `git submodule update --init`.
+The pattern engine, Blender scene, tests, skills and agents come from [folk-dress-atelier](https://github.com/sanromd/folk-dress-atelier), included here as the git submodule `atelier/`. The web app is [atelier-studio](https://github.com/sanromd/atelier-studio), which uses the same engine. This repository keeps the four designs' outputs, decisions, research and reviews. After cloning, run `git submodule update --init`.
 
 ## Rebuild
 ```bash
@@ -36,11 +36,11 @@ make renders print                  # Blender views to renders/blender/ + STL; R
 Or `make all`. Without make, prefix each command with `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier`, for example `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier python -m dressgen.build D2`.
 
 ## Skills and agents
-`.claude/skills` and `.claude/agents` link to the atelier's copies (new-dress-design, pattern-drafting, folk-embroidery-charting, dress-rendering, seamstress-booklet, seamstress-consultant; costume-researcher, pattern-drafter, embroidery-designer, render-artist, design-critic), so Claude Code loads them here. Change them in the atelier repository.
+`.claude/skills` and `.claude/agents` link to the atelier's copies (design-brief, new-dress-design, pattern-drafting, folk-embroidery-charting, dress-rendering, seamstress-booklet, seamstress-consultant; costume-researcher, pattern-drafter, embroidery-designer, render-artist, design-critic, seamstress-consultant), so Claude Code loads them here. Change them in the atelier repository. `.claude/settings.json` asks before each Higgsfield call, because generation spends paid credits, and blocks edits inside `atelier/`.
 
 ## Status
 Judgement calls: `docs/decisions.md`. Sources: `docs/research/references.md`. Handoff state: `NOTES.md`.
 
 ## Own measurements, web app and projector
 - `DRESSGEN_PROJECT=$PWD PYTHONPATH=atelier python -m dressgen.custom D3 --height 116 --chest 62 ... --out out/name` writes the pattern, A4 tiles, A0 file, size-specific transfers and a README with checks and fabric for one child's measurements.
-- The web app is [atelier-studio](https://github.com/sanromd/atelier-studio): chart sizes or own measurements, checks, print at 1:1 on any page size, a projector over the cutting table, and an inspiration board whose `.zip` export unzips into `designs/<slug>/` with its `brief.md`.
+- The web app is [atelier-studio](https://github.com/sanromd/atelier-studio): chart sizes or own measurements, checks, print at 1:1 on any page size, a projector over the cutting table, an inspiration board whose `.zip` export unzips into `designs/<slug>/` with its `brief.md`, and a Design view that builds a dress from components.
