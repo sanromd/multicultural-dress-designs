@@ -1,0 +1,164 @@
+[
+ {
+  "size": "110",
+  "piece": "D2-A-3",
+  "piece_name": "Puff sleeve",
+  "key": "d2_sleeve_spray",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "on the sleeve centre (grain) line; top 4.0 cm below the top of the cap",
+  "repeat": "",
+  "note": "mirror for the second sleeve",
+  "bbox_cm": [
+   -2.2,
+   4.0,
+   2.2,
+   13.3
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D2-G-1",
+  "piece_name": "Gorset front",
+  "key": "d2_gorset_spray",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": true,
+  "anchor": "centred between CF and the princess seam; top 2.0 cm below the CF neck point",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   1.9,
+   10.9,
+   5.8,
+   24.1
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D2-B-1",
+  "piece_name": "Wełniak skirt panel",
+  "key": "guarda_pampa",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower edge of the band 4.7 cm above the finished hem; band 5.1 cm high",
+  "repeat": "full panel width; 3.6 cm per repeat; match the repeat across the side seams",
+  "note": "",
+  "bbox_cm": [
+   1.5,
+   36.1,
+   65.3,
+   41.2
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D2-A-3",
+  "piece_name": "Puff sleeve",
+  "key": "d2_sleeve_spray",
+  "scale": 1.07,
+  "fits": true,
+  "mirror": false,
+  "anchor": "on the sleeve centre (grain) line; top 4.0 cm below the top of the cap",
+  "repeat": "",
+  "note": "mirror for the second sleeve",
+  "bbox_cm": [
+   -2.4,
+   4.0,
+   2.4,
+   13.9
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D2-G-1",
+  "piece_name": "Gorset front",
+  "key": "d2_gorset_spray",
+  "scale": 1.07,
+  "fits": true,
+  "mirror": true,
+  "anchor": "centred between CF and the princess seam; top 2.0 cm below the CF neck point",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   2.0,
+   11.2,
+   6.2,
+   25.2
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D2-B-1",
+  "piece_name": "Wełniak skirt panel",
+  "key": "guarda_pampa",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower edge of the band 4.7 cm above the finished hem; band 5.1 cm high",
+  "repeat": "full panel width; 3.6 cm per repeat; match the repeat across the side seams",
+  "note": "",
+  "bbox_cm": [
+   1.5,
+   41.5,
+   67.5,
+   46.6
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D2-A-3",
+  "piece_name": "Puff sleeve",
+  "key": "d2_sleeve_spray",
+  "scale": 1.27,
+  "fits": true,
+  "mirror": false,
+  "anchor": "on the sleeve centre (grain) line; top 4.0 cm below the top of the cap",
+  "repeat": "",
+  "note": "mirror for the second sleeve",
+  "bbox_cm": [
+   -2.8,
+   4.0,
+   2.8,
+   15.8
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D2-G-1",
+  "piece_name": "Gorset front",
+  "key": "d2_gorset_spray",
+  "scale": 1.24,
+  "fits": true,
+  "mirror": true,
+  "anchor": "centred between CF and the princess seam; top 2.0 cm below the CF neck point",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   2.8,
+   11.9,
+   7.7,
+   28.2
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D2-B-1",
+  "piece_name": "Wełniak skirt panel",
+  "key": "guarda_pampa",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower edge of the band 4.7 cm above the finished hem; band 5.1 cm high",
+  "repeat": "full panel width; 3.6 cm per repeat; match the repeat across the side seams",
+  "note": "",
+  "bbox_cm": [
+   1.5,
+   54.8,
+   76.3,
+   59.9
+  ]
+ }
+]

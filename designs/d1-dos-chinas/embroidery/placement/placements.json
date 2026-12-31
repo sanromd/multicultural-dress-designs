@@ -1,0 +1,164 @@
+[
+ {
+  "size": "110",
+  "piece": "D1-A-1",
+  "piece_name": "Blouse front",
+  "key": "poblana_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": true,
+  "anchor": "top edge 2.0 cm below the CF neck seam point; ends 2.0 cm before the armhole seams",
+  "repeat": "22.7 cm across the front (fold to fold, mirrored); 2.2 cm per repeat",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   8.3,
+   11.4,
+   10.9
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D1-A-4",
+  "piece_name": "Sleeve band",
+  "key": "poblana_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "centred on the outer half of the band (3.2 cm finished)",
+  "repeat": "full band length, centred on the outer half",
+  "note": "",
+  "bbox_cm": [
+   1.0,
+   1.3,
+   24.0,
+   3.9
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D1-E",
+  "piece_name": "Embroidered band (curved, over the join)",
+  "key": "d1_skirt_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "centred between the two fold lines; follow the curve (use the curved transfer for this size)",
+  "repeat": "garland repeat 12 cm along the curve; 52.9 cm per quarter (4.4 repeats)",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   0.0,
+   35.6,
+   35.6
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D1-A-1",
+  "piece_name": "Blouse front",
+  "key": "poblana_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": true,
+  "anchor": "top edge 2.0 cm below the CF neck seam point; ends 2.0 cm before the armhole seams",
+  "repeat": "24.9 cm across the front (fold to fold, mirrored); 2.2 cm per repeat",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   8.6,
+   12.4,
+   11.1
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D1-A-4",
+  "piece_name": "Sleeve band",
+  "key": "poblana_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "centred on the outer half of the band (3.2 cm finished)",
+  "repeat": "full band length, centred on the outer half",
+  "note": "",
+  "bbox_cm": [
+   1.0,
+   1.3,
+   25.2,
+   3.9
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D1-E",
+  "piece_name": "Embroidered band (curved, over the join)",
+  "key": "d1_skirt_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "centred between the two fold lines; follow the curve (use the curved transfer for this size)",
+  "repeat": "garland repeat 12 cm along the curve; 58.1 cm per quarter (4.8 repeats)",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   0.0,
+   38.9,
+   38.9
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D1-A-1",
+  "piece_name": "Blouse front",
+  "key": "poblana_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": true,
+  "anchor": "top edge 2.0 cm below the CF neck seam point; ends 2.0 cm before the armhole seams",
+  "repeat": "30.5 cm across the front (fold to fold, mirrored); 2.2 cm per repeat",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   9.3,
+   15.3,
+   11.9
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D1-A-4",
+  "piece_name": "Sleeve band",
+  "key": "poblana_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "centred on the outer half of the band (3.2 cm finished)",
+  "repeat": "full band length, centred on the outer half",
+  "note": "",
+  "bbox_cm": [
+   1.0,
+   1.3,
+   28.8,
+   3.9
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D1-E",
+  "piece_name": "Embroidered band (curved, over the join)",
+  "key": "d1_skirt_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "centred between the two fold lines; follow the curve (use the curved transfer for this size)",
+  "repeat": "garland repeat 12 cm along the curve; 71.6 cm per quarter (6.0 repeats)",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   0.0,
+   47.5,
+   47.5
+  ]
+ }
+]

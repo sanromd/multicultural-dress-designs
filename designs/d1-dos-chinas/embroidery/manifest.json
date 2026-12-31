@@ -1,0 +1,326 @@
+[
+ {
+  "key": "d1_skirt_band",
+  "kind": "motif",
+  "name": "D1 skirt band — ceibo, dahlia, cempasúchil",
+  "source": "Ceibo (AR national flower), dahlia (MX national flower), cempasúchil (MX)",
+  "fabric": "ivory_linen",
+  "size_mm": [
+   364,
+   28
+  ],
+  "threads": [
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "stem stitch"
+   ],
+   [
+    "917",
+    "rosa_mx",
+    "#c8186f",
+    "satin stitch"
+   ],
+   [
+    "3607",
+    "rosa_lt",
+    "#e05a9c",
+    "satin stitch"
+   ],
+   [
+    "3706",
+    "pink_lt",
+    "#f5a8ae",
+    "satin stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "satin stitch"
+   ],
+   [
+    "900",
+    "orange_dk",
+    "#c4471b",
+    "French knot"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "satin stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "304",
+    "red_dk",
+    "#8f1420",
+    "satin stitch"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "stem stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "French knot"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "satin stitch"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "satin stitch"
+   ],
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "satin stitch"
+   ],
+   [
+    "699",
+    "green",
+    "#2f7a3a",
+    "satin stitch"
+   ],
+   [
+    "704",
+    "green_lt",
+    "#8cc152",
+    "stem stitch"
+   ],
+   [
+    "900",
+    "orange_dk",
+    "#c4471b",
+    "long-and-short"
+   ],
+   [
+    "946",
+    "orange",
+    "#e3701f",
+    "long-and-short"
+   ],
+   [
+    "740",
+    "marigold",
+    "#f2961e",
+    "long-and-short"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "long-and-short"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "long-and-short"
+   ],
+   [
+    "702",
+    "green_md",
+    "#4f9a3e",
+    "satin stitch"
+   ]
+  ]
+ },
+ {
+  "key": "poblana_band",
+  "kind": "chart",
+  "name": "Poblana bead band",
+  "source": "China poblana blouse bead bands (geometric + floral), recreated as counted work",
+  "note": "Repeat 12 stitches; on 14-count waste canvas 2.2 cm per repeat, band 2.5 cm high.",
+  "fabric": "ivory_lawn",
+  "size_stitches": [
+   96,
+   14
+  ],
+  "threads": [
+   [
+    "917",
+    "rosa_mx",
+    "#c8186f",
+    "cross stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "cross stitch"
+   ],
+   [
+    "797",
+    "blue",
+    "#2f4fa3",
+    "cross stitch"
+   ],
+   [
+    "3755",
+    "celeste",
+    "#74acdf",
+    "cross stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "cross stitch"
+   ],
+   [
+    "900",
+    "orange_dk",
+    "#c4471b",
+    "cross stitch"
+   ],
+   [
+    "699",
+    "green",
+    "#2f7a3a",
+    "cross stitch"
+   ],
+   [
+    "702",
+    "green_md",
+    "#4f9a3e",
+    "cross stitch"
+   ]
+  ]
+ },
+ {
+  "key": "randa_collar_chart",
+  "kind": "chart",
+  "name": "Randa-style filet collar edge",
+  "source": "Randa of El Cercado, Monteros, Tucumán (needle lace on knotted mesh)",
+  "note": "Mesh square ~2 mm. F = darned (zurcido) square, S = spider/rosette square, . = open mesh.",
+  "fabric": "white_batiste",
+  "size_stitches": [
+   64,
+   13
+  ],
+  "threads": [
+   [
+    "B5200",
+    "white",
+    "#fafaf7",
+    "darning (zurcido)"
+   ],
+   [
+    "Ecru",
+    "ecru",
+    "#e8dcc4",
+    "darning (zurcido)"
+   ]
+  ]
+ },
+ {
+  "key": "wianek_d1",
+  "kind": "motif",
+  "name": "Wianek flower set (embroidered felt-wool or fabric flowers)",
+  "source": "",
+  "fabric": "ivory_linen",
+  "size_mm": [
+   69,
+   48
+  ],
+  "threads": [
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "stem stitch"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "satin stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "304",
+    "red_dk",
+    "#8f1420",
+    "satin stitch"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "stem stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "French knot"
+   ],
+   [
+    "917",
+    "rosa_mx",
+    "#c8186f",
+    "satin stitch"
+   ],
+   [
+    "3607",
+    "rosa_lt",
+    "#e05a9c",
+    "satin stitch"
+   ],
+   [
+    "3706",
+    "pink_lt",
+    "#f5a8ae",
+    "satin stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "satin stitch"
+   ],
+   [
+    "900",
+    "orange_dk",
+    "#c4471b",
+    "French knot"
+   ]
+  ]
+ }
+]

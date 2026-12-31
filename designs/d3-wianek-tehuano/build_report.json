@@ -1,0 +1,510 @@
+{
+ "patterns": {
+  "110": {
+   "sheet_cm": [
+    132.0,
+    134.0
+   ],
+   "a4_tiles": [
+    6,
+    8
+   ],
+   "pieces": [
+    {
+     "code": "D3-H-1",
+     "name": "Huipil (front + back in one, fold at shoulders)",
+     "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
+     "fabric": "cotton velvet, garnet",
+     "note": "finished width 35.0 cm, length 27.5 cm front and back; neck 18.2 x 11.0 cm (opening 58.5 cm)",
+     "bbox_cm": [
+      0.0,
+      -30.0,
+      19.0,
+      30.0
+     ]
+    },
+    {
+     "code": "D3-B-1",
+     "name": "Gored skirt panel (enagua)",
+     "cut": "Cut 6",
+     "fabric": "cotton velvet, garnet",
+     "note": "",
+     "bbox_cm": [
+      -13.3,
+      -0.9,
+      13.3,
+      34.1
+     ]
+    },
+    {
+     "code": "D3-R",
+     "name": "Holán (white ruffle)",
+     "cut": "Cut 3",
+     "fabric": "cotton batiste, white",
+     "note": "total length 348 cm before gathering",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      118.0,
+      14.5
+     ]
+    },
+    {
+     "code": "D3-C",
+     "name": "Waistband",
+     "cut": "Cut 1 (interface half)",
+     "fabric": "cotton velvet, garnet",
+     "note": "finished 61.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      63.0,
+      8.0
+     ]
+    },
+    {
+     "code": "D3-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      63.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "cotton lawn, garnet (velvet is too thick for a placket)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-P-1",
+     "name": "Petticoat tier 1",
+     "cut": "Cut 2",
+     "fabric": "cotton voile (white)",
+     "note": "top 3 cm = elastic casing (20 mm elastic)",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      57.4,
+      21.5
+     ]
+    },
+    {
+     "code": "D3-P-2",
+     "name": "Petticoat tier 2",
+     "cut": "Cut 4",
+     "fabric": "cotton voile (white)",
+     "note": "lace 3 cm deep sewn to hem, 218 cm long",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      56.4,
+      23.4
+     ]
+    }
+   ]
+  },
+  "122": {
+   "sheet_cm": [
+    136.0,
+    144.0
+   ],
+   "a4_tiles": [
+    6,
+    8
+   ],
+   "pieces": [
+    {
+     "code": "D3-H-1",
+     "name": "Huipil (front + back in one, fold at shoulders)",
+     "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
+     "fabric": "cotton velvet, garnet",
+     "note": "finished width 37.0 cm, length 30.5 cm front and back; neck 18.8 x 11.4 cm (opening 60.2 cm)",
+     "bbox_cm": [
+      0.0,
+      -33.0,
+      20.0,
+      33.0
+     ]
+    },
+    {
+     "code": "D3-B-1",
+     "name": "Gored skirt panel (enagua)",
+     "cut": "Cut 6",
+     "fabric": "cotton velvet, garnet",
+     "note": "",
+     "bbox_cm": [
+      -13.7,
+      -0.9,
+      13.7,
+      37.9
+     ]
+    },
+    {
+     "code": "D3-R",
+     "name": "Holán (white ruffle)",
+     "cut": "Cut 3",
+     "fabric": "cotton batiste, white",
+     "note": "total length 360 cm before gathering",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      122.0,
+      16.1
+     ]
+    },
+    {
+     "code": "D3-C",
+     "name": "Waistband",
+     "cut": "Cut 1 (interface half)",
+     "fabric": "cotton velvet, garnet",
+     "note": "finished 63.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      65.0,
+      8.0
+     ]
+    },
+    {
+     "code": "D3-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      65.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "cotton lawn, garnet (velvet is too thick for a placket)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-P-1",
+     "name": "Petticoat tier 1",
+     "cut": "Cut 2",
+     "fabric": "cotton voile (white)",
+     "note": "top 3 cm = elastic casing (20 mm elastic)",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      60.6,
+      23.9
+     ]
+    },
+    {
+     "code": "D3-P-2",
+     "name": "Petticoat tier 2",
+     "cut": "Cut 4",
+     "fabric": "cotton voile (white)",
+     "note": "lace 3 cm deep sewn to hem, 230 cm long",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      59.6,
+      26.4
+     ]
+    }
+   ]
+  },
+  "152": {
+   "sheet_cm": [
+    152.0,
+    169.0
+   ],
+   "a4_tiles": [
+    7,
+    9
+   ],
+   "pieces": [
+    {
+     "code": "D3-H-1",
+     "name": "Huipil (front + back in one, fold at shoulders)",
+     "cut": "Cut 1 on fold (fold = CF/CB); lining the same in cotton voile",
+     "fabric": "cotton velvet, garnet",
+     "note": "finished width 43.0 cm, length 38.0 cm front and back; neck 21.0 x 12.3 cm (opening 66.4 cm)",
+     "bbox_cm": [
+      0.0,
+      -40.5,
+      23.0,
+      40.5
+     ]
+    },
+    {
+     "code": "D3-B-1",
+     "name": "Gored skirt panel (enagua)",
+     "cut": "Cut 6",
+     "fabric": "cotton velvet, garnet",
+     "note": "",
+     "bbox_cm": [
+      -15.3,
+      -0.9,
+      15.3,
+      47.2
+     ]
+    },
+    {
+     "code": "D3-R",
+     "name": "Holán (white ruffle)",
+     "cut": "Cut 3",
+     "fabric": "cotton batiste, white",
+     "note": "total length 408 cm before gathering",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      138.0,
+      20.1
+     ]
+    },
+    {
+     "code": "D3-C",
+     "name": "Waistband",
+     "cut": "Cut 1 (interface half)",
+     "fabric": "cotton velvet, garnet",
+     "note": "finished 71.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      73.0,
+      8.0
+     ]
+    },
+    {
+     "code": "D3-C-i",
+     "name": "Waistband interfacing",
+     "cut": "Cut 1",
+     "fabric": "sew-in silk organza or cotton organdy (natural-fibre interfacing)",
+     "note": "baste to the half of the waistband that is sewn to the skirt",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      73.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-K",
+     "name": "Skirt placket (continuous lap)",
+     "cut": "Cut 1",
+     "fabric": "cotton lawn, garnet (velvet is too thick for a placket)",
+     "note": "for a 12 cm opening; 1 cm seams; fold in half lengthwise",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      26.0,
+      4.0
+     ]
+    },
+    {
+     "code": "D3-P-1",
+     "name": "Petticoat tier 1",
+     "cut": "Cut 2",
+     "fabric": "cotton voile (white)",
+     "note": "top 3 cm = elastic casing (20 mm elastic)",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      71.8,
+      29.9
+     ]
+    },
+    {
+     "code": "D3-P-2",
+     "name": "Petticoat tier 2",
+     "cut": "Cut 4",
+     "fabric": "cotton voile (white)",
+     "note": "lace 3 cm deep sewn to hem, 275 cm long",
+     "bbox_cm": [
+      0.0,
+      -0.0,
+      70.8,
+      33.7
+     ]
+    }
+   ]
+  }
+ },
+ "layouts": {
+  "110": {
+   "cotton velvet, garnet": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 163.0,
+    "buy_m": 1.8,
+    "layout_png": "layout_cotton_velvet_garnet.png"
+   },
+   "cotton voile, ivory": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 61.0,
+    "buy_m": 0.7,
+    "layout_png": "layout_cotton_voile_ivory.png"
+   },
+   "cotton batiste, white": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 129.0,
+    "buy_m": 1.5,
+    "layout_png": "layout_cotton_batiste_white.png"
+   },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 64.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
+   "cotton lawn, garnet (velvet is too thick for a placket)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 27.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
+   },
+   "cotton voile (white)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 71.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_cotton_voile_white.png"
+   }
+  },
+  "122": {
+   "cotton velvet, garnet": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 177.0,
+    "buy_m": 2.0,
+    "layout_png": "layout_cotton_velvet_garnet.png"
+   },
+   "cotton voile, ivory": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 67.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_cotton_voile_ivory.png"
+   },
+   "cotton batiste, white": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 133.0,
+    "buy_m": 1.5,
+    "layout_png": "layout_cotton_batiste_white.png"
+   },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 66.0,
+    "buy_m": 0.8,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
+   "cotton lawn, garnet (velvet is too thick for a placket)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 27.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
+   },
+   "cotton voile (white)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 80.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_cotton_voile_white.png"
+   }
+  },
+  "152": {
+   "cotton velvet, garnet": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 210.0,
+    "buy_m": 2.4,
+    "layout_png": "layout_cotton_velvet_garnet.png"
+   },
+   "cotton voile, ivory": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 82.0,
+    "buy_m": 1.0,
+    "layout_png": "layout_cotton_voile_ivory.png"
+   },
+   "cotton batiste, white": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 149.0,
+    "buy_m": 1.7,
+    "layout_png": "layout_cotton_batiste_white.png"
+   },
+   "sew-in silk organza or cotton organdy (natural-fibre interfacing)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 74.0,
+    "buy_m": 0.9,
+    "layout_png": "layout_sew_in_silk_organza_or_cotton_organdy_natural_fibre_interfacing.png"
+   },
+   "cotton lawn, garnet (velvet is too thick for a placket)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 27.0,
+    "buy_m": 0.3,
+    "layout_png": "layout_cotton_lawn_garnet_velvet_is_too_thick_for_a_placket.png"
+   },
+   "cotton voile (white)": {
+    "width_cm": 140.0,
+    "width_source": "guess",
+    "shrinkage_pct": 0.0,
+    "length_cm": 201.0,
+    "buy_m": 2.3,
+    "layout_png": "layout_cotton_voile_white.png"
+   }
+  }
+ },
+ "embroidery": [
+  "d3_huipil_field",
+  "d3_skirt_band",
+  "d3_holan_edge",
+  "wianek_d3"
+ ]
+}

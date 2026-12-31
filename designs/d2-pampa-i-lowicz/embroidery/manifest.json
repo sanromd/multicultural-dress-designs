@@ -1,0 +1,421 @@
+[
+ {
+  "key": "d2_sleeve_spray",
+  "kind": "motif",
+  "name": "D2 sleeve spray — Łowicz rose, ceibo, cornflower",
+  "source": "Łowicz late-period flat shaded floral embroidery; ceibo added for Argentina",
+  "fabric": "ivory_linen",
+  "size_mm": [
+   48,
+   97
+  ],
+  "threads": [
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "stem stitch"
+   ],
+   [
+    "3705",
+    "pink",
+    "#ec7a86",
+    "satin stitch"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "satin stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "satin stitch"
+   ],
+   [
+    "304",
+    "red_dk",
+    "#8f1420",
+    "satin stitch"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "satin stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "stem stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "French knot"
+   ],
+   [
+    "797",
+    "blue",
+    "#2f4fa3",
+    "satin stitch"
+   ],
+   [
+    "798",
+    "blue_md",
+    "#4a6fc2",
+    "satin stitch"
+   ],
+   [
+    "550",
+    "violet",
+    "#5b2a86",
+    "satin stitch"
+   ],
+   [
+    "820",
+    "blue_dk",
+    "#1d2f6f",
+    "French knot"
+   ],
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "satin stitch"
+   ],
+   [
+    "702",
+    "green_md",
+    "#4f9a3e",
+    "satin stitch"
+   ],
+   [
+    "704",
+    "green_lt",
+    "#8cc152",
+    "stem stitch"
+   ],
+   [
+    "699",
+    "green",
+    "#2f7a3a",
+    "satin stitch"
+   ]
+  ]
+ },
+ {
+  "key": "d2_gorset_spray",
+  "kind": "motif",
+  "name": "D2 gorset spray — Łowicz roses, ceibo, cornflowers",
+  "source": "Łowicz embroidered black gorset (flat shaded satin), with ceibo",
+  "fabric": "black_velvet",
+  "size_mm": [
+   43,
+   135
+  ],
+  "threads": [
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "stem stitch"
+   ],
+   [
+    "3705",
+    "pink",
+    "#ec7a86",
+    "satin stitch"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "satin stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "satin stitch"
+   ],
+   [
+    "304",
+    "red_dk",
+    "#8f1420",
+    "satin stitch"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "satin stitch"
+   ],
+   [
+    "799",
+    "blue_lt",
+    "#7f9bdb",
+    "satin stitch"
+   ],
+   [
+    "798",
+    "blue_md",
+    "#4a6fc2",
+    "satin stitch"
+   ],
+   [
+    "553",
+    "violet_lt",
+    "#8a5bb5",
+    "satin stitch"
+   ],
+   [
+    "550",
+    "violet",
+    "#5b2a86",
+    "satin stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "stem stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "French knot"
+   ],
+   [
+    "797",
+    "blue",
+    "#2f4fa3",
+    "satin stitch"
+   ],
+   [
+    "820",
+    "blue_dk",
+    "#1d2f6f",
+    "French knot"
+   ],
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "satin stitch"
+   ],
+   [
+    "702",
+    "green_md",
+    "#4f9a3e",
+    "satin stitch"
+   ],
+   [
+    "704",
+    "green_lt",
+    "#8cc152",
+    "stem stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "satin stitch"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "satin stitch"
+   ],
+   [
+    "699",
+    "green",
+    "#2f7a3a",
+    "satin stitch"
+   ]
+  ]
+ },
+ {
+  "key": "guarda_pampa",
+  "kind": "chart",
+  "name": "Guarda pampa band",
+  "source": "Pampean poncho, Museo de Arte Popular José Hernández (Buenos Aires), 20th c.",
+  "note": "Repeat length 20 stitches. On 14-count Aida / waste canvas: 3.6 cm per repeat, band 4.7 cm high.",
+  "fabric": "wool_brown",
+  "size_stitches": [
+   120,
+   28
+  ],
+  "threads": [
+   [
+    "3371",
+    "brown",
+    "#3b2416",
+    "cross stitch"
+   ],
+   [
+    "Ecru",
+    "ecru",
+    "#e8dcc4",
+    "cross stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "cross stitch"
+   ]
+  ]
+ },
+ {
+  "key": "wianek_d2",
+  "kind": "motif",
+  "name": "Wianek flower set (embroidered felt-wool or fabric flowers)",
+  "source": "",
+  "fabric": "ivory_linen",
+  "size_mm": [
+   129,
+   37
+  ],
+  "threads": [
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "long-and-short"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "long-and-short"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "satin stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "stem stitch"
+   ],
+   [
+    "310",
+    "black",
+    "#141414",
+    "French knot"
+   ],
+   [
+    "580",
+    "olive",
+    "#6b7a2a",
+    "satin stitch"
+   ],
+   [
+    "797",
+    "blue",
+    "#2f4fa3",
+    "satin stitch"
+   ],
+   [
+    "798",
+    "blue_md",
+    "#4a6fc2",
+    "satin stitch"
+   ],
+   [
+    "550",
+    "violet",
+    "#5b2a86",
+    "satin stitch"
+   ],
+   [
+    "820",
+    "blue_dk",
+    "#1d2f6f",
+    "French knot"
+   ],
+   [
+    "890",
+    "green_dk",
+    "#1f4d2b",
+    "stem stitch"
+   ],
+   [
+    "815",
+    "garnet",
+    "#6e0f1a",
+    "satin stitch"
+   ],
+   [
+    "304",
+    "red_dk",
+    "#8f1420",
+    "satin stitch"
+   ],
+   [
+    "744",
+    "yellow_lt",
+    "#fbd66b",
+    "stem stitch"
+   ],
+   [
+    "972",
+    "yellow",
+    "#f7b733",
+    "French knot"
+   ],
+   [
+    "3705",
+    "pink",
+    "#ec7a86",
+    "satin stitch"
+   ],
+   [
+    "666",
+    "red_br",
+    "#d42a36",
+    "satin stitch"
+   ],
+   [
+    "321",
+    "red",
+    "#b3182a",
+    "satin stitch"
+   ]
+  ]
+ }
+]

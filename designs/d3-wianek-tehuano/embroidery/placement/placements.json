@@ -1,0 +1,218 @@
+[
+ {
+  "size": "110",
+  "piece": "D3-H-1",
+  "piece_name": "Huipil (front + back in one, fold at shoulders)",
+  "key": "d3_huipil_field",
+  "scale": 0.9,
+  "fits": true,
+  "mirror": false,
+  "anchor": "front: centred on the CF fold, top 1.5 cm below the neck opening; the same field on the back, top 1.5 cm below the back neck opening",
+  "repeat": "",
+  "note": "half of the field is on this half pattern; the transfer is the full field",
+  "bbox_cm": [
+   0.0,
+   9.8,
+   7.6,
+   26.3
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D3-H-1",
+  "piece_name": "Huipil (front + back in one, fold at shoulders)",
+  "key": "d3_huipil_field",
+  "scale": 0.9,
+  "fits": true,
+  "mirror": false,
+  "anchor": "back field (rotated 180° on the pattern)",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   -21.0,
+   7.6,
+   -4.5
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D3-B-1",
+  "piece_name": "Gored skirt panel (enagua)",
+  "key": "d3_skirt_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower edge 3.0 cm above the holán seam; band 4.2 cm high",
+  "repeat": "worked across the joined gores as one continuous band; 34 cm per repeat",
+  "note": "",
+  "bbox_cm": [
+   -11.1,
+   25.9,
+   11.1,
+   30.1
+  ]
+ },
+ {
+  "size": "110",
+  "piece": "D3-R",
+  "piece_name": "Holán (white ruffle)",
+  "key": "d3_holan_edge",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "scallops on the lower edge (cut along the buttonhole-stitched scallops after stitching)",
+  "repeat": "24 cm per repeat along the whole lower edge",
+  "note": "",
+  "bbox_cm": [
+   1.0,
+   12.5,
+   117.0,
+   14.3
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D3-H-1",
+  "piece_name": "Huipil (front + back in one, fold at shoulders)",
+  "key": "d3_huipil_field",
+  "scale": 1.05,
+  "fits": true,
+  "mirror": false,
+  "anchor": "front: centred on the CF fold, top 1.5 cm below the neck opening; the same field on the back, top 1.5 cm below the back neck opening",
+  "repeat": "",
+  "note": "half of the field is on this half pattern; the transfer is the full field",
+  "bbox_cm": [
+   0.0,
+   10.2,
+   8.8,
+   29.3
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D3-H-1",
+  "piece_name": "Huipil (front + back in one, fold at shoulders)",
+  "key": "d3_huipil_field",
+  "scale": 1.05,
+  "fits": true,
+  "mirror": false,
+  "anchor": "back field (rotated 180° on the pattern)",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   -23.6,
+   8.8,
+   -4.5
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D3-B-1",
+  "piece_name": "Gored skirt panel (enagua)",
+  "key": "d3_skirt_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower edge 3.0 cm above the holán seam; band 4.2 cm high",
+  "repeat": "worked across the joined gores as one continuous band; 34 cm per repeat",
+  "note": "",
+  "bbox_cm": [
+   -11.5,
+   29.7,
+   11.5,
+   33.9
+  ]
+ },
+ {
+  "size": "122",
+  "piece": "D3-R",
+  "piece_name": "Holán (white ruffle)",
+  "key": "d3_holan_edge",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "scallops on the lower edge (cut along the buttonhole-stitched scallops after stitching)",
+  "repeat": "24 cm per repeat along the whole lower edge",
+  "note": "",
+  "bbox_cm": [
+   1.0,
+   14.1,
+   121.0,
+   15.9
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D3-H-1",
+  "piece_name": "Huipil (front + back in one, fold at shoulders)",
+  "key": "d3_huipil_field",
+  "scale": 1.4,
+  "fits": true,
+  "mirror": false,
+  "anchor": "front: centred on the CF fold, top 1.5 cm below the neck opening; the same field on the back, top 1.5 cm below the back neck opening",
+  "repeat": "",
+  "note": "half of the field is on this half pattern; the transfer is the full field",
+  "bbox_cm": [
+   0.0,
+   11.2,
+   11.8,
+   36.8
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D3-H-1",
+  "piece_name": "Huipil (front + back in one, fold at shoulders)",
+  "key": "d3_huipil_field",
+  "scale": 1.4,
+  "fits": true,
+  "mirror": false,
+  "anchor": "back field (rotated 180° on the pattern)",
+  "repeat": "",
+  "note": "",
+  "bbox_cm": [
+   0.0,
+   -30.1,
+   11.8,
+   -4.5
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D3-B-1",
+  "piece_name": "Gored skirt panel (enagua)",
+  "key": "d3_skirt_band",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "lower edge 3.0 cm above the holán seam; band 4.2 cm high",
+  "repeat": "worked across the joined gores as one continuous band; 34 cm per repeat",
+  "note": "",
+  "bbox_cm": [
+   -13.2,
+   39.0,
+   13.2,
+   43.2
+  ]
+ },
+ {
+  "size": "152",
+  "piece": "D3-R",
+  "piece_name": "Holán (white ruffle)",
+  "key": "d3_holan_edge",
+  "scale": 1.0,
+  "fits": true,
+  "mirror": false,
+  "anchor": "scallops on the lower edge (cut along the buttonhole-stitched scallops after stitching)",
+  "repeat": "24 cm per repeat along the whole lower edge",
+  "note": "",
+  "bbox_cm": [
+   1.0,
+   18.1,
+   137.0,
+   19.9
+  ]
+ }
+]
