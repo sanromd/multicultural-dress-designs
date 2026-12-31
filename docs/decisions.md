@@ -17,6 +17,7 @@ Judgement calls behind the four designs. Each item: what was decided, why, and h
 - The rebozo is a sash, not a shawl, so a 4-year-old can run in it. A real rebozo from Santa María del Río (blue-and-white ikat) could replace the striped cotton. Its length is the waistband girth plus 70 cm, rounded down (128 cm at size 110), so each free end is 35 cm or shorter untied (EN 14682 guidance; verified, Danish Business Authority).
 - The poblana band is counted cross stitch instead of glass beads (choking hazard at 110). It runs straight across the front yoke, because a counted band cannot follow a round neckline. For 152 beads are possible.
 - The ivory band over the skirt join is cut as curved quarters, because a straight tape cannot lie flat on a circle skirt. Circle-skirt quarters are cut with the grain along CF and CB.
+- The D1 hair piece is an ivory cotton ribbon bow with one ceibo and one dahlia, worn on one side of a low bun (owner decision). From 122 cm it goes on a clip; below 122 cm it goes on a cotton-covered elastic hair tie with no metal join, because the rule allows no small hard parts at size 110.
 
 ## D2
 
