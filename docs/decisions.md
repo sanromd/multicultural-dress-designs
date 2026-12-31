@@ -14,7 +14,7 @@ Judgement calls behind the four designs. Each item: what was decided, why, and h
 ## D1
 
 - The china poblana skirt is usually red over green (recalled from museum pieces and folkloric dance dress); the castor wool and sequins are replaced here by cotton-linen and embroidery to keep organic fibres and a child-safe surface.
-- The rebozo is a sash, not a shawl, so a 4-year-old can run in it. A real rebozo from Santa María del Río (blue-and-white ikat) could replace the striped cotton.
+- The rebozo is a sash, not a shawl, so a 4-year-old can run in it. A real rebozo from Santa María del Río (blue-and-white ikat) could replace the striped cotton. Its length is the waistband girth plus 70 cm, rounded down (128 cm at size 110), so each free end is 35 cm or shorter untied (EN 14682 guidance; verified, Danish Business Authority).
 - The poblana band is counted cross stitch instead of glass beads (choking hazard at 110). It runs straight across the front yoke, because a counted band cannot follow a round neckline. For 152 beads are possible.
 - The ivory band over the skirt join is cut as curved quarters, because a straight tape cannot lie flat on a circle skirt. Circle-skirt quarters are cut with the grain along CF and CB.
 
@@ -29,7 +29,7 @@ Judgement calls behind the four designs. Each item: what was decided, why, and h
 - Tehuana huipils are densely embroidered front and back; the huipil has the same field on both sides, scaled to fit between neck and hem.
 - The velvet enagua is unlined: the petticoat sits under it and velvet is warm. A voile lining cut from the gore pattern is an option.
 - Kraków eyelet (haft dziurkowy) on the holán is drawn from memory of the technique, not from a dated museum piece. Ready-made cotton broderie anglaise is an acceptable substitute.
-- The huipil is cut with +10 cm ease and ends at the waist; Isthmus huipils vary in length and are often boxier.
+- The huipil is cut with +10 cm ease and ends at the waist; Isthmus huipils vary in length and are often boxier. Its neck opening is at least head + 5 cm after the worst case of drafting, print scale, and cutting errors (58.5 cm at size 110 for a 51 cm head; computed by the engine's tolerance stack-up).
 
 ## D4
 
