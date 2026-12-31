@@ -106,10 +106,10 @@
 <path class="grain" d="M 174.00,769.40 L 174.00,990.40"/>
 <path class="grain" d="M 170.88,983.03 L 174.00,990.40 L 177.12,983.03"/>
 <path class="grain" d="M 177.12,776.77 L 174.00,769.40 L 170.88,776.77"/>
-<path class="cut" d="M63.5,720.4 L75.5,720.4"/>
-<path class="cut" d="M63.5,805.4 L75.5,805.4"/>
-<path class="cut" d="M63.5,890.4 L75.5,890.4"/>
-<path class="cut" d="M63.5,975.4 L75.5,975.4"/>
+<path class="cut" d="M72.0,720.4 L84.0,720.4"/><path class="cut" d="M72.0,718.9 L72.0,721.9 M84.0,718.9 L84.0,721.9"/>
+<path class="cut" d="M72.0,805.4 L84.0,805.4"/><path class="cut" d="M72.0,803.9 L72.0,806.9 M84.0,803.9 L84.0,806.9"/>
+<path class="cut" d="M72.0,890.4 L84.0,890.4"/><path class="cut" d="M72.0,888.9 L72.0,891.9 M84.0,888.9 L84.0,891.9"/>
+<path class="cut" d="M72.0,975.4 L84.0,975.4"/><path class="cut" d="M72.0,973.9 L72.0,976.9 M84.0,973.9 L84.0,976.9"/>
 <text class="lbl" x="141.2" y="939.2" font-size="5.4" font-weight="bold" text-anchor="middle">D2-A-2  Blouse back</text>
 <text class="lbl" x="141.2" y="945.9" font-size="5.4" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="141.2" y="952.6" font-size="5.4" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
@@ -140,7 +140,6 @@
 <path class="notch" d="M 467.56,886.15 L 487.55,886.72"/>
 <path class="sew" d="M 474.61,989.69 L 401.47,995.69"/>
 <path class="sew" d="M 401.47,995.69 L 401.47,783.03"/>
-<path class="place" d="M 410.47,793.03 L 410.47,974.69"/>
 <path class="adjust" d="M 404.47,923.19 L 473.51,923.19"/>
 <path class="adjust" d="M 404.47,929.19 L 473.34,929.19"/>
 <path class="place" d="M 421.42,905.99 L 420.73,912.88 L 422.77,916.05 L 427.71,918.09 L 431.06,917.51 L 435.06,913.85 L 435.22,906.35 L 438.87,902.40 L 440.38,902.80 L 439.97,919.88 L 432.83,925.40 L 431.19,930.28 L 431.53,934.41 L 435.93,931.95 L 441.26,926.34 L 448.68,931.38 L 447.63,921.67 L 452.78,923.07 L 455.67,922.56 L 459.76,917.70 L 458.28,911.86 L 452.80,909.37 L 447.28,912.54 L 446.41,919.78 L 441.69,917.42 L 442.33,903.33 L 449.15,905.94 L 454.26,905.72 L 451.76,901.32 L 445.66,896.83 L 447.21,893.25 L 450.42,892.55 L 452.86,890.37 L 453.04,887.12 L 451.58,884.17 L 453.04,881.32 L 452.88,878.11 L 450.42,875.89 L 447.21,875.19 L 444.30,870.79 L 441.01,870.01 L 440.66,864.50 L 441.96,863.82 L 449.27,867.34 L 455.36,866.35 L 449.44,860.78 L 440.55,859.75 L 440.87,856.34 L 445.24,856.35 L 447.51,853.10 L 451.24,851.57 L 452.00,849.26 L 450.84,846.36 L 452.00,843.23 L 451.25,840.89 L 447.56,839.39 L 445.23,836.08 L 440.98,835.38 L 448.84,822.34 L 452.22,820.26 L 450.89,819.28 L 446.78,822.70 L 445.43,822.35 L 447.92,812.45 L 444.25,809.45 L 444.03,805.57 L 442.35,803.03 L 440.29,805.95 L 441.40,810.77 L 439.00,817.39 L 440.16,823.64 L 439.36,836.50 L 434.82,838.46 L 434.18,842.38 L 431.37,846.21 L 434.20,850.09 L 434.82,853.98 L 438.88,855.77 L 439.00,860.58 L 430.64,861.81 L 424.77,867.35 L 430.87,868.34 L 437.83,865.19 L 439.07,865.73 L 439.11,871.52 L 437.46,873.01 L 434.35,872.22 L 431.21,873.13 L 429.64,875.98 L 429.71,879.18 L 427.12,881.21 L 425.87,884.23 L 427.12,887.23 L 429.71,889.26 L 429.64,892.46 L 431.18,895.29 L 433.30,896.19 L 437.64,895.49 L 440.36,898.82 L 434.38,899.58 L 428.93,902.63 L 424.17,903.46 L 421.42,905.99"/>
@@ -156,7 +155,6 @@
 <text class="lbl" x="443.3" y="852.3" font-size="4.4" font-weight="normal" text-anchor="middle">Cut 2 self + 2 lining + 2 interfacing</text>
 <text class="lbl" x="443.3" y="857.8" font-size="4.4" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, black</text>
 <text class="lbl" x="443.3" y="863.4" font-size="4.4" font-weight="normal" text-anchor="middle">SA 1 cm; neck, armhole 0.6</text>
-<text class="small" x="423.5" y="823.0" font-size="3.0" text-anchor="middle">trim line (sawtooth ribbon)</text>
 <text class="small" x="439.0" y="920.7" font-size="2.8" text-anchor="middle">lengthen or shorten here</text>
 <text class="small" x="440.0" y="942.4" font-size="3.0" text-anchor="middle">embroidery d2_gorset_spray</text>
 <path class="cut fill" d="M 553.96,708.00 L 561.87,707.43 L 569.32,706.50 L 576.28,705.27 L 582.70,703.76 L 588.53,702.02 L 593.74,700.09 L 598.26,698.02 L 602.05,695.87 L 605.05,693.72 L 607.22,691.69 L 608.54,689.92 L 613.38,679.00 L 676.43,701.74 L 671.17,717.73 L 669.49,723.98 L 668.24,729.99 L 667.35,735.80 L 666.78,741.42 L 666.49,746.87 L 666.42,752.16 L 666.54,757.33 L 666.80,762.38 L 667.16,767.33 L 667.56,772.19 L 667.96,777.00 L 668.31,781.75 L 669.17,797.89 L 670.20,793.72 L 666.93,802.34 L 662.86,810.99 L 658.27,819.60 L 653.45,828.06 L 648.67,836.21 L 644.22,843.88 L 640.39,850.84 L 637.51,856.76 L 635.89,861.12 L 635.38,864.17 L 634.00,912.69 L 633.30,937.29 L 632.60,961.89 L 631.62,996.21 L 545.65,996.21 L 545.65,708.20 Z"/>
@@ -264,18 +262,19 @@
 <path class="grain" d="M 1010.59,1130.40 L 1388.59,1130.40"/>
 <path class="grain" d="M 1381.22,1133.52 L 1388.59,1130.40 L 1381.22,1127.29"/>
 <path class="grain" d="M 1017.96,1127.29 L 1010.59,1130.40 L 1017.96,1133.52"/>
-<path class="cut" d="M903.6,1115.4 L915.6,1115.4"/>
+<circle cx="909.6" cy="1115.4" r="3" class="cut"/><path class="cut" d="M905.6,1115.4 L913.6,1115.4 M909.6,1111.4 L909.6,1119.4"/>
+<path class="cut" d="M1475.6,1115.4 L1492.6,1115.4"/><path class="cut" d="M1475.6,1113.9 L1475.6,1116.9 M1492.6,1113.9 L1492.6,1116.9"/>
 <text class="lbl" x="1199.6" y="1122.0" font-size="6.7" font-weight="bold" text-anchor="middle">D2-C  Waistband</text>
 <text class="lbl" x="1199.6" y="1130.4" font-size="6.7" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="1199.6" y="1138.8" font-size="6.7" font-weight="normal" text-anchor="middle">Cut 1 (interface half)</text>
 <text class="lbl" x="1199.6" y="1147.2" font-size="6.7" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, black</text>
 <text class="lbl" x="1199.6" y="1155.7" font-size="6.7" font-weight="normal" text-anchor="middle">Allowances included in the rectangle (1 cm unless the note says otherwise)</text>
 <text class="lbl" x="1199.6" y="1164.1" font-size="6.7" font-weight="normal" text-anchor="middle">finished 61.0 x 3.0 cm; 3 cm underlap; 1 button 15 mm</text>
-<text class="small" x="924.6" y="1126.4" font-size="3.0" text-anchor="middle">CB</text>
-<text class="small" x="1069.6" y="1126.4" font-size="3.0" text-anchor="middle">side</text>
-<text class="small" x="1214.6" y="1126.4" font-size="3.0" text-anchor="middle">CF</text>
-<text class="small" x="1359.6" y="1126.4" font-size="3.0" text-anchor="middle">side</text>
-<text class="small" x="1504.6" y="1126.4" font-size="3.0" text-anchor="middle">CB</text>
+<text class="small" x="924.6" y="1126.4" font-size="3.0" text-anchor="middle">side</text>
+<text class="small" x="1069.6" y="1126.4" font-size="3.0" text-anchor="middle">CF</text>
+<text class="small" x="1214.6" y="1126.4" font-size="3.0" text-anchor="middle">side</text>
+<text class="small" x="1359.6" y="1126.4" font-size="3.0" text-anchor="middle">CB</text>
+<text class="small" x="1504.6" y="1126.4" font-size="3.0" text-anchor="middle">side</text>
 <text class="small" x="909.6" y="1126.4" font-size="2.8" text-anchor="middle">underlap</text>
 <path class="cut fill" d="M 256.00,1347.95 L 256.00,1407.95 L 20.00,1407.95 L 20.00,1347.95 Z"/>
 <path class="sew" d="M 20.00,1347.95 L 256.00,1347.95"/>

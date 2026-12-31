@@ -93,11 +93,11 @@
 <path class="grain" d="M 716.97,1037.23 L 716.97,1363.23"/>
 <path class="grain" d="M 713.86,1355.86 L 716.97,1363.23 L 720.09,1355.86"/>
 <path class="grain" d="M 720.09,1044.60 L 716.97,1037.23 L 713.86,1044.60"/>
-<path class="cut" d="M584.5,988.2 L596.5,988.2"/>
-<path class="cut" d="M584.5,1078.2 L596.5,1078.2"/>
-<path class="cut" d="M584.5,1168.2 L596.5,1168.2"/>
-<path class="cut" d="M584.5,1258.2 L596.5,1258.2"/>
-<path class="cut" d="M584.5,1348.2 L596.5,1348.2"/>
+<path class="cut" d="M593.0,988.2 L605.0,988.2"/><path class="cut" d="M593.0,986.7 L593.0,989.7 M605.0,986.7 L605.0,989.7"/>
+<path class="cut" d="M593.0,1078.2 L605.0,1078.2"/><path class="cut" d="M593.0,1076.7 L593.0,1079.7 M605.0,1076.7 L605.0,1079.7"/>
+<path class="cut" d="M593.0,1168.2 L605.0,1168.2"/><path class="cut" d="M593.0,1166.7 L593.0,1169.7 M605.0,1166.7 L605.0,1169.7"/>
+<path class="cut" d="M593.0,1258.2 L605.0,1258.2"/><path class="cut" d="M593.0,1256.7 L593.0,1259.7 M605.0,1256.7 L605.0,1259.7"/>
+<path class="cut" d="M593.0,1348.2 L605.0,1348.2"/><path class="cut" d="M593.0,1346.7 L593.0,1349.7 M605.0,1346.7 L605.0,1349.7"/>
 <text class="lbl" x="682.2" y="1274.4" font-size="6.2" font-weight="bold" text-anchor="middle">D1-A-2  Blouse back</text>
 <text class="lbl" x="682.2" y="1282.2" font-size="6.2" font-weight="normal" text-anchor="middle">Size 152 cm (12 (girls))</text>
 <text class="lbl" x="682.2" y="1290.0" font-size="6.2" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
@@ -154,20 +154,20 @@
 <text class="lbl" x="374.0" y="1670.2" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton voile (white)</text>
 <text class="lbl" x="374.0" y="1680.2" font-size="8.0" font-weight="normal" text-anchor="middle">Allowances included in the rectangle (1 cm unless the note says otherwise)</text>
 <text class="lbl" x="374.0" y="1690.2" font-size="8.0" font-weight="normal" text-anchor="middle">lace 3 cm deep sewn to hem, 275 cm long</text>
-<path class="cut fill" d="M 1420.00,1852.31 L 1420.00,2185.31 L 20.00,2185.31 L 20.00,1852.31 Z"/>
-<path class="sew" d="M 30.00,1862.31 L 1410.00,1862.31"/>
-<path class="sew" d="M 1410.00,1862.31 L 1410.00,2175.31"/>
-<path class="sew" d="M 1410.00,2175.31 L 30.00,2175.31"/>
-<path class="sew" d="M 30.00,2175.31 L 30.00,1862.31"/>
-<path class="grain" d="M 306.00,2018.81 L 1134.00,2018.81"/>
-<path class="grain" d="M 1126.63,2021.93 L 1134.00,2018.81 L 1126.63,2015.70"/>
-<path class="grain" d="M 313.37,2015.70 L 306.00,2018.81 L 313.37,2021.93"/>
-<text class="lbl" x="720.0" y="2008.8" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash</text>
-<text class="lbl" x="720.0" y="2018.8" font-size="8.0" font-weight="normal" text-anchor="middle">Size 152 cm (12 (girls))</text>
-<text class="lbl" x="720.0" y="2028.8" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 1</text>
-<text class="lbl" x="720.0" y="2038.8" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton stripe celeste/ivory</text>
-<text class="lbl" x="720.0" y="2048.8" font-size="8.0" font-weight="normal" text-anchor="middle">SA 1 cm</text>
-<text class="lbl" x="720.0" y="2058.8" font-size="8.0" font-weight="normal" text-anchor="middle">fringe 6 cm knotted, not in the size</text>
+<path class="cut fill" d="M 1400.00,1852.31 L 1400.00,2185.31 L 20.00,2185.31 L 20.00,1852.31 Z"/>
+<path class="sew" d="M 20.00,1862.31 L 1400.00,1862.31"/>
+<path class="sew" d="M 1400.00,1862.31 L 1400.00,2175.31"/>
+<path class="sew" d="M 1400.00,2175.31 L 20.00,2175.31"/>
+<path class="sew" d="M 20.00,2175.31 L 20.00,1862.31"/>
+<path class="grain" d="M 296.00,2018.81 L 1124.00,2018.81"/>
+<path class="grain" d="M 1116.63,2021.93 L 1124.00,2018.81 L 1116.63,2015.70"/>
+<path class="grain" d="M 303.37,2015.70 L 296.00,2018.81 L 303.37,2021.93"/>
+<text class="lbl" x="710.0" y="2008.8" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash</text>
+<text class="lbl" x="710.0" y="2018.8" font-size="8.0" font-weight="normal" text-anchor="middle">Size 152 cm (12 (girls))</text>
+<text class="lbl" x="710.0" y="2028.8" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 1</text>
+<text class="lbl" x="710.0" y="2038.8" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton stripe celeste/ivory</text>
+<text class="lbl" x="710.0" y="2048.8" font-size="8.0" font-weight="normal" text-anchor="middle">SA 1 cm; right, left none</text>
+<text class="lbl" x="710.0" y="2058.8" font-size="8.0" font-weight="normal" text-anchor="middle">6 cm fringe pulled from each end, inside the length; each free end 35.0 cm with the fringe, untied</text>
 <path class="cut fill" d="M 738.00,2205.31 L 738.00,2527.01 L 20.00,2527.01 L 20.00,2205.31 Z"/>
 <path class="sew" d="M 20.00,2205.31 L 738.00,2205.31"/>
 <path class="sew" d="M 738.00,2205.31 L 738.00,2527.01"/>
@@ -241,7 +241,8 @@
 <path class="grain" d="M 484.00,2587.01 L 922.00,2587.01"/>
 <path class="grain" d="M 914.63,2590.13 L 922.00,2587.01 L 914.63,2583.90"/>
 <path class="grain" d="M 491.37,2583.90 L 484.00,2587.01 L 491.37,2590.13"/>
-<path class="cut" d="M357.0,2572.0 L369.0,2572.0"/>
+<circle cx="363.0" cy="2572.0" r="3" class="cut"/><path class="cut" d="M359.0,2572.0 L367.0,2572.0 M363.0,2568.0 L363.0,2576.0"/>
+<path class="cut" d="M1029.0,2572.0 L1046.0,2572.0"/><path class="cut" d="M1029.0,2570.5 L1029.0,2573.5 M1046.0,2570.5 L1046.0,2573.5"/>
 <text class="lbl" x="703.0" y="2577.9" font-size="7.2" font-weight="bold" text-anchor="middle">D1-C  Waistband</text>
 <text class="lbl" x="703.0" y="2587.0" font-size="7.2" font-weight="normal" text-anchor="middle">Size 152 cm (12 (girls))</text>
 <text class="lbl" x="703.0" y="2596.1" font-size="7.2" font-weight="normal" text-anchor="middle">Cut 1 (interface half)</text>

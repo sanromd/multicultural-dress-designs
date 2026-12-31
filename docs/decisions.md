@@ -17,6 +17,7 @@ Judgement calls behind the four designs. Each item: what was decided, why, and h
 - The rebozo is a sash, not a shawl, so a 4-year-old can run in it. A real rebozo from Santa María del Río (blue-and-white ikat) could replace the striped cotton. Its length is the waistband girth plus 70 cm, rounded down (128 cm at size 110), so each free end is 35 cm or shorter untied (EN 14682 guidance; verified, Danish Business Authority).
 - The poblana band is counted cross stitch instead of glass beads (choking hazard at 110). It runs straight across the front yoke, because a counted band cannot follow a round neckline. For 152 beads are possible.
 - The ivory band over the skirt join is cut as curved quarters, because a straight tape cannot lie flat on a circle skirt. Circle-skirt quarters are cut with the grain along CF and CB.
+- The D1 hair piece is an ivory cotton ribbon bow with one ceibo and one dahlia, worn on one side of a low bun (owner decision). From 122 cm it goes on a clip; below 122 cm it goes on a cotton-covered elastic hair tie with no metal join, because the rule allows no small hard parts at size 110.
 
 ## D2
 
@@ -33,7 +34,7 @@ Judgement calls behind the four designs. Each item: what was decided, why, and h
 
 ## D4
 
-- The gorset follows the Przewóz bodice (Kraków, 1933): sawtooth ribbons, covered buttons, folded tabs. Real Kraków gorsets are often beaded and sequined; here embroidery replaces beads for safety.
+- The gorset follows the Przewóz bodice (Kraków, 1933): sawtooth ribbons, a front trim of 11 mm padded satin-stitch dots below 122 cm and covered buttons from 122 cm (no small hard parts on the youngest sizes), and folded tabs cut from cobalt cotton sateen, because velvet will not hold the fold. The trim rows start 1.2 cm below the blouse collar edge and end 1.2 cm above the waist seam. The rosa cord is couched on each front separately, so it never closes the opening. Real Kraków gorsets are often beaded and sequined; here embroidery replaces beads for safety.
 - The cut-work flags are an original design. Papel picado is Mexican tissue-paper cutting; wycinanki is Polish paper cutting. The joint motif is a new idea, not a historical tradition.
 - The three-nation spray sits on the side-front panels; the centre-front panel has no room for it beside the Kraków trim.
 - Decorative lacing is stitched down; the real closure is hooks and eyes (EN 14682).

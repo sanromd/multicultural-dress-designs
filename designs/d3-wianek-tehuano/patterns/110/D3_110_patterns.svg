@@ -165,7 +165,8 @@
 <path class="grain" d="M 146.00,1220.05 L 524.00,1220.05"/>
 <path class="grain" d="M 516.63,1223.17 L 524.00,1220.05 L 516.63,1216.93"/>
 <path class="grain" d="M 153.37,1216.93 L 146.00,1220.05 L 153.37,1223.17"/>
-<path class="cut" d="M39.0,1205.0 L51.0,1205.0"/>
+<circle cx="45.0" cy="1205.0" r="3" class="cut"/><path class="cut" d="M41.0,1205.0 L49.0,1205.0 M45.0,1201.0 L45.0,1209.0"/>
+<path class="cut" d="M611.0,1205.0 L628.0,1205.0"/><path class="cut" d="M611.0,1203.5 L611.0,1206.5 M628.0,1203.5 L628.0,1206.5"/>
 <text class="lbl" x="335.0" y="1211.6" font-size="6.7" font-weight="bold" text-anchor="middle">D3-C  Waistband</text>
 <text class="lbl" x="335.0" y="1220.0" font-size="6.7" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="335.0" y="1228.5" font-size="6.7" font-weight="normal" text-anchor="middle">Cut 1 (interface half)</text>
