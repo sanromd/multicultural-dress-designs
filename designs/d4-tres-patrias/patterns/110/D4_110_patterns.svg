@@ -87,10 +87,10 @@
 <path class="grain" d="M 979.59,250.40 L 979.59,471.40"/>
 <path class="grain" d="M 976.48,464.03 L 979.59,471.40 L 982.71,464.03"/>
 <path class="grain" d="M 982.71,257.77 L 979.59,250.40 L 976.48,257.77"/>
-<path class="cut" d="M869.1,201.4 L881.1,201.4"/>
-<path class="cut" d="M869.1,286.4 L881.1,286.4"/>
-<path class="cut" d="M869.1,371.4 L881.1,371.4"/>
-<path class="cut" d="M869.1,456.4 L881.1,456.4"/>
+<path class="cut" d="M877.6,201.4 L889.6,201.4"/><path class="cut" d="M877.6,199.9 L877.6,202.9 M889.6,199.9 L889.6,202.9"/>
+<path class="cut" d="M877.6,286.4 L889.6,286.4"/><path class="cut" d="M877.6,284.9 L877.6,287.9 M889.6,284.9 L889.6,287.9"/>
+<path class="cut" d="M877.6,371.4 L889.6,371.4"/><path class="cut" d="M877.6,369.9 L877.6,372.9 M889.6,369.9 L889.6,372.9"/>
+<path class="cut" d="M877.6,456.4 L889.6,456.4"/><path class="cut" d="M877.6,454.9 L877.6,457.9 M889.6,454.9 L889.6,457.9"/>
 <text class="lbl" x="946.8" y="420.2" font-size="5.4" font-weight="bold" text-anchor="middle">D4-A-2  Blouse back</text>
 <text class="lbl" x="946.8" y="426.9" font-size="5.4" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="946.8" y="433.6" font-size="5.4" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
@@ -131,6 +131,11 @@
 <circle cx="1210.1" cy="332.9" r="1.6" class="cut"/><text class="small" x="1212.6" y="334.4" font-size="3.5">hook</text>
 <circle cx="1210.1" cy="391.8" r="1.6" class="cut"/><text class="small" x="1212.6" y="393.3" font-size="3.5">hook</text>
 <circle cx="1210.1" cy="450.7" r="1.6" class="cut"/><text class="small" x="1212.6" y="452.2" font-size="3.5">hook</text>
+<circle cx="1234.1" cy="276.0" r="5.5" class="place"/><path class="place" d="M1232.6,276.0 L1235.6,276.0 M1234.1,274.5 L1234.1,277.5"/>
+<circle cx="1234.1" cy="323.7" r="5.5" class="place"/><path class="place" d="M1232.6,323.7 L1235.6,323.7 M1234.1,322.2 L1234.1,325.2"/>
+<circle cx="1234.1" cy="371.4" r="5.5" class="place"/><path class="place" d="M1232.6,371.4 L1235.6,371.4 M1234.1,369.9 L1234.1,372.9"/>
+<circle cx="1234.1" cy="419.0" r="5.5" class="place"/><path class="place" d="M1232.6,419.0 L1235.6,419.0 M1234.1,417.5 L1234.1,420.5"/>
+<circle cx="1234.1" cy="466.7" r="5.5" class="place"/><path class="place" d="M1232.6,466.7 L1235.6,466.7 M1234.1,465.2 L1234.1,468.2"/>
 <text class="lbl" x="1248.9" y="322.3" font-size="4.4" font-weight="bold" text-anchor="middle">D4-G-1  Gorset front</text>
 <text class="lbl" x="1248.9" y="327.8" font-size="4.4" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="1248.9" y="333.3" font-size="4.4" font-weight="normal" text-anchor="middle">Cut 2 self + 2 lining + 2 interfacing</text>
@@ -280,7 +285,8 @@
 <path class="grain" d="M 146.00,1317.34 L 524.00,1317.34"/>
 <path class="grain" d="M 516.63,1320.46 L 524.00,1317.34 L 516.63,1314.22"/>
 <path class="grain" d="M 153.37,1314.22 L 146.00,1317.34 L 153.37,1320.46"/>
-<path class="cut" d="M39.0,1302.3 L51.0,1302.3"/>
+<circle cx="45.0" cy="1302.3" r="3" class="cut"/><path class="cut" d="M41.0,1302.3 L49.0,1302.3 M45.0,1298.3 L45.0,1306.3"/>
+<path class="cut" d="M611.0,1302.3 L628.0,1302.3"/><path class="cut" d="M611.0,1300.8 L611.0,1303.8 M628.0,1300.8 L628.0,1303.8"/>
 <text class="lbl" x="335.0" y="1308.9" font-size="6.7" font-weight="bold" text-anchor="middle">D4-C  Waistband</text>
 <text class="lbl" x="335.0" y="1317.3" font-size="6.7" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="335.0" y="1325.8" font-size="6.7" font-weight="normal" text-anchor="middle">Cut 1 (interface half)</text>
@@ -321,7 +327,7 @@
 <text class="lbl" x="965.0" y="1299.2" font-size="2.5" font-weight="bold" text-anchor="middle">D4-G-5  Peplum tab (fold to triangle)</text>
 <text class="lbl" x="965.0" y="1302.3" font-size="2.5" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="965.0" y="1305.5" font-size="2.5" font-weight="normal" text-anchor="middle">Cut see table</text>
-<text class="lbl" x="965.0" y="1308.6" font-size="2.5" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, cobalt + contrast binding</text>
+<text class="lbl" x="965.0" y="1308.6" font-size="2.5" font-weight="normal" text-anchor="middle">Fabric: cotton sateen, cobalt + contrast binding</text>
 <text class="lbl" x="965.0" y="1311.7" font-size="2.5" font-weight="normal" text-anchor="middle">Allowances included in the rectangle (1 cm unless the note says otherwise)</text>
 <text class="lbl" x="965.0" y="1314.8" font-size="2.5" font-weight="normal" text-anchor="middle">square 5 cm, no SA</text>
 <path class="cut fill" d="M 650.00,1377.34 L 650.00,1417.34 L 20.00,1417.34 L 20.00,1377.34 Z"/>
