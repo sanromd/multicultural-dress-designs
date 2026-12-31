@@ -27,7 +27,7 @@
 <path class="sew" d="M 195.00,735.00 L 195.00,185.00"/>
 <path class="notch" d="M 210.00,620.00 L 180.00,620.00"/>
 <path class="notch" d="M 210.00,300.00 L 180.00,300.00"/>
-<path class="place" d="M 20.00,540.00 L 110.00,540.00 L 110.00,430.00 L 20.00,430.00"/>
+<path class="place" d="M 20.00,540.00 L 111.20,540.00 L 111.20,430.00 L 20.00,430.00"/>
 <path class="fold" d="M 20.00,460.00 L 195.00,460.00"/>
 <path class="place" d="M 195.00,300.00 L 187.00,300.00"/>
 <path class="place" d="M 195.00,620.00 L 187.00,620.00"/>
@@ -60,12 +60,12 @@
 <path class="grain" d="M 125.00,225.00 L 125.00,695.00"/>
 <path class="grain" d="M 121.88,687.63 L 125.00,695.00 L 128.12,687.63"/>
 <path class="grain" d="M 128.12,232.37 L 125.00,225.00 L 121.88,232.37"/>
-<text class="lbl" x="107.5" y="456.4" font-size="2.8" font-weight="bold" text-anchor="middle">D3-H-1  Huipil (front + back in one, fold at shoulders)</text>
+<text class="lbl" x="107.5" y="456.5" font-size="2.8" font-weight="bold" text-anchor="middle">D3-H-1  Huipil (front + back in one, fold at shoulders)</text>
 <text class="lbl" x="107.5" y="460.0" font-size="2.8" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
-<text class="lbl" x="107.5" y="463.6" font-size="2.8" font-weight="normal" text-anchor="middle">Cut 1 on fold (fold = CF/CB); lining the same in cotton voile</text>
-<text class="lbl" x="107.5" y="467.1" font-size="2.8" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, garnet</text>
-<text class="lbl" x="107.5" y="470.7" font-size="2.8" font-weight="normal" text-anchor="middle">SA 1.5 cm; hem back, hem front 2.5</text>
-<text class="lbl" x="107.5" y="474.2" font-size="2.8" font-weight="normal" text-anchor="middle">finished width 35.0 cm, length 27.5 cm front and back; neck 18.0 x 11.0 cm (opening 58 cm)</text>
+<text class="lbl" x="107.5" y="463.5" font-size="2.8" font-weight="normal" text-anchor="middle">Cut 1 on fold (fold = CF/CB); lining the same in cotton voile</text>
+<text class="lbl" x="107.5" y="467.0" font-size="2.8" font-weight="normal" text-anchor="middle">Fabric: cotton velvet, garnet</text>
+<text class="lbl" x="107.5" y="470.5" font-size="2.8" font-weight="normal" text-anchor="middle">SA 1.5 cm; hem back, hem front 2.5</text>
+<text class="lbl" x="107.5" y="473.9" font-size="2.8" font-weight="normal" text-anchor="middle">finished width 35.0 cm, length 27.5 cm front and back; neck 18.2 x 11.0 cm (opening 58.5 cm)</text>
 <text class="small" x="107.5" y="552.0" font-size="3.2" text-anchor="middle">cut neck opening after embroidery (face with lining)</text>
 <text class="small" x="116.2" y="456.0" font-size="4.0" text-anchor="middle">SHOULDER FOLD</text>
 <text class="small" x="183.0" y="460.0" font-size="3.0" text-anchor="middle">arm opening</text>

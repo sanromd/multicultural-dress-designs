@@ -2,12 +2,12 @@
  "patterns": {
   "110": {
    "sheet_cm": [
-    168.0,
+    151.4,
     200.9
    ],
    "a4_tiles": [
     8,
-    10
+    9
    ],
    "pieces": [
     {
@@ -188,7 +188,7 @@
      "bbox_cm": [
       -1.0,
       -1.0,
-      163.0,
+      129.0,
       26.0
      ]
     },
@@ -209,12 +209,12 @@
   },
   "122": {
    "sheet_cm": [
-    174.0,
+    142.5,
     229.8
    ],
    "a4_tiles": [
     9,
-    10
+    8
    ],
    "pieces": [
     {
@@ -395,7 +395,7 @@
      "bbox_cm": [
       -1.0,
       -1.0,
-      169.0,
+      131.0,
       27.8
      ]
     },
@@ -416,12 +416,12 @@
   },
   "152": {
    "sheet_cm": [
-    197.0,
+    145.3,
     276.5
    ],
    "a4_tiles": [
     11,
-    11
+    9
    ],
    "pieces": [
     {
@@ -602,7 +602,7 @@
      "bbox_cm": [
       -1.0,
       -1.0,
-      192.0,
+      139.0,
       32.3
      ]
     },
@@ -668,8 +668,8 @@
     "width_cm": 140.0,
     "width_source": "guess",
     "shrinkage_pct": 0.0,
-    "length_cm": 165.0,
-    "buy_m": 1.9,
+    "length_cm": 131.0,
+    "buy_m": 1.5,
     "layout_png": "layout_cotton_stripe_celeste_ivory.png"
    },
    "linen, ivory": {
@@ -726,8 +726,8 @@
     "width_cm": 140.0,
     "width_source": "guess",
     "shrinkage_pct": 0.0,
-    "length_cm": 171.0,
-    "buy_m": 1.9,
+    "length_cm": 133.0,
+    "buy_m": 1.5,
     "layout_png": "layout_cotton_stripe_celeste_ivory.png"
    },
    "linen, ivory": {
@@ -784,8 +784,8 @@
     "width_cm": 140.0,
     "width_source": "guess",
     "shrinkage_pct": 0.0,
-    "length_cm": 194.0,
-    "buy_m": 2.2,
+    "length_cm": 141.0,
+    "buy_m": 1.6,
     "layout_png": "layout_cotton_stripe_celeste_ivory.png"
    },
    "linen, ivory": {

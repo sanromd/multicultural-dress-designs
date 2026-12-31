@@ -24,6 +24,7 @@ Sources read during the first pass (2026-12-29). Each line says what was taken f
 - Kraków white openwork (haft dziurkowy) on aprons and skirts — recalled.
 - Children's metric block method after Aldrich, Metric Pattern Cutting for Children's Wear and Babywear — recalled; formulas in dressgen/blocks.py are simplified and labelled.
 - EN 14682 (cords and drawstrings on children's clothing): no cords in hood/neck area for children up to 7 years — recalled; check the current edition.
+- Danish Business Authority, guidance on cords, ties and belts in children's clothing (EN 14682) — https://erhvervsstyrelsen.dk/vejledning-snore-baand-og-baelter-i-boernetoej — Verified 2026-12-31: front ties at most 36 cm untied, measured from the tie point; waist cords 20 cm and 14 cm limits by age; no rule for back ties. Used for the D1 rebozo length.
 - DMC thread numbers and colours — recalled.
 
 ## Considered and not used
