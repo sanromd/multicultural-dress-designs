@@ -57,8 +57,13 @@ To get one front-and-back plate, use the front prompt and replace its view sente
 
 ## Known mismatches
 
-The current illustrations in renders/ differ from the spec as listed here (verified by viewing). Follow the flats and the pattern.
+The current illustrations in renders/ are indicative only. They differ from the spec as listed here (verified by viewing). Follow the flats and the pattern.
 
-- Front: the three-nation sprays sit on the centre-front panels beside the lacing. The spec puts them on the side-front panels.
-- Front: the flag tips hang over the petticoat lace. The spec puts the tips 6 cm above the hem.
-- Back: the flags hang about 10 cm above the hem. The spec puts the tips 6 cm above the hem.
+- Front, back, and twirl: the flag tips sit about 2 to 3 cm above the hem. The spec puts them 6 cm above the hem.
+- Front and back: the skirt reads as gathered at the waist. It is a full circle skirt, smooth at the waist with bias folds below.
+- Front: the gorset princess seams look open for a few centimetres above the peplum, so the skirt shows through. The seams are sewn closed down to the waist.
+- Front: the rosa dots on the gorset fronts look like round buttons. At size 110 they are flat padded satin-stitch dots, 11 mm across; covered buttons come only from 122 cm.
+- Twirl: the blouse shows buttons at the centre front. The blouse buttons at the centre back.
+- Twirl: the gorset fronts show a rosa-bound neckline, a long row of small rosa dots beside each edge, no zigzag cord, and sprays of pink flowers only. The spec has no binding, 5 padded dots (11 mm) per side with the couched zigzag cord between the rows, and the five-flower spray (ceibo, cempasúchil, cornflower, dahlia, poppy) on each side-front panel.
+- Twirl: the peplum tabs look like large rectangular flaps. The spec has small folded triangular tabs, bound in rosa and overlapping by half.
+- Twirl: the flag cut-outs show round rosettes. The spec cut-out is a branch with leaves and small six-point star rosettes, as the front and back show.
