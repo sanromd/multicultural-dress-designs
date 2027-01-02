@@ -78,9 +78,10 @@
 <path class="grain" d="M 1049.02,493.96 L 1052.13,501.33 L 1055.25,493.96"/>
 <path class="grain" d="M 1055.25,257.70 L 1052.13,250.33 L 1049.02,257.70"/>
 <path class="cut" d="M944.6,201.3 L956.6,201.3"/><path class="cut" d="M944.6,199.8 L944.6,202.8 M956.6,199.8 L956.6,202.8"/>
-<path class="cut" d="M944.6,296.3 L956.6,296.3"/><path class="cut" d="M944.6,294.8 L944.6,297.8 M956.6,294.8 L956.6,297.8"/>
-<path class="cut" d="M944.6,391.3 L956.6,391.3"/><path class="cut" d="M944.6,389.8 L944.6,392.8 M956.6,389.8 L956.6,392.8"/>
-<path class="cut" d="M944.6,486.3 L956.6,486.3"/><path class="cut" d="M944.6,484.8 L944.6,487.8 M956.6,484.8 L956.6,487.8"/>
+<path class="cut" d="M944.6,255.1 L956.6,255.1"/><path class="cut" d="M944.6,253.6 L944.6,256.6 M956.6,253.6 L956.6,256.6"/>
+<path class="cut" d="M944.6,308.8 L956.6,308.8"/><path class="cut" d="M944.6,307.3 L944.6,310.3 M956.6,307.3 L956.6,310.3"/>
+<path class="cut" d="M944.6,362.6 L956.6,362.6"/><path class="cut" d="M944.6,361.1 L944.6,364.1 M956.6,361.1 L956.6,364.1"/>
+<path class="cut" d="M944.6,416.3 L956.6,416.3"/><path class="cut" d="M944.6,414.8 L944.6,417.8 M956.6,414.8 L956.6,417.8"/>
 <text class="lbl" x="1018.9" y="438.8" font-size="5.6" font-weight="bold" text-anchor="middle">D1-A-2  Blouse back</text>
 <text class="lbl" x="1018.9" y="445.8" font-size="5.6" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
 <text class="lbl" x="1018.9" y="452.8" font-size="5.6" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
@@ -161,7 +162,7 @@
 <path class="grain" d="M 280.00,1691.70 L 1060.00,1691.70"/>
 <path class="grain" d="M 1052.63,1694.81 L 1060.00,1691.70 L 1052.63,1688.58"/>
 <path class="grain" d="M 287.37,1688.58 L 280.00,1691.70 L 287.37,1694.81"/>
-<text class="lbl" x="670.0" y="1681.7" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash</text>
+<text class="lbl" x="670.0" y="1681.7" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash (adapted)</text>
 <text class="lbl" x="670.0" y="1691.7" font-size="8.0" font-weight="normal" text-anchor="middle">Size 122 cm (7T)</text>
 <text class="lbl" x="670.0" y="1701.7" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 1</text>
 <text class="lbl" x="670.0" y="1711.7" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton stripe celeste/ivory</text>

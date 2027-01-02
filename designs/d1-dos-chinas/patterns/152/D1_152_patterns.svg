@@ -94,10 +94,11 @@
 <path class="grain" d="M 713.86,1355.86 L 716.97,1363.23 L 720.09,1355.86"/>
 <path class="grain" d="M 720.09,1044.60 L 716.97,1037.23 L 713.86,1044.60"/>
 <path class="cut" d="M593.0,988.2 L605.0,988.2"/><path class="cut" d="M593.0,986.7 L593.0,989.7 M605.0,986.7 L605.0,989.7"/>
-<path class="cut" d="M593.0,1078.2 L605.0,1078.2"/><path class="cut" d="M593.0,1076.7 L593.0,1079.7 M605.0,1076.7 L605.0,1079.7"/>
-<path class="cut" d="M593.0,1168.2 L605.0,1168.2"/><path class="cut" d="M593.0,1166.7 L593.0,1169.7 M605.0,1166.7 L605.0,1169.7"/>
-<path class="cut" d="M593.0,1258.2 L605.0,1258.2"/><path class="cut" d="M593.0,1256.7 L593.0,1259.7 M605.0,1256.7 L605.0,1259.7"/>
-<path class="cut" d="M593.0,1348.2 L605.0,1348.2"/><path class="cut" d="M593.0,1346.7 L593.0,1349.7 M605.0,1346.7 L605.0,1349.7"/>
+<path class="cut" d="M593.0,1046.2 L605.0,1046.2"/><path class="cut" d="M593.0,1044.7 L593.0,1047.7 M605.0,1044.7 L605.0,1047.7"/>
+<path class="cut" d="M593.0,1104.2 L605.0,1104.2"/><path class="cut" d="M593.0,1102.7 L593.0,1105.7 M605.0,1102.7 L605.0,1105.7"/>
+<path class="cut" d="M593.0,1162.2 L605.0,1162.2"/><path class="cut" d="M593.0,1160.7 L593.0,1163.7 M605.0,1160.7 L605.0,1163.7"/>
+<path class="cut" d="M593.0,1220.2 L605.0,1220.2"/><path class="cut" d="M593.0,1218.7 L593.0,1221.7 M605.0,1218.7 L605.0,1221.7"/>
+<path class="cut" d="M593.0,1278.2 L605.0,1278.2"/><path class="cut" d="M593.0,1276.7 L593.0,1279.7 M605.0,1276.7 L605.0,1279.7"/>
 <text class="lbl" x="682.2" y="1274.4" font-size="6.2" font-weight="bold" text-anchor="middle">D1-A-2  Blouse back</text>
 <text class="lbl" x="682.2" y="1282.2" font-size="6.2" font-weight="normal" text-anchor="middle">Size 152 cm (12 (girls))</text>
 <text class="lbl" x="682.2" y="1290.0" font-size="6.2" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
@@ -162,7 +163,7 @@
 <path class="grain" d="M 296.00,2018.81 L 1124.00,2018.81"/>
 <path class="grain" d="M 1116.63,2021.93 L 1124.00,2018.81 L 1116.63,2015.70"/>
 <path class="grain" d="M 303.37,2015.70 L 296.00,2018.81 L 303.37,2021.93"/>
-<text class="lbl" x="710.0" y="2008.8" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash</text>
+<text class="lbl" x="710.0" y="2008.8" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash (adapted)</text>
 <text class="lbl" x="710.0" y="2018.8" font-size="8.0" font-weight="normal" text-anchor="middle">Size 152 cm (12 (girls))</text>
 <text class="lbl" x="710.0" y="2028.8" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 1</text>
 <text class="lbl" x="710.0" y="2038.8" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton stripe celeste/ivory</text>

@@ -107,10 +107,11 @@
 <path class="grain" d="M 453.97,1274.82 L 457.08,1282.19 L 460.20,1274.82"/>
 <path class="grain" d="M 460.20,963.56 L 457.08,956.19 L 453.97,963.56"/>
 <path class="cut" d="M333.1,907.2 L345.1,907.2"/><path class="cut" d="M333.1,905.7 L333.1,908.7 M345.1,905.7 L345.1,908.7"/>
-<path class="cut" d="M333.1,997.2 L345.1,997.2"/><path class="cut" d="M333.1,995.7 L333.1,998.7 M345.1,995.7 L345.1,998.7"/>
-<path class="cut" d="M333.1,1087.2 L345.1,1087.2"/><path class="cut" d="M333.1,1085.7 L333.1,1088.7 M345.1,1085.7 L345.1,1088.7"/>
-<path class="cut" d="M333.1,1177.2 L345.1,1177.2"/><path class="cut" d="M333.1,1175.7 L333.1,1178.7 M345.1,1175.7 L345.1,1178.7"/>
-<path class="cut" d="M333.1,1267.2 L345.1,1267.2"/><path class="cut" d="M333.1,1265.7 L333.1,1268.7 M345.1,1265.7 L345.1,1268.7"/>
+<path class="cut" d="M333.1,969.2 L345.1,969.2"/><path class="cut" d="M333.1,967.7 L333.1,970.7 M345.1,967.7 L345.1,970.7"/>
+<path class="cut" d="M333.1,1031.2 L345.1,1031.2"/><path class="cut" d="M333.1,1029.7 L333.1,1032.7 M345.1,1029.7 L345.1,1032.7"/>
+<path class="cut" d="M333.1,1093.2 L345.1,1093.2"/><path class="cut" d="M333.1,1091.7 L333.1,1094.7 M345.1,1091.7 L345.1,1094.7"/>
+<path class="cut" d="M333.1,1155.2 L345.1,1155.2"/><path class="cut" d="M333.1,1153.7 L333.1,1156.7 M345.1,1153.7 L345.1,1156.7"/>
+<path class="cut" d="M333.1,1217.2 L345.1,1217.2"/><path class="cut" d="M333.1,1215.7 L333.1,1218.7 M345.1,1215.7 L345.1,1218.7"/>
 <text class="lbl" x="422.3" y="1193.4" font-size="6.2" font-weight="bold" text-anchor="middle">D2-A-2  Blouse back</text>
 <text class="lbl" x="422.3" y="1201.2" font-size="6.2" font-weight="normal" text-anchor="middle">Size 152 cm (12 (girls))</text>
 <text class="lbl" x="422.3" y="1209.0" font-size="6.2" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
