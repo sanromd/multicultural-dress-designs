@@ -78,9 +78,9 @@
 <path class="grain" d="M 976.48,464.03 L 979.59,471.40 L 982.71,464.03"/>
 <path class="grain" d="M 982.71,257.77 L 979.59,250.40 L 976.48,257.77"/>
 <path class="cut" d="M877.6,201.4 L889.6,201.4"/><path class="cut" d="M877.6,199.9 L877.6,202.9 M889.6,199.9 L889.6,202.9"/>
-<path class="cut" d="M877.6,286.4 L889.6,286.4"/><path class="cut" d="M877.6,284.9 L877.6,287.9 M889.6,284.9 L889.6,287.9"/>
-<path class="cut" d="M877.6,371.4 L889.6,371.4"/><path class="cut" d="M877.6,369.9 L877.6,372.9 M889.6,369.9 L889.6,372.9"/>
-<path class="cut" d="M877.6,456.4 L889.6,456.4"/><path class="cut" d="M877.6,454.9 L877.6,457.9 M889.6,454.9 L889.6,457.9"/>
+<path class="cut" d="M877.6,263.1 L889.6,263.1"/><path class="cut" d="M877.6,261.6 L877.6,264.6 M889.6,261.6 L889.6,264.6"/>
+<path class="cut" d="M877.6,324.7 L889.6,324.7"/><path class="cut" d="M877.6,323.2 L877.6,326.2 M889.6,323.2 L889.6,326.2"/>
+<path class="cut" d="M877.6,386.4 L889.6,386.4"/><path class="cut" d="M877.6,384.9 L877.6,387.9 M889.6,384.9 L889.6,387.9"/>
 <text class="lbl" x="946.8" y="420.2" font-size="5.4" font-weight="bold" text-anchor="middle">D1-A-2  Blouse back</text>
 <text class="lbl" x="946.8" y="426.9" font-size="5.4" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="946.8" y="433.6" font-size="5.4" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
@@ -138,20 +138,20 @@
 <text class="lbl" x="434.6" y="922.9" font-size="2.5" font-weight="normal" text-anchor="middle">Fabric: sew-in silk organza or cotton organdy (natural-fibre interfacing)</text>
 <text class="lbl" x="434.6" y="926.0" font-size="2.5" font-weight="normal" text-anchor="middle">Allowances included in the rectangle (1 cm unless the note says otherwise)</text>
 <text class="lbl" x="434.6" y="929.1" font-size="2.5" font-weight="normal" text-anchor="middle">6.5 cm wide; baste to the wrong side of the facing area before folding</text>
-<path class="cut fill" d="M 1300.00,1126.25 L 1300.00,1396.25 L 20.00,1396.25 L 20.00,1126.25 Z"/>
-<path class="sew" d="M 20.00,1136.25 L 1300.00,1136.25"/>
-<path class="sew" d="M 1300.00,1136.25 L 1300.00,1386.25"/>
-<path class="sew" d="M 1300.00,1386.25 L 20.00,1386.25"/>
+<path class="cut fill" d="M 1270.00,1126.25 L 1270.00,1396.25 L 20.00,1396.25 L 20.00,1126.25 Z"/>
+<path class="sew" d="M 20.00,1136.25 L 1270.00,1136.25"/>
+<path class="sew" d="M 1270.00,1136.25 L 1270.00,1386.25"/>
+<path class="sew" d="M 1270.00,1386.25 L 20.00,1386.25"/>
 <path class="sew" d="M 20.00,1386.25 L 20.00,1136.25"/>
-<path class="grain" d="M 276.00,1261.25 L 1044.00,1261.25"/>
-<path class="grain" d="M 1036.63,1264.36 L 1044.00,1261.25 L 1036.63,1258.13"/>
-<path class="grain" d="M 283.37,1258.13 L 276.00,1261.25 L 283.37,1264.36"/>
-<text class="lbl" x="660.0" y="1251.2" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash</text>
-<text class="lbl" x="660.0" y="1261.2" font-size="8.0" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
-<text class="lbl" x="660.0" y="1271.2" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 1</text>
-<text class="lbl" x="660.0" y="1281.2" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton stripe celeste/ivory</text>
-<text class="lbl" x="660.0" y="1291.2" font-size="8.0" font-weight="normal" text-anchor="middle">SA 1 cm; right, left none</text>
-<text class="lbl" x="660.0" y="1301.2" font-size="8.0" font-weight="normal" text-anchor="middle">6 cm fringe pulled from each end, inside the length; each free end 35.0 cm with the fringe, untied</text>
+<path class="grain" d="M 270.00,1261.25 L 1020.00,1261.25"/>
+<path class="grain" d="M 1012.63,1264.36 L 1020.00,1261.25 L 1012.63,1258.13"/>
+<path class="grain" d="M 277.37,1258.13 L 270.00,1261.25 L 277.37,1264.36"/>
+<text class="lbl" x="645.0" y="1251.2" font-size="8.0" font-weight="bold" text-anchor="middle">D1-S  Rebozo sash (adapted)</text>
+<text class="lbl" x="645.0" y="1261.2" font-size="8.0" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
+<text class="lbl" x="645.0" y="1271.2" font-size="8.0" font-weight="normal" text-anchor="middle">Cut 1</text>
+<text class="lbl" x="645.0" y="1281.2" font-size="8.0" font-weight="normal" text-anchor="middle">Fabric: cotton stripe celeste/ivory</text>
+<text class="lbl" x="645.0" y="1291.2" font-size="8.0" font-weight="normal" text-anchor="middle">SA 1 cm; right, left none</text>
+<text class="lbl" x="645.0" y="1301.2" font-size="8.0" font-weight="normal" text-anchor="middle">6 cm fringe pulled from each end, inside the length; each free end 33.5 cm with the fringe, untied</text>
 <path class="cut fill" d="M 584.00,1416.25 L 584.00,1677.70 L 20.00,1677.70 L 20.00,1416.25 Z"/>
 <path class="sew" d="M 20.00,1416.25 L 584.00,1416.25"/>
 <path class="notch" d="M 302.00,1422.25 L 302.00,1410.25"/>

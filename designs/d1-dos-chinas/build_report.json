@@ -181,14 +181,14 @@
     },
     {
      "code": "D1-S",
-     "name": "Rebozo sash",
+     "name": "Rebozo sash (adapted)",
      "cut": "Cut 1",
      "fabric": "cotton stripe celeste/ivory",
-     "note": "6 cm fringe pulled from each end, inside the length; each free end 35.0 cm with the fringe, untied",
+     "note": "6 cm fringe pulled from each end, inside the length; each free end 33.5 cm with the fringe, untied",
      "bbox_cm": [
       0.0,
       -1.0,
-      128.0,
+      125.0,
       26.0
      ]
     },
@@ -388,7 +388,7 @@
     },
     {
      "code": "D1-S",
-     "name": "Rebozo sash",
+     "name": "Rebozo sash (adapted)",
      "cut": "Cut 1",
      "fabric": "cotton stripe celeste/ivory",
      "note": "6 cm fringe pulled from each end, inside the length; each free end 35.0 cm with the fringe, untied",
@@ -595,7 +595,7 @@
     },
     {
      "code": "D1-S",
-     "name": "Rebozo sash",
+     "name": "Rebozo sash (adapted)",
      "cut": "Cut 1",
      "fabric": "cotton stripe celeste/ivory",
      "note": "6 cm fringe pulled from each end, inside the length; each free end 35.0 cm with the fringe, untied",
@@ -668,8 +668,8 @@
     "width_cm": 140.0,
     "width_source": "guess",
     "shrinkage_pct": 0.0,
-    "length_cm": 129.0,
-    "buy_m": 1.5,
+    "length_cm": 126.0,
+    "buy_m": 1.4,
     "layout_png": "layout_cotton_stripe_celeste_ivory.png"
    },
    "linen, ivory": {

@@ -107,9 +107,9 @@
 <path class="grain" d="M 170.88,983.03 L 174.00,990.40 L 177.12,983.03"/>
 <path class="grain" d="M 177.12,776.77 L 174.00,769.40 L 170.88,776.77"/>
 <path class="cut" d="M72.0,720.4 L84.0,720.4"/><path class="cut" d="M72.0,718.9 L72.0,721.9 M84.0,718.9 L84.0,721.9"/>
-<path class="cut" d="M72.0,805.4 L84.0,805.4"/><path class="cut" d="M72.0,803.9 L72.0,806.9 M84.0,803.9 L84.0,806.9"/>
-<path class="cut" d="M72.0,890.4 L84.0,890.4"/><path class="cut" d="M72.0,888.9 L72.0,891.9 M84.0,888.9 L84.0,891.9"/>
-<path class="cut" d="M72.0,975.4 L84.0,975.4"/><path class="cut" d="M72.0,973.9 L72.0,976.9 M84.0,973.9 L84.0,976.9"/>
+<path class="cut" d="M72.0,788.7 L84.0,788.7"/><path class="cut" d="M72.0,787.2 L72.0,790.2 M84.0,787.2 L84.0,790.2"/>
+<path class="cut" d="M72.0,857.1 L84.0,857.1"/><path class="cut" d="M72.0,855.6 L72.0,858.6 M84.0,855.6 L84.0,858.6"/>
+<path class="cut" d="M72.0,925.4 L84.0,925.4"/><path class="cut" d="M72.0,923.9 L72.0,926.9 M84.0,923.9 L84.0,926.9"/>
 <text class="lbl" x="141.2" y="939.2" font-size="5.4" font-weight="bold" text-anchor="middle">D2-A-2  Blouse back</text>
 <text class="lbl" x="141.2" y="945.9" font-size="5.4" font-weight="normal" text-anchor="middle">Size 110 cm (5T (4T-5T))</text>
 <text class="lbl" x="141.2" y="952.6" font-size="5.4" font-weight="normal" text-anchor="middle">Cut 2 (mirror)</text>
