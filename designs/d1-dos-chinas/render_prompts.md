@@ -60,5 +60,9 @@ To get one front-and-back plate, use the front prompt and replace its view sente
 The current illustrations in renders/ differ from the spec as listed here (verified by viewing). Follow the flats and the pattern.
 
 - Front and back: the skirt reads as gathered at the waist. The spec is a circle skirt, smooth at the waist with bias folds at the hem. The overhead twirl shows the full circle correctly.
-- Back: the sash knot sits at the centre back. The spec ties it 5 cm to the wearer's right of the centre back, clear of the waistband button.
-- Back: five blouse buttons run down to the sash. The spec has four, the lowest 1.5 cm above the sash.
+- Front and back: the ivory band reads about 7 cm wide and sits low, so only about 12 cm of green shows below it. The spec has a 5 cm band centred on the red and green join, 55 % of the way down the skirt, with about 18 cm of green below it.
+- Front and back: the sash reads about 5 cm wide. The spec folds it to a 7 cm band.
+- Back: the sash ends stop about 5 cm above the ivory band. The spec stops them 2 cm above it.
+- Back: the petticoat lace shows about 2 cm at the centre back but up to about 4 cm at the sides. The spec shows 2 cm all round.
+- Back: the bow ribbon reads about 1.5 cm wide with uneven tails. The spec uses 25 mm ribbon with two tails of about 7 cm.
+- Back: a little of the cheek and ear shows. The prompt asks for the head turned fully away.
